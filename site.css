@@ -58,3 +58,45 @@ p.lead { margin: 0.85rem 0 1.4rem; color: #6e6e73; }
 footer.site { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem 2.75rem; color: #6e6e73; font-size: 0.92rem; }
 footer.site p { margin: 0.35rem 0; }
 footer.site a.home { color: #1d1d1f; font-weight: 600; text-decoration: none; }
+
+/* Added: articles, about, contact (December 2026) */
+footer.site .ads-note { color: #6e6e73; }
+footer.site .links a { color: #6e6e73; }
+p.noads { color: #3a3a3c; background: #f5f5f7; border-radius: 14px; padding: 0.75rem 0.95rem; margin: 0 0 1.2rem; font-size: 0.95rem; }
+p.all { margin: 0.9rem 0 0; }
+.crumbs { font-size: 0.9rem; color: #6e6e73; margin: 0 0 1rem; }
+.crumbs a { color: #6e6e73; }
+.byline { color: #6e6e73; margin: 0.7rem 0 0; font-size: 0.95rem; }
+.byline a { color: inherit; }
+.post h1 { font-size: 2.2rem; line-height: 1.12; }
+.post h2 { font-size: 1.4rem; margin: 2.4rem 0 0.5rem; letter-spacing: -0.015em; }
+.post h3 { font-size: 1.1rem; font-weight: 600; margin: 1.7rem 0 0.35rem; }
+.post p { margin: 0.85rem 0; }
+.post ul, .post ol { padding-left: 1.3rem; }
+.post li { margin: 0.4rem 0; }
+.post figure { margin: 1.6rem 0; }
+.post figure img { width: 100%; height: auto; border-radius: 16px; display: block; background: #f5f5f7; }
+.post figcaption { color: #6e6e73; font-size: 0.9rem; margin-top: 0.5rem; }
+.post .key { background: #f5f5f7; border-radius: 18px; padding: 0.2rem 1.1rem; margin: 1.4rem 0; }
+.post .formula { font-weight: 600; background: #f5f5f7; border-radius: 12px; padding: 0.7rem 1rem; text-align: center; }
+.post .small-note { color: #6e6e73; font-size: 0.9rem; }
+.table-wrap { overflow-x: auto; margin: 1.2rem 0; }
+.post table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.post th, .post td { text-align: left; padding: 0.6rem 0.55rem; border-bottom: 1px solid #e5e5ea; vertical-align: top; }
+.post thead th { font-weight: 600; border-bottom: 2px solid #d2d2d7; }
+a.app-cta { display: flex; gap: 0.9rem; align-items: center; margin: 2.2rem 0 0; padding: 0.95rem; background: #f5f5f7; border-radius: 18px; text-decoration: none; color: inherit; }
+a.app-cta:hover { background: #ececf1; }
+a.app-cta img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+a.app-cta strong { display: block; }
+a.app-cta span span { display: block; color: #6e6e73; font-size: 0.95rem; }
+.related { margin-top: 2.6rem; }
+a.post-card { display: block; padding: 0.95rem 1.05rem; margin-top: 0.7rem; background: #f5f5f7; border-radius: 18px; text-decoration: none; color: inherit; }
+a.post-card:hover { background: #ececf1; }
+a.post-card small { display: block; color: #6e6e73; font-size: 0.82rem; }
+a.post-card strong { display: block; font-size: 1.05rem; letter-spacing: -0.01em; margin-top: 0.1rem; }
+a.post-card span { display: block; color: #6e6e73; margin-top: 0.2rem; font-size: 0.95rem; }
+section.deep h2 { margin-top: 2.25rem; }
+section.deep ul { padding-left: 1.3rem; }
+section.deep li { margin: 0.35rem 0; }
+@media (max-width: 640px) { .post h1 { font-size: 1.85rem; } }
+@media (prefers-reduced-motion: no-preference) { a.post-card, a.app-cta { transition: background 0.25s ease, transform 0.25s ease; } a.post-card:hover, a.app-cta:hover { transform: translateY(-2px); } }

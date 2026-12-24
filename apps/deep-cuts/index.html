@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+    gtag('js', new Date());
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
+  <meta charset="utf-8">
+  <meta name="google-adsense-account" content="ca-pub-3545023669300116">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Cuts: 3D record and video store in your browser | Cymaware</title>
+  <meta name="description" content="Coming soon: Deep Cuts is a free 3D record and video store you walk around in your browser. Rate what you know and the shelves restock with picks for your taste.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="author" content="Cameron Stewart Humphries">
+  <link rel="canonical" href="https://cymaware.app/apps/deep-cuts/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cymaware">
+  <meta property="og:title" content="Deep Cuts — A walkable record store and video rental store | Cymaware">
+  <meta property="og:description" content="Coming soon. A free 3D record store and video rental store you walk around in your browser. Rate what you know, and the shelves restock with albums, films and shows picked for your taste.">
+  <meta property="og:url" content="https://cymaware.app/apps/deep-cuts/">
+  <meta property="og:image" content="https://cymaware.app/apps/deep-cuts/media/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Deep Cuts — A walkable record store and video rental store | Cymaware">
+  <meta name="twitter:description" content="Coming soon. A free 3D record store and video rental store you walk around in your browser, restocked for your taste.">
+  <meta name="twitter:image" content="https://cymaware.app/apps/deep-cuts/media/share.jpg">
+  <link rel="stylesheet" href="/site.css?v=9">
+  <style>
+    .title { display: flex; gap: 0.9rem; align-items: center; }
+    .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+    p.by { color: #6e6e73; margin: 0.15rem 0 0; }
+    p.lead { color: #1d1d1f; }
+    .play { display: inline-block; margin: 0.6rem 0 0; background: #1d1d1f; color: #fff; border-radius: 980px; padding: 0.7rem 1.4rem; font-weight: 600; text-decoration: none; }
+    .play:hover { background: #3a3a3c; }
+    .play:focus-visible { outline: 3px solid #0071e3; outline-offset: 3px; }
+    p.note { color: #6e6e73; font-size: 0.9rem; margin: 0.5rem 0 0; }
+    .reel { position: relative; margin: 1.6rem 0 0; container-type: inline-size; }
+    .reel-track { display: flex; gap: 0.55rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+    .reel-track::-webkit-scrollbar { display: none; }
+    .reel-track figure { flex: none; width: calc((100% - 0.55rem) / 2); margin: 0; scroll-snap-align: start; }
+    .reel-track img { display: block; width: 100%; height: auto; border-radius: 14px; background: #1b1412; }
+    .reel-track figcaption { color: #6e6e73; font-size: 0.78rem; margin: 0.35rem 0 0; text-align: center; }
+    .reel-btn { position: absolute; top: 42%; transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: rgba(255,255,255,0.94); box-shadow: 0 1px 4px rgba(0,0,0,0.16); cursor: pointer; }
+    .reel-btn.prev { left: 0.55rem; }
+    .reel-btn.next { right: 0.55rem; }
+    .reel-btn::before { content: ""; display: block; width: 0.42rem; height: 0.42rem; border-right: 1.5px solid #1d1d1f; border-bottom: 1.5px solid #1d1d1f; }
+    .reel-btn.prev::before { transform: rotate(135deg); margin: 0.15rem 0 0 0.55rem; }
+    .reel-btn.next::before { transform: rotate(-45deg); margin: 0.15rem 0 0 0.35rem; }
+    .reel-dots { display: flex; justify-content: center; gap: 0.45rem; margin-top: 0.65rem; }
+    .reel-dots button { width: 0.45rem; height: 0.45rem; padding: 0; border: 0; border-radius: 50%; background: #d2d2d7; cursor: pointer; }
+    .reel-dots button[aria-current="true"] { background: #1d1d1f; }
+    .faq { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.7rem; }
+    .faq details { background: #f5f5f7; border-radius: 14px; }
+    .faq summary { cursor: pointer; list-style: none; padding: 0.85rem 2.2rem 0.85rem 1rem; font-weight: 600; position: relative; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: ""; position: absolute; right: 1rem; top: 1.15rem; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid #6e6e73; border-bottom: 1.5px solid #6e6e73; transform: rotate(45deg); }
+    .faq details[open] summary::after { transform: rotate(-135deg); top: 1.3rem; }
+    .faq details p { margin: 0; padding: 0 1rem 0.95rem; color: #424245; }
+    ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
+    li { margin: 0.28rem 0; }
+    .score { display: flex; flex-direction: column; gap: 0.4rem; margin: 0.8rem 0 0; }
+    .score div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) 2.6rem; gap: 0.6rem; align-items: center; font-size: 0.95rem; }
+    .score span.bar { height: 0.7rem; border-radius: 980px; background: #f5f5f7; overflow: hidden; }
+    .score span.bar i { display: block; height: 100%; background: #1d1d1f; border-radius: 980px; }
+    .score b { text-align: right; font-weight: 600; }
+    .card { background: #f5f5f7; border-radius: 18px; padding: 1rem; margin-top: 0.7rem; }
+    .card h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.3rem; }
+    .card p { margin: 0 0 0.75rem; color: #6e6e73; font-size: 0.95rem; }
+    .card textarea { display: block; width: 100%; box-sizing: border-box; min-height: 5.5rem; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.6rem 0.7rem; font: inherit; resize: vertical; }
+    .card textarea::placeholder { color: #6e6e73; }
+    .card button { display: inline-block; margin-top: 0.75rem; background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
+    .kofi { margin: 0.85rem 0 0; }
+    .kofi img { height: 40px; width: auto; display: block; }
+    @media (max-width: 640px) {
+      .reel-track figure { width: 100%; }
+      .score div { grid-template-columns: 6.5rem minmax(0, 1fr) 2.4rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reel-track { scroll-behavior: auto; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://cymaware.app/apps/deep-cuts/#page",
+        "url": "https://cymaware.app/apps/deep-cuts/",
+        "name": "Deep Cuts: 3D record and video store in your browser | Cymaware",
+        "description": "Coming soon: Deep Cuts is a free 3D record and video store you walk around in your browser. Rate what you know and the shelves restock with picks for your taste.",
+        "inLanguage": "en",
+        "about": { "@id": "https://cymaware.app/apps/deep-cuts/#app" },
+        "primaryImageOfPage": "https://cymaware.app/apps/deep-cuts/media/record-store.webp",
+        "significantLink": ["https://cymaware.app/apps/deep-cuts/play/", "https://cymaware.app/apps/deep-cuts/privacy/"],
+        "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#summary"] },
+        "dateModified": "2026-12-24"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://cymaware.app/#cameron",
+        "name": "Cameron Stewart Humphries"
+      },
+      {
+        "@type": ["VideoGame", "WebApplication"],
+        "@id": "https://cymaware.app/apps/deep-cuts/#app",
+        "name": "Deep Cuts",
+        "keywords": "record store game, video rental store, music recommendations, film recommendations, 3D browser game",
+        "url": "https://cymaware.app/apps/deep-cuts/play/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any modern web browser",
+        "browserRequirements": "Requires WebGL 2 and JavaScript",
+        "image": "https://cymaware.app/apps/deep-cuts/media/icon.webp",
+        "screenshot": [
+          "https://cymaware.app/apps/deep-cuts/media/record-store.webp",
+          "https://cymaware.app/apps/deep-cuts/media/video-store.webp",
+          "https://cymaware.app/apps/deep-cuts/media/checkout.webp"
+        ],
+        "featureList": [
+          "Walk a 3D record store and a video rental store",
+          "Rate albums, films and shows to build your taste",
+          "A match score on every case, with the reasons behind it",
+          "Stock that rotates daily or weekly, with discoveries picked from your favourites",
+          "Import Spotify, Last.fm, ListenBrainz, Letterboxd and Netflix history",
+          "A fast 2D Classic catalogue for phones and older laptops",
+          "No account: everything stays in your browser"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
+        "description": "Coming soon. A free 3D record store and video rental store you walk around in your browser, restocked for your taste.",
+        "author": { "@id": "https://cymaware.app/#cameron" },
+        "publisher": { "@id": "https://cymaware.app/#cameron" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cymaware.app/apps/deep-cuts/#faq",
+        "url": "https://cymaware.app/apps/deep-cuts/",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Deep Cuts?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Deep Cuts is a 3D record store and video rental store you walk around in your browser. You rate what you know, and the shelves show albums, films and shows picked for your taste, with a match score on every case." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Deep Cuts free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It will be. Deep Cuts is still in development, and it will be free to play when it is released. The page it runs on will show ads, outside the game." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. There is no sign-in. Your ratings, lists and settings are saved in your browser on this device." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are my ratings saved?",
+            "acceptedAnswer": { "@type": "Answer", "text": "In your browser's own storage on this device. They are not uploaded. Clearing this site's data in your browser deletes them, and Safari can delete them after seven days without a visit, so use Download a backup in Settings › Your data now and then." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does importing my Spotify data upload it?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The file you pick is read inside your browser. Only the artists and albums it finds are kept, in your browser's storage." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on a phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Phones start in the Classic catalogue, a fast 2D view of the same shelves. The walkable store is best on a computer, and you can try it any time from Walk the store." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I listen to the albums or watch the films?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You can watch trailers and play an album's tracks through YouTube's own embedded player, and hear 30-second album previews courtesy of Apple Music. Deep Cuts does not host music or films." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cymaware.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Deep Cuts", "item": "https://cymaware.app/apps/deep-cuts/" }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
+      <div class="apps">
+        <a href="/">Home</a>
+        <a href="/articles/">Articles</a>
+        <div class="menu">
+          <button type="button" aria-expanded="false">Apps</button>
+          <div class="menu-list">
+            <a href="/apps/cymatic/">Cymatic</a>
+            <a href="/apps/while-ago/">While Ago</a>
+          </div>
+        </div>
+        <div class="menu">
+          <button type="button" aria-expanded="false">Coming soon</button>
+          <div class="menu-list">
+            <a href="/apps/deep-cuts/" aria-current="page">Deep Cuts</a>
+            <a href="/apps/cymavolt/">CymaVolt</a>
+            <a href="/apps/cloud-shatter/">Cloud Shatter</a>
+            <a href="/apps/catchify/">Catchify</a>
+            <a href="/apps/ambry/">Ambry</a>
+            <a href="/apps/evercake/">Evercake</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="title">
+      <img src="media/icon.webp" width="144" height="144" alt="Deep Cuts logo, a black record with a gold slice cut out">
+      <div>
+        <h1>Deep Cuts</h1>
+        <p class="by">by Cameron Stewart Humphries</p>
+        <p class="by">Coming soon. In development, not released yet.</p>
+      </div>
+    </div>
+
+    <p class="lead" id="summary">Deep Cuts is a record store and a video rental store you walk around in your browser. Pull a case off the shelf, turn it over, and the back tells you how well it matches your taste and why it was picked. The more you rate, the better the shelves get.</p>
+    <!-- Restore on release: <p><a class="play" href="/apps/deep-cuts/play/">Play Deep Cuts</a></p> -->
+    <p class="note">Works in Chrome, Edge and Firefox on a computer. The first visit downloads the game once; after that it opens from your browser's cache.</p>
+
+    <div class="reel">
+      <div class="reel-track">
+        <figure>
+          <img src="media/record-store.webp" width="800" height="450" alt="The front of the record store, with a display table of picks and aisle signs for Pop, Soul, Hip-hop, Jazz and Heavy Metal.">
+          <figcaption>The record store</figcaption>
+        </figure>
+        <figure>
+          <img src="media/video-store.webp" width="800" height="450" alt="The video rental store, with aisles for Anime, Science Fiction, Action and Thriller on a navy carpet.">
+          <figcaption>The video store</figcaption>
+        </figure>
+        <figure>
+          <img src="media/checkout.webp" width="800" height="450" alt="A crate of records on the shop counter next to the till, with the total showing.">
+          <figcaption>The counter</figcaption>
+        </figure>
+      </div>
+      <button class="reel-btn prev" type="button" aria-label="Previous picture"></button>
+      <button class="reel-btn next" type="button" aria-label="Next picture"></button>
+      <div class="reel-dots">
+        <button type="button" aria-label="The record store" aria-current="true"></button>
+        <button type="button" aria-label="The video store"></button>
+        <button type="button" aria-label="The counter"></button>
+      </div>
+    </div>
+
+    <h2>A shop that learns what you like</h2>
+    <p>Streaming apps put the same few hundred titles in front of everyone. Deep Cuts goes the other way: it is a shop with real aisles, where the stock on the shelves is chosen for you and changes as your taste does. It is for people who used to lose an afternoon in a record shop or a video store and miss finding things they weren't looking for.</p>
+    <ul>
+      <li>Two stores in one. The record store has aisles from Pop and Soul to Krautrock and Ambient. The video store has films and series, from Anime to Westerns.</li>
+      <li>Walk with WASD or the arrow keys, or just click the floor and you walk there. Drag to look around. It all works with a mouse or a touchscreen alone.</li>
+      <li>Point at a case and it slides out. Click it to hold it, then turn it over: the back shows your match, why it was picked, how its feel compares with your taste, its tags and awards, and the tracklist or description.</li>
+      <li>Rate with stars, like it, or put it on your wantlist or watchlist. Every rating updates every match in the shop.</li>
+      <li>Watch a trailer or play an album's tracks right there, through YouTube's own player, or hear a 30-second preview courtesy of Apple Music.</li>
+      <li>A gadget in your hand does the rest: an MP3 player in the record store and a handheld in the video store, with the store map, search, your taste, and the other store.</li>
+    </ul>
+
+    <h2>How the match score works</h2>
+    <p>Every case carries a match out of 100. The biggest part, Feel, is how close the title is to the few things you already like that are most similar to it, so liking a wide range of things makes the match better, not blander. These are the weights. Only the parts that apply to a title are used, scaled to add up to 100:</p>
+    <div class="score" role="list">
+      <div role="listitem"><span>Feel</span><span class="bar"><i style="width:45%"></i></span><b>45</b></div>
+      <div role="listitem"><span>Genre</span><span class="bar"><i style="width:25%"></i></span><b>25</b></div>
+      <div role="listitem"><span>Artist</span><span class="bar"><i style="width:22%"></i></span><b>22</b></div>
+      <div role="listitem"><span>Director</span><span class="bar"><i style="width:18%"></i></span><b>18</b></div>
+      <div role="listitem"><span>Cast</span><span class="bar"><i style="width:15%"></i></span><b>15</b></div>
+      <div role="listitem"><span>Moods and styles</span><span class="bar"><i style="width:15%"></i></span><b>15</b></div>
+      <div role="listitem"><span>Your tags</span><span class="bar"><i style="width:15%"></i></span><b>15</b></div>
+      <div role="listitem"><span>Era</span><span class="bar"><i style="width:7%"></i></span><b>7</b></div>
+    </div>
+    <p>Five-star and one-star ratings count for more than the middle ones, and a rating slowly fades to about half its weight over a year, so the shop follows your taste as it changes. The back of each case shows the reasons as bars, so you can see why something scored 91 and something else scored 40.</p>
+
+    <h2>Stock that turns over</h2>
+    <p>About a quarter of every aisle changes daily or weekly, whichever you choose. The new stock mixes your next-best matches with obscure titles and deliberate wildcards: about one title in twelve comes from a neighbouring genre that shares something you like. Anything you've rated or put on a list stays put.</p>
+    <p>Each restock also goes looking for discoveries. Starting from your favourites, it follows the links between titles: the same director or lead actors, sequels and source books, the same artist, small-label mates and producers. The best of those go on the rotating shelves, each with a note saying how it was found. There is also a New Releases aisle in both stores, refreshed once a day.</p>
+
+    <h2>Start from what you already listen to and watch</h2>
+    <p>The first time you visit, search for a few things you love: artists, songs and albums, or films, series, directors and actors. The shop works out your genres, moods and styles from those, and you correct anything it got wrong. If you'd rather rate titles, go through the basket on the counter instead. To go further, bring your history:</p>
+    <ul>
+      <li>Spotify: request your data from your Spotify account's privacy settings, then pick the zip when it arrives.</li>
+      <li>Last.fm scrobbles as a CSV, or your ListenBrainz username.</li>
+      <li>Letterboxd and Netflix viewing history as CSV files.</li>
+    </ul>
+    <p>The files are read inside your browser and never uploaded. Your own ratings always win over anything imported.</p>
+
+    <h2>Movie night and listening together</h2>
+    <p>Everyone in the house can have their own taste profile on the same device. Choose who's watching or listening and the shop picks titles the whole group will like, leaving out what anyone has already seen.</p>
+
+    <h2>Classic catalogue</h2>
+    <p>On a phone, or a laptop that struggles with 3D, switch to the Classic catalogue: the same aisles as a fast 2D list, with search, sorting by match, critics, obscurity or newest, and your wantlist, liked and owned titles. Walk the store again whenever you like and you are back in the same aisle, holding the same title.</p>
+
+    <h2>Your data stays in your browser</h2>
+    <p>There is no account. Ratings, lists, profiles and settings are kept in your browser's storage on this device and are not uploaded. Because of that, clearing this site's data in your browser deletes them, and Safari can delete them after seven days without a visit. Settings › Your data has Download a backup, which saves everything to a file on your device, and Restore from a backup, which loads it again, plus Delete all my data. Read the <a href="/apps/deep-cuts/privacy/">Deep Cuts privacy policy</a> for everything the game contacts.</p>
+
+    <h2>System requirements</h2>
+    <ul>
+      <li>A computer running Chrome, Edge or Firefox. Safari has not been tested yet.</li>
+      <li>A graphics chip that supports WebGL 2. Most laptops from the last eight years are fine. Settings &gt; Graphics has a Low setting for integrated graphics.</li>
+      <li>A keyboard is optional. Everything works with a mouse or a touchscreen.</li>
+      <li>Phones and tablets: use the Classic catalogue.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>What is Deep Cuts?</summary>
+        <p>Deep Cuts is a 3D record store and video rental store you walk around in your browser. You rate what you know, and the shelves show albums, films and shows picked for your taste, with a match score on every case.</p>
+      </details>
+      <details>
+        <summary>Is Deep Cuts free?</summary>
+        <p>It will be. Deep Cuts is still in development, and it will be free to play when it is released. The page it runs on will show ads, outside the game.</p>
+      </details>
+      <details>
+        <summary>Do I need an account?</summary>
+        <p>No. There is no sign-in. Your ratings, lists and settings are saved in your browser on this device.</p>
+      </details>
+      <details>
+        <summary>Where are my ratings saved?</summary>
+        <p>In your browser's own storage on this device. They are not uploaded. Clearing this site's data in your browser deletes them, and Safari can delete them after seven days without a visit, so use Download a backup in Settings › Your data now and then.</p>
+      </details>
+      <details>
+        <summary>Does importing my Spotify data upload it?</summary>
+        <p>No. The file you pick is read inside your browser. Only the artists and albums it finds are kept, in your browser's storage.</p>
+      </details>
+      <details>
+        <summary>Does it work on a phone?</summary>
+        <p>Yes. Phones start in the Classic catalogue, a fast 2D view of the same shelves. The walkable store is best on a computer, and you can try it any time from Walk the store.</p>
+      </details>
+      <details>
+        <summary>Can I listen to the albums or watch the films?</summary>
+        <p>You can watch trailers and play an album's tracks through YouTube's own embedded player, and hear 30-second album previews courtesy of Apple Music. Deep Cuts does not host music or films.</p>
+      </details>
+    </div>
+
+    <h2>Where the catalogue comes from</h2>
+    <p>Albums, films, series, cast, tracklists, labels, awards and new releases come from Wikidata, which is free for anyone to use. Album styles come from the Discogs data dump, listener counts and similar artists from ListenBrainz, and descriptions and categories from Wikipedia, credited on each case. Cover art and posters are shown from the Cover Art Archive and Wikimedia, and belong to their owners. Full credits are in the game under Settings, and on the <a href="/apps/deep-cuts/credits/">Deep Cuts credits page</a>.</p>
+
+    <h2>Support</h2>
+    <div class="support">
+      <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
+        <h3>Report a bug</h3>
+        <p>Please note: a GitHub account is required.</p>
+        <input type="hidden" name="labels" value="Deep Cuts">
+        <input type="hidden" name="title" value="Deep Cuts">
+        <textarea name="body" placeholder="What went wrong, and which browser you were using" required></textarea>
+        <button type="submit">Report a bug</button>
+      </form>
+      <p class="kofi"><a href="https://ko-fi.com/cameronhumphries"><img src="/apps/cymatic/media/kofi.webp" width="318" height="80" alt="Buy me a coffee on Ko-fi"></a></p>
+    </div>
+
+    <h2>Privacy</h2>
+    <p><a href="/apps/deep-cuts/privacy/">Deep Cuts privacy policy</a></p>
+  </main>
+  <script>
+    var reel = document.querySelector(".reel");
+    var track = reel.querySelector(".reel-track");
+    var slides = track.querySelectorAll("figure");
+    var dots = reel.querySelectorAll(".reel-dots button");
+    var index = 0;
+    var timer = 0;
+    var moving = false;
+    function show(next) {
+      var visible = matchMedia("(max-width: 640px)").matches ? 1 : 2;
+      var last = Math.max(0, slides.length - visible);
+      if (next < 0) index = last;
+      else if (next > last) index = 0;
+      else index = next;
+      var gap = parseFloat(getComputedStyle(track).gap) || 0;
+      var stride = slides[0].getBoundingClientRect().width + gap;
+      moving = true;
+      track.scrollTo({ left: index * stride, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      for (var i = 0; i < dots.length; i++) {
+        if (i === index) dots[i].setAttribute("aria-current", "true");
+        else dots[i].removeAttribute("aria-current");
+      }
+    }
+    function arm() {
+      clearInterval(timer);
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      timer = setInterval(function () { show(index + 1); }, 4500);
+    }
+    reel.querySelector(".prev").addEventListener("click", function () { show(index - 1); arm(); });
+    reel.querySelector(".next").addEventListener("click", function () { show(index + 1); arm(); });
+    for (var d = 0; d < dots.length; d++) {
+      dots[d].addEventListener("click", function () {
+        show(Array.prototype.indexOf.call(dots, this));
+        arm();
+      });
+    }
+    track.addEventListener("scrollend", function () {
+      if (moving) {
+        moving = false;
+        return;
+      }
+      var visible = matchMedia("(max-width: 640px)").matches ? 1 : 2;
+      var last = Math.max(0, slides.length - visible);
+      var gap = parseFloat(getComputedStyle(track).gap) || 0;
+      var stride = slides[0].getBoundingClientRect().width + gap;
+      var next = Math.round(track.scrollLeft / stride);
+      if (next < 0) next = 0;
+      if (next > last) next = last;
+      index = next;
+      for (var i = 0; i < dots.length; i++) {
+        if (i === index) dots[i].setAttribute("aria-current", "true");
+        else dots[i].removeAttribute("aria-current");
+      }
+    });
+    reel.addEventListener("mouseenter", function () { clearInterval(timer); });
+    reel.addEventListener("mouseleave", arm);
+    reel.addEventListener("focusin", function () { clearInterval(timer); });
+    reel.addEventListener("focusout", arm);
+    arm();
+  </script>
+  <footer class="site">
+    <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
+    <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
+  </footer>
+  <script src="/nav.js"></script>
+</body>
+</html>

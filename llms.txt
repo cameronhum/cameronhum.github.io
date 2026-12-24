@@ -1,11 +1,15 @@
 # Cymaware
 
-> Cymaware is a collection of independent software, utilities and games by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this website, not a separate company. Cymatic, a cymatics and music visualiser, and While Ago, an offline last-done tracker, are on the Microsoft Store for AUD $1.50. CymaVolt, Cloud Shatter, Catchify, Ambry, and Evercake are in development and are not for sale.
+> Cymaware is a collection of independent software, utilities and games by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this website, not a separate company. Cymatic, a cymatics and music visualiser, and While Ago, an offline last-done tracker, are on the Microsoft Store for AUD $1.50. Deep Cuts, CymaVolt, Cloud Shatter, Catchify, Ambry, and Evercake are in development and are not for sale.
 
 Each app has its own page on this site. Cymatic and While Ago have no account, no ads, and no analytics, and their data stays on the PC. The apps in development are described on their own pages, including what is not available yet.
 
 - [Home](https://cymaware.app/): Cymaware, independent software, utilities and games by Cameron Stewart Humphries
 - [Sitemap](https://cymaware.app/sitemap.xml): Every public page on this site
+- [About Cymaware](https://cymaware.app/about/): Who makes the apps, how they are built, and how the site is funded
+- [Contact](https://cymaware.app/contact/): Private message by email, bug reports on GitHub, Microsoft Store refunds
+- [Articles](https://cymaware.app/articles/): Guides to the apps and explainers on the ideas behind them
+- [Full text for language models](https://cymaware.app/llms-full.txt): The main pages and articles as plain text
 - [Website privacy](https://cymaware.app/privacy/): Privacy information for visitors to this website. Each app keeps its own privacy policy.
 
 ## Cymatic
@@ -29,8 +33,19 @@ A rhythm can be daily, every few days, weekly, monthly, custom, or learned from 
 - [While Ago app page](https://cymaware.app/apps/while-ago/): Features, screenshots, FAQ, and system requirements
 - [Get While Ago on the Microsoft Store](https://apps.microsoft.com/detail/9P3HGRVDRNG0): Official Store listing, one-time purchase of AUD $1.50
 - [While Ago privacy policy](https://cymaware.app/apps/while-ago/privacy/): How times and settings stay on the PC
-- [While Ago support](https://cymaware.app/apps/while-ago/support.html): Report a bug or ask a question
-- [Donate to While Ago](https://cymaware.app/apps/while-ago/donate.html): Optional support for the developer
+- [While Ago support](https://cymaware.app/apps/while-ago/support): Report a bug or ask a question
+- [Donate to While Ago](https://cymaware.app/apps/while-ago/donate): Optional support for the developer
+
+## Deep Cuts
+
+Deep Cuts is a 3D record store and video rental store played in a web browser. It is in development and not released yet. It will be free. You walk the aisles, pull cases off the shelves and turn them over: the back shows a match score out of 100 for your taste and the reasons for it. The score blends feel (45%), genre (25%), director or artist (18%) and era (7%), plus chosen moods and styles. About a quarter of each aisle restocks daily or weekly with next-best matches, obscure titles, wildcards and discoveries found from your favourites. Spotify, Last.fm, ListenBrainz, Letterboxd and Netflix history can be imported. A 2D Classic catalogue covers phones and older laptops.
+
+There is no account. Ratings, lists and settings are kept in the browser's storage on that device and are not uploaded; imported files are read in the browser. The catalogue comes from Wikidata (CC0), Discogs and ListenBrainz data dumps (CC0) and Wikipedia (CC BY-SA). The game is free; the web page it runs on shows Google ads outside the game.
+
+- [Deep Cuts app page](https://cymaware.app/apps/deep-cuts/): Features, screenshots, how the match score works, FAQ and system requirements
+- [Play Deep Cuts](https://cymaware.app/apps/deep-cuts/play/): Where the game will run, free in the browser, once it is released
+- [Deep Cuts privacy policy](https://cymaware.app/apps/deep-cuts/privacy/): What stays in the browser, which services the game contacts, and the ads on its page
+- [Deep Cuts credits](https://cymaware.app/apps/deep-cuts/credits/): Data sources, cover art, 3D models, fonts and licences
 
 ## CymaVolt
 
@@ -76,6 +91,20 @@ There is no account. People, photos, notes, and reminders stay on the device. Ev
 
 - [Evercake app page](https://cymaware.app/apps/evercake/): Features, FAQ, and system notes
 - [Evercake privacy policy](https://cymaware.app/apps/evercake/privacy/): People and photos stay on the device
+
+## Ads
+
+None of the apps show ads inside them. Cymatic and While Ago include no analytics. Deep Cuts is in development; it will be free, and the web page it runs on will show Google ads outside the game. The website cymaware.app shows Google AdSense ads and uses Google Tag Manager with Google Analytics 4. Visitors from the EEA, UK and Switzerland see a Google consent message first.
+
+## Articles
+
+- [What is cymatics? Why sound makes patterns in water](https://cymaware.app/articles/what-is-cymatics/): Cymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.
+- [Chladni plates vs water cymatics: what’s the difference?](https://cymaware.app/articles/chladni-plates-vs-water-cymatics/): Chladni plates and water dishes both turn sound into patterns, but they show opposite things. Compare how each works, what you actually see, and which suits a demo.
+- [Cymatic settings guide: every control explained](https://cymaware.app/articles/cymatic-settings-guide/): A practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.
+- [8 ways to use a cymatics music visualiser](https://cymaware.app/articles/ways-to-use-cymatic/): From background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.
+- [Tracking when you last did something vs keeping streaks](https://cymaware.app/articles/last-done-vs-streaks/): Streak trackers reward doing something every day. Many routines aren't daily. Here's why tracking the time since you last did something works better for chores, care and irregular habits.
+- [35 things worth tracking with a last-done app](https://cymaware.app/articles/things-to-track-with-while-ago/): Chores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
+- [Offline-first apps: why your data stays on your device](https://cymaware.app/articles/offline-first-apps/): What offline-first and local-first apps are, their advantages and trade-offs, how each Cymaware app handles your data, and simple habits for keeping local data safe.
 
 ## Optional
 

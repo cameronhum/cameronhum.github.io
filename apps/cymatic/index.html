@@ -1,34 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cymatic — Live Water Cymatics Music Visualiser for Windows | Cymaware</title>
+  <title>Cymatic: Water Cymatics Music Visualiser for Windows | Cymaware</title>
   <meta name="description" content="Cymatic is a real-time Windows cymatics and music visualizer. Turn PC audio or generated tones into interactive water patterns without a microphone.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="author" content="Cameron Stewart Humphries">
   <link rel="canonical" href="https://cymaware.app/apps/cymatic/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cymaware">
-  <meta property="og:title" content="Cymatic — Live Water Cymatics Music Visualiser for Windows | Cymaware">
+  <meta property="og:title" content="Cymatic: Water Cymatics Music Visualiser for Windows | Cymaware">
   <meta property="og:description" content="Cymatic is a real-time Windows cymatics and music visualizer. Turn PC audio or generated tones into interactive water patterns without a microphone.">
   <meta property="og:url" content="https://cymaware.app/apps/cymatic/">
-  <meta property="og:image" content="https://cymaware.app/apps/cymatic/media/icon.png">
+  <meta property="og:image" content="https://cymaware.app/apps/cymatic/media/share.jpg">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Cymatic — Live Water Cymatics Music Visualiser for Windows | Cymaware">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cymatic: Water Cymatics Music Visualiser for Windows | Cymaware">
   <meta name="twitter:description" content="Cymatic is a real-time Windows cymatics and music visualizer. Turn PC audio or generated tones into interactive water patterns without a microphone.">
-  <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=8">
+  <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/share.jpg">
+  <link rel="stylesheet" href="/site.css?v=9">
   <style>
     .title { display: flex; gap: 0.9rem; align-items: center; }
     .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
@@ -96,14 +102,14 @@
         "@type": "WebPage",
         "@id": "https://cymaware.app/apps/cymatic/#page",
         "url": "https://cymaware.app/apps/cymatic/",
-        "name": "Cymatic — Live Water Cymatics Music Visualiser for Windows | Cymaware",
+        "name": "Cymatic: Water Cymatics Music Visualiser for Windows | Cymaware",
         "description": "Cymatic is a real-time Windows cymatics and music visualizer. Turn PC audio or generated tones into interactive water patterns without a microphone.",
         "inLanguage": "en",
         "about": { "@id": "https://cymaware.app/apps/cymatic/#app" },
         "primaryImageOfPage": "https://cymaware.app/apps/cymatic/media/icon.webp",
         "significantLink": "https://cymaware.app/apps/cymatic/privacy/",
         "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#summary"] },
-        "dateModified": "2026-11-16"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "Person",
@@ -218,6 +224,30 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cymaware.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cymatic",
+          "item": "https://cymaware.app/apps/cymatic/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site">
@@ -225,6 +255,7 @@
       <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
       <div class="apps">
         <a href="/">Home</a>
+        <a href="/articles/">Articles</a>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -235,6 +266,7 @@
         <div class="menu">
           <button type="button" aria-expanded="false">Coming soon</button>
           <div class="menu-list">
+            <a href="/apps/deep-cuts/">Deep Cuts</a>
             <a href="/apps/cymavolt/">CymaVolt</a>
             <a href="/apps/cloud-shatter/">Cloud Shatter</a>
             <a href="/apps/catchify/">Catchify</a>
@@ -319,6 +351,14 @@
     <h2>On your PC</h2>
     <p>Cymatic runs on 64-bit Windows 10 version 2004 (build 19041) or later, including Windows 11. Sliders, colours, and the other controls are saved on this PC so they are still there the next time you open the app. They stay on this PC.</p>
     <p>There is no account and no sign-in. Cymatic does not show ads, does not include analytics, and does not send what you do to Cameron Stewart Humphries or to anyone else. It is sold on the Microsoft Store. Microsoft processes the payment.</p>
+
+    <section>
+    <h2>Guides and articles</h2>
+      <a class="post-card" href="/articles/what-is-cymatics/"><small>Cymatic · 4 min read</small><strong>What is cymatics? Why sound makes patterns in water</strong><span>Cymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.</span></a>
+      <a class="post-card" href="/articles/chladni-plates-vs-water-cymatics/"><small>Cymatic · 3 min read</small><strong>Chladni plates vs water cymatics: what’s the difference?</strong><span>Chladni plates and water dishes both turn sound into patterns, but they show opposite things. Compare how each works, what you actually see, and which suits a demo.</span></a>
+      <a class="post-card" href="/articles/cymatic-settings-guide/"><small>Cymatic · 5 min read</small><strong>Cymatic settings guide: every control explained</strong><span>A practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.</span></a>
+      <a class="post-card" href="/articles/ways-to-use-cymatic/"><small>Cymatic · 3 min read</small><strong>8 ways to use a cymatics music visualiser</strong><span>From background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.</span></a>
+    </section>
 
     <h2>FAQ</h2>
     <div class="faq">
@@ -431,7 +471,8 @@
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
-    <p><a href="/privacy/">Website privacy</a></p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
 </body>

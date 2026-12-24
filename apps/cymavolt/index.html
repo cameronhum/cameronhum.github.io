@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
@@ -22,13 +28,13 @@
   <meta property="og:title" content="CymaVolt — Guitar pedal circuit designer, coming soon | Cymaware">
   <meta property="og:description" content="CymaVolt is a guitar-pedal circuit designer in development. Wire the parts and hear the circuit. Not for sale, and not on the Microsoft Store yet.">
   <meta property="og:url" content="https://cymaware.app/apps/cymavolt/">
-  <meta property="og:image" content="https://cymaware.app/apps/cymavolt/media/icon.png">
+  <meta property="og:image" content="https://cymaware.app/apps/cymavolt/media/designer.webp">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CymaVolt — Guitar pedal circuit designer, coming soon | Cymaware">
   <meta name="twitter:description" content="CymaVolt is a guitar-pedal circuit designer in development. Wire the parts and hear the circuit. Not for sale, and not on the Microsoft Store yet.">
-  <meta name="twitter:image" content="https://cymaware.app/apps/cymavolt/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=8">
+  <meta name="twitter:image" content="https://cymaware.app/apps/cymavolt/media/designer.webp">
+  <link rel="stylesheet" href="/site.css?v=9">
   <style>
     .title { display: flex; gap: 0.9rem; align-items: center; }
     .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
@@ -89,7 +95,7 @@
         "primaryImageOfPage": "https://cymaware.app/apps/cymavolt/media/icon.webp",
         "significantLink": "https://cymaware.app/apps/cymavolt/privacy/",
         "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#summary"] },
-        "dateModified": "2026-11-16"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "Person",
@@ -180,6 +186,30 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cymaware.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CymaVolt",
+          "item": "https://cymaware.app/apps/cymavolt/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site">
@@ -187,6 +217,7 @@
       <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
       <div class="apps">
         <a href="/">Home</a>
+        <a href="/articles/">Articles</a>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -197,6 +228,7 @@
         <div class="menu">
           <button type="button" aria-expanded="false">Coming soon</button>
           <div class="menu-list">
+            <a href="/apps/deep-cuts/">Deep Cuts</a>
             <a href="/apps/cymavolt/" aria-current="page">CymaVolt</a>
             <a href="/apps/cloud-shatter/">Cloud Shatter</a>
             <a href="/apps/catchify/">Catchify</a>
@@ -256,6 +288,32 @@
 
     <h2>On this device</h2>
     <p>There is no account and no sign-in. Projects stay in this browser until you save a file or export a plugin. CymaVolt does not show ads.</p>
+
+    <section class="deep">
+    <h2>How it works</h2>
+    <p>A design in CymaVolt is a set of parts joined by wires between an input, an output and ground. Press Play and the source you chose, whether a note, an instrument, this device or a file, runs through the circuit, so you hear the result as you build. Change a resistor, a capacitor, a diode or a potentiometer and the sound changes while you listen. The waveform and frequency views show what that change did: peaks flattening as a clipper bites, or treble falling away as a filter closes.</p>
+    <p>Line and Instrument change how hard the input drives the circuit, which matters a lot for anything that clips. Bypass flips between the circuit and the dry input, so you can always compare against the original.</p>
+
+    <h2>Who it’s for</h2>
+    <ul>
+      <li><strong>Guitarists who wonder what’s inside a pedal.</strong> Open the Diode clipper, Overdrive or Fuzz demo and hear what each part does.</li>
+      <li><strong>DIY pedal builders.</strong> Try a design and its values before ordering parts or heating up a soldering iron.</li>
+      <li><strong>People learning electronics.</strong> Filters, clipping and time constants are easier to understand when you can hear them.</li>
+      <li><strong>Producers who want a custom effect.</strong> Export the finished pedal as a VST3 and use it in a DAW.</li>
+    </ul>
+
+    <h2>Design notes</h2>
+    <ul>
+      <li><strong>Sound first.</strong> The circuit is something you listen to, not a table of numbers. Every edit is heard straight away.</li>
+      <li><strong>Start from a demo.</strong> Low-pass, Diode clipper, Overdrive, Fuzz, Delay and Tremolo are ready to open, so a blank canvas is never the only starting point.</li>
+      <li><strong>Reuse what works.</strong> Block select gathers a wired section, which you can save as a block and drop into the next design.</li>
+      <li><strong>From bench to box.</strong> The enclosure designer places knobs, switches, jacks and an LED on a Hammond enclosure, so the layout is planned alongside the circuit.</li>
+      <li><strong>Your designs stay yours.</strong> No account, no upload. Projects stay in the browser, or in a .pmk file you save.</li>
+    </ul>
+
+    <h2>Status</h2>
+    <p>CymaVolt is in development and runs in the browser. It isn’t for sale yet and has no release date. Features and even the name may change before release. Bug reports and ideas are welcome through the form below.</p>
+    </section>
 
     <h2>FAQ</h2>
     <div class="faq">
@@ -364,7 +422,8 @@
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
-    <p><a href="/privacy/">Website privacy</a></p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
 </body>

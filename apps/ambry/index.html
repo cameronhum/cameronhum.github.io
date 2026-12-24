@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
@@ -22,13 +28,13 @@
   <meta property="og:title" content="Ambry — Meal list from the food you have, coming soon | Cymaware">
   <meta property="og:description" content="Ambry is a meal, pantry, and shopping list in development. Tick what you want to cook, and it lists what the house still needs to buy. Not for sale yet.">
   <meta property="og:url" content="https://cymaware.app/apps/ambry/">
-  <meta property="og:image" content="https://cymaware.app/apps/ambry/media/icon.png">
+  <meta property="og:image" content="https://cymaware.app/apps/ambry/media/meals.webp">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ambry — Meal list from the food you have, coming soon | Cymaware">
   <meta name="twitter:description" content="Ambry is a meal, pantry, and shopping list in development. Tick what you want to cook, and it lists what the house still needs to buy. Not for sale yet.">
-  <meta name="twitter:image" content="https://cymaware.app/apps/ambry/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=8">
+  <meta name="twitter:image" content="https://cymaware.app/apps/ambry/media/meals.webp">
+  <link rel="stylesheet" href="/site.css?v=9">
   <style>
     .title { display: flex; gap: 0.9rem; align-items: center; }
     .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
@@ -89,7 +95,7 @@
         "primaryImageOfPage": "https://cymaware.app/apps/ambry/media/icon.webp",
         "significantLink": "https://cymaware.app/apps/ambry/privacy/",
         "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#summary"] },
-        "dateModified": "2026-11-16"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "Person",
@@ -180,6 +186,30 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cymaware.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ambry",
+          "item": "https://cymaware.app/apps/ambry/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site">
@@ -187,6 +217,7 @@
       <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
       <div class="apps">
         <a href="/">Home</a>
+        <a href="/articles/">Articles</a>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -197,6 +228,7 @@
         <div class="menu">
           <button type="button" aria-expanded="false">Coming soon</button>
           <div class="menu-list">
+            <a href="/apps/deep-cuts/">Deep Cuts</a>
             <a href="/apps/cymavolt/">CymaVolt</a>
             <a href="/apps/cloud-shatter/">Cloud Shatter</a>
             <a href="/apps/catchify/">Catchify</a>
@@ -259,6 +291,29 @@
     <h2>On this device</h2>
     <p>With no account, meals and foods are saved in this browser and are still there the next time you open Ambry. They are not uploaded.</p>
     <p>Sign in with email or Google to keep one household. You get a code. Someone else can join with that code and see the same meals and the same cupboard. Ambry does not show ads.</p>
+
+    <section class="deep">
+    <h2>How it works</h2>
+    <p>Ambry has two sides. <strong>Meals</strong> hold ingredients and a note. <strong>Food</strong> holds what the house has (Have) and what it still needs (Get). Tick the meals you want and every ingredient is checked against the pantry and marked have or need. Cook next puts the ticked meals in an order, and To buy collects whatever is missing, with amounts and which meals it’s for. Send one line or the whole list to Get, and that’s your shopping list.</p>
+
+    <h2>Who it’s for</h2>
+    <ul>
+      <li><strong>Households that plan the week’s meals</strong> and want a shopping list that skips what’s already in the cupboard.</li>
+      <li><strong>Anyone trying to waste less food.</strong> Expiry dates call out what needs using in the next few days.</li>
+      <li><strong>Flatmates and families.</strong> Share one household with a code so everyone sees the same meals and cupboard.</li>
+    </ul>
+
+    <h2>Design notes</h2>
+    <ul>
+      <li><strong>Plan from what you have.</strong> Meals are checked against the pantry before anything goes on the list.</li>
+      <li><strong>Local until you share.</strong> Without signing in, everything stays in your browser. Signing in is only for sharing a household.</li>
+      <li><strong>Small details that save trips.</strong> Quantities, notes and expiry dates live on each food, and search covers names and notes.</li>
+      <li><strong>Calm lists.</strong> Filter to open, done or all, so the list shows just what you need right now.</li>
+    </ul>
+
+    <h2>Status</h2>
+    <p>Ambry is in development and runs in the browser. It isn’t for sale and has no release date. Features may change before release.</p>
+    </section>
 
     <h2>FAQ</h2>
     <div class="faq">
@@ -367,7 +422,8 @@
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
-    <p><a href="/privacy/">Website privacy</a></p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
 </body>

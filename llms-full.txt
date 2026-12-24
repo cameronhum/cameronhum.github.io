@@ -1,0 +1,1447 @@
+# Cymaware: full text
+
+> The main pages and articles of cymaware.app as plain text. Cymaware is a collection of independent software, utilities and games by Cameron Stewart Humphries, an Australian sole trader. The short index is at https://cymaware.app/llms.txt.
+
+---
+
+# Cymaware — Independent Apps, Software & Games
+
+Source: https://cymaware.app/
+
+## Cymaware
+
+Creative tools, practical utilities and games developed by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Deep Cuts, CymaVolt, Cloud Shatter, Catchify, Ambry, and Evercake are in development and are not for sale yet.
+
+None of the apps show ads inside them or need an account, and your data stays on your device. This website shows Google ads, which help pay for development. About Cymaware
+
+### Apps
+
+Cymatic
+Real-time Windows cymatics visualizer. Turn music and PC audio into interactive water patterns, without a microphone.
+
+Privacy
+
+While Ago
+Windows activity tracker. See when you last did things, organise routines and habits, and keep your data offline.
+
+Privacy
+
+### Upcoming
+
+In development, and not for sale yet. Names may still change.
+
+Deep Cuts
+Coming soon
+
+A walkable 3D record store and video rental store in your browser, restocked with albums, films and shows picked for your taste.
+
+CymaVolt
+Coming soon
+
+Guitar pedal circuit designer. Wire components, hear the circuit in real time, and export pedals for the bench or plugin.
+
+Cloud Shatter
+Coming soon
+
+Arcade sky combat. Sortie through cloud decks, flares, and missiles in a fast Windows dogfight game.
+
+Catchify
+Coming soon
+
+Spotify catch-up. Find newer songs from artists already in your playlists, choose the ones you missed, and add them to a playlist.
+
+Ambry
+Coming soon
+
+Meals, pantry, and a shared shopping list. A cupboard for what the house has and what it still needs.
+
+Evercake
+Coming soon
+
+Birthday calendar for Windows and Android. See who is next, set reminders, and keep photos on each person’s day.
+
+### Articles
+
+Guides to the apps and the ideas behind them.
+
+Cymatic · 4 min readWhat is cymatics? Why sound makes patterns in waterCymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.
+Cymatic · 5 min readCymatic settings guide: every control explainedA practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.
+Cymatic · 3 min read8 ways to use a cymatics music visualiserFrom background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.
+While Ago · 3 min readTracking when you last did something vs keeping streaksStreak trackers reward doing something every day. Many routines aren't daily. Here's why tracking the time since you last did something works better for chores, care and irregular habits.
+While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
+All apps · 3 min readOffline-first apps: why your data stays on your deviceWhat offline-first and local-first apps are, their advantages and trade-offs, how each Cymaware app handles your data, and simple habits for keeping local data safe.
+All articles
+
+---
+
+# About Cymaware | Independent apps by Cameron Stewart Humphries
+
+Source: https://cymaware.app/about/
+
+## About Cymaware
+
+Cymaware is a small collection of Windows apps, browser tools and games made by one person: Cameron Stewart Humphries, an independent developer in Australia.
+
+### Who makes the apps
+
+Cameron designs, builds and supports every app on this site himself. He trades as an Australian sole trader. Cymaware is the name of this website and of the collection of apps, not a separate company, so when you report a bug or send a message, it reaches the person who wrote the code.
+
+### What gets made here
+
+Two apps are released and on the Microsoft Store:
+
+- Cymatic: a water cymatics visualiser that turns PC audio into patterns in a dish of water.
+
+- While Ago: a last-done tracker that shows how long it has been since you did things.
+
+Six more are in development and not released yet:
+
+- Deep Cuts: a 3D record store and video rental store you walk around in your browser, restocked for your taste.
+
+- CymaVolt: design guitar-pedal circuits and hear them as you build.
+
+- Cloud Shatter: a side-view arcade dogfight.
+
+- Catchify: catch up on new songs from artists already in your Spotify playlists.
+
+- Ambry: meals, pantry and a shared shopping list.
+
+- Evercake: a birthday calendar for Windows and Android.
+
+### How the apps are built
+
+No account neededInstall it and use it. The only sign-in anywhere is optional, for sharing an Ambry household.
+
+Your data stays on your deviceLogs, settings, designs and lists are stored locally unless you choose to share. More on why.
+
+No ads in the appsNone of the apps show ads inside them. Cymatic and While Ago include no analytics. Deep Cuts, still in development, will be free, with ads on the web page around the game.
+
+One-time pricesCymatic and While Ago cost AUD $1.50 once on the Microsoft Store, with no subscriptions or in-app purchases. Deep Cuts will be free to play when it’s released.
+
+Honest labels“Coming soon” means it isn’t for sale yet. Pages say what’s missing, and names may still change.
+
+### How this site is paid for
+
+Development is funded by Microsoft Store sales, optional tips on Ko-fi, and Google ads shown on this website. The apps themselves don’t show ads. The website privacy page explains the tags this site uses and how consent works.
+
+### What you’ll find here
+
+- App pages with features, screenshots, FAQs and system requirements.
+
+- Articles: guides to the apps and explainers on the ideas behind them, from how cymatics works to why “last done” can beat a streak.
+
+- Privacy policies for each app, plus one for the website.
+
+### Get in touch
+
+Questions, feedback and ideas are welcome on the contact page. Bug reports can also go straight to the issue tracker on GitHub.
+
+---
+
+# Cymatic: Water Cymatics Music Visualiser for Windows | Cymaware
+
+Source: https://cymaware.app/apps/cymatic/
+
+## Cymatic
+
+by Cameron Stewart Humphries
+
+Cymatic is a Windows app by Cameron Stewart Humphries. Interactive Windows cymatics and music visualiser that turns PC audio into water patterns. A steady pitch locks the dish. Silence lets the water settle.
+
+Download Cymatic on Microsoft Store
+
+### What it can do
+
+Cymatic is a music visualiser. The picture is the water. Put sound on and the surface moves with it. Hold a note and it locks into rings, petals, and grids.
+
+- PC sound reads the audio already playing through the speakers and follows its pitch and loudness.
+
+- A built-in tone lets you set the pitch and the volume yourself.
+
+- A steady pitch locks the dish. Silence lets the water settle.
+
+- Drive, settle, wave speed, stroke, pitch follow, loudness follow, overtone, amplitude, crests, light, and ambient.
+
+- Colours: Water, Ink, Gold, Iridescent, Galaxy, Aurora, Ember, and Blood.
+
+- Surface: normal, low poly, wireframe, or dots.
+
+- Perimeter: glass, a ring, a fade, or none. Radius can be changed.
+
+- Drag to orbit, scroll to zoom, right-drag to slide. Full screen is available.
+
+- Reset water and reset camera put the dish and the view back.
+
+### Water cymatics visualizer for Windows
+
+Unlike a conventional music spectrum visualizer that displays bars or waveforms, Cymatic visualizes sound through an interactive dish of water. It responds to pitch and loudness from PC audio or its built-in tone generator, creating rings, petals, grids and other patterns.
+
+You can orbit and zoom the view, customize the appearance, and use it in full screen. No microphone, account or subscription is required.
+
+### PC sound
+
+If you choose PC sound, the app reads the audio already playing through your speakers so the dish can follow the pitch and loudness. That audio is used on this computer while the window is open. It is not recorded, not saved, and not transmitted.
+
+### Tone
+
+The built-in tone is generated on this computer. You set the pitch and the volume. Preset pitches are 48 rings, 96 petals, 190 hex, and 420 grid.
+
+### On your PC
+
+Cymatic runs on 64-bit Windows 10 version 2004 (build 19041) or later, including Windows 11. Sliders, colours, and the other controls are saved on this PC so they are still there the next time you open the app. They stay on this PC.
+
+There is no account and no sign-in. Cymatic does not show ads, does not include analytics, and does not send what you do to Cameron Stewart Humphries or to anyone else. It is sold on the Microsoft Store. Microsoft processes the payment.
+
+### Guides and articles
+
+Cymatic · 4 min readWhat is cymatics? Why sound makes patterns in waterCymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.
+Cymatic · 3 min readChladni plates vs water cymatics: what’s the difference?Chladni plates and water dishes both turn sound into patterns, but they show opposite things. Compare how each works, what you actually see, and which suits a demo.
+Cymatic · 5 min readCymatic settings guide: every control explainedA practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.
+Cymatic · 3 min read8 ways to use a cymatics music visualiserFrom background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.
+
+### FAQ
+
+What is Cymatic?
+Cymatic is a Windows app by Cameron Stewart Humphries. It is an interactive Windows cymatics and music visualiser that turns PC audio or a generated tone into water patterns.
+
+What can Cymatic do?
+It follows pitch and loudness from the PC speakers or from a built-in tone. A steady pitch locks the dish. Silence lets the water settle. You can set drive, settle, wave speed, stroke, overtone, amplitude, crests, light, and ambient. Colours are Water, Ink, Gold, Iridescent, Galaxy, Aurora, Ember, and Blood. The surface can be normal, low poly, wireframe, or dots. The perimeter can be glass, a ring, a fade, or none. You can orbit, zoom, slide, and use full screen.
+
+Does Cymatic record audio from my PC?
+No. If you choose PC sound, Cymatic reads the audio already playing through the speakers while the window is open. That audio is not recorded, not saved, and not transmitted.
+
+Does Cymatic need an account?
+No. There is no sign-in. Cymatic does not show ads and does not include analytics. Settings stay on the PC.
+
+Which versions of Windows run Cymatic?
+Cymatic runs on 64-bit Windows 10 version 2004 (build 19041) or later, including Windows 11.
+
+Where can I download Cymatic?
+Download Cymatic from the Microsoft Store. On Windows, open that link in your browser or the Store app, then select Get or Install.
+
+How much does Cymatic cost?
+Cymatic is a one-time purchase for AUD $1.50 on the Microsoft Store. There is no subscription and no in-app purchases. Microsoft processes the payment; your local price is shown on the Store listing before you buy.
+
+---
+
+# While Ago — Last-Done & Activity Tracker for Windows | Cymaware
+
+Source: https://cymaware.app/apps/while-ago/
+
+## While Ago
+
+by Cameron Stewart Humphries
+
+While Ago is a last-done and activity tracker for Windows by Cameron Stewart Humphries. This time-since tracker shows how long it has been since you logged a habit or routine—watering plants, a chore, exercise, or anything you repeat. Each activity is a card on a visual workspace; the card grows as more time passes. Organise routines in named workspaces, use list and chart views, and keep your data offline on this PC. No account. One-time purchase of AUD $1.50 on the Microsoft Store.
+
+Get While Ago on the Microsoft Store
+While Ago is a Microsoft Store app. Microsoft handles the listing. This website does not take a payment. Read the privacy policy.
+
+### What it can do
+
+While Ago is a Windows activity tracker and routine tracker. You log a habit and the card remembers when. Leave it, and the card grows with the time since you last logged it—a visual last-done tracker—so watering, a chore, or a workout is easier to notice.
+
+- Activities are cards. Marking one done writes the time and the card returns toward its home size.
+
+- The canvas pans and zooms. That view is remembered for each workspace.
+
+- Workspaces keep separate sets of cards. A new workspace starts empty.
+
+- List and Chart show the same activities another way.
+
+- An expected rhythm can be daily, every few days, weekly, monthly, custom, or learned from the gaps you have already logged.
+
+- A card can be for something you want to do more, something you want to do less, or something you only want to track.
+
+- Search, light and dark, and archive.
+
+### A Windows habit tracker with offline storage
+
+While Ago keeps the times on the computer where you type them. The cards sit in a cluster with a soft cloud behind them. You move around the canvas. Each card shows how long it has been since you logged that activity. A card that has waited longer grows, so it takes more space.
+
+You name the workspaces and the activities. You can switch workspace, change between canvas, list, and chart, and open a card to log an earlier time. The logged times stay on the PC. No account is required.
+
+### Canvas
+
+The canvas is the main view. Cards that have waited longer take more space, so the ones that have been quiet are easier to see. Drag a card to move it. The space between cards stays clear. Pan and zoom are kept for that workspace, and the first visit fits every card in view.
+
+### Workspaces
+
+Workspaces are separate canvases, and you choose the names. Personal and work are the two shown in the pictures. The names sit in the header. Adding a workspace starts it with no activities. Switching workspace jumps straight to that canvas, including its cloud, and restores the pan and zoom you left there.
+
+### List and chart
+
+List and Chart are other views of the same activities and the times you have logged. They read what is already on this PC. Changing the view does not upload the log.
+
+### Search and archive
+
+Search filters the activities by name. Archive sets a card aside and keeps its history, so the canvas can stay on the activities you still want in front of you. Light and dark is saved on this PC and is still selected the next time you open the window.
+
+### On your PC
+
+While Ago runs in a Windows desktop window on Windows 10 and Windows 11. The times, workspaces, card positions, pan and zoom, and the light or dark choice are saved on that PC so they are still there the next time you open the app. They stay on that PC, offline.
+
+There is no account and no sign-in. While Ago does not show ads, does not include analytics, and does not send what you log to Cameron Stewart Humphries or to anyone else. It is a Microsoft Store app. Microsoft handles the listing. This website does not take a payment.
+
+### Guides and articles
+
+While Ago · 3 min readTracking when you last did something vs keeping streaksStreak trackers reward doing something every day. Many routines aren't daily. Here's why tracking the time since you last did something works better for chores, care and irregular habits.
+While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
+
+### FAQ
+
+What is While Ago?
+While Ago is a local time tracker for Windows by Cameron Stewart Humphries. It shows how long it has been since you logged an activity, such as watering, a chore, exercise, or another routine. Each activity is a card, and the card grows as more time passes. You can keep custom workspaces. The times stay on the PC. There is no account. It is a Microsoft Store app.
+
+What can While Ago do?
+You log an activity and the card shows how long it has been. The card grows as more time passes. Cards sit in a cluster you can pan and zoom. Custom workspaces keep separate sets of cards, and each workspace remembers its own view. There is also a list and a chart of the logged times. You can search, switch light and dark, and archive a card. The log stays on the PC.
+
+Does While Ago need an account?
+No. There is no sign-in and no server. While Ago does not show ads and does not include analytics. The times stay on the PC.
+
+Where are the times stored?
+On Windows the app stores its data in localStorage inside the WebView that draws the window. That storage lives on the PC, under the local app data folder for com.whileago.app. It is not uploaded.
+
+Which versions of Windows run While Ago?
+While Ago is a desktop app for Windows 10 and Windows 11.
+
+Is While Ago on the Microsoft Store?
+Yes. While Ago is a Microsoft Store app. Microsoft handles the listing. This website does not take a payment. The product page and the privacy policy are on this site.
+
+How much does While Ago cost?
+While Ago is a one-time purchase for AUD $1.50 on the Microsoft Store. There is no subscription and no in-app purchases. Microsoft processes the payment; your local price is shown on the Store listing before you buy.
+
+---
+
+# Deep Cuts: 3D record and video store in your browser | Cymaware
+
+Source: https://cymaware.app/apps/deep-cuts/
+
+## Deep Cuts
+
+by Cameron Stewart Humphries
+
+Coming soon. In development, not released yet.
+
+Deep Cuts is a record store and a video rental store you walk around in your browser. Pull a case off the shelf, turn it over, and the back tells you how well it matches your taste and why it was picked. The more you rate, the better the shelves get.
+
+Works in Chrome, Edge and Firefox on a computer. The first visit downloads the game once; after that it opens from your browser's cache.
+
+### A shop that learns what you like
+
+Streaming apps put the same few hundred titles in front of everyone. Deep Cuts goes the other way: it is a shop with real aisles, where the stock on the shelves is chosen for you and changes as your taste does. It is for people who used to lose an afternoon in a record shop or a video store and miss finding things they weren't looking for.
+
+- Two stores in one. The record store has aisles from Pop and Soul to Krautrock and Ambient. The video store has films and series, from Anime to Westerns.
+
+- Walk with WASD or the arrow keys, or just click the floor and you walk there. Drag to look around. It all works with a mouse or a touchscreen alone.
+
+- Point at a case and it slides out. Click it to hold it, then turn it over: the back shows your match, why it was picked, how its feel compares with your taste, its tags and awards, and the tracklist or description.
+
+- Rate with stars, like it, or put it on your wantlist or watchlist. Every rating updates every match in the shop.
+
+- Watch a trailer or play an album's tracks right there, through YouTube's own player, or hear a 30-second preview courtesy of Apple Music.
+
+- A gadget in your hand does the rest: an MP3 player in the record store and a handheld in the video store, with the store map, search, your taste, and the other store.
+
+### How the match score works
+
+Every case carries a match out of 100. The biggest part, Feel, is how close the title is to the few things you already like that are most similar to it, so liking a wide range of things makes the match better, not blander. These are the weights. Only the parts that apply to a title are used, scaled to add up to 100:
+
+Feel45
+
+Genre25
+
+Artist22
+
+Director18
+
+Cast15
+
+Moods and styles15
+
+Your tags15
+
+Era7
+
+Five-star and one-star ratings count for more than the middle ones, and a rating slowly fades to about half its weight over a year, so the shop follows your taste as it changes. The back of each case shows the reasons as bars, so you can see why something scored 91 and something else scored 40.
+
+### Stock that turns over
+
+About a quarter of every aisle changes daily or weekly, whichever you choose. The new stock mixes your next-best matches with obscure titles and deliberate wildcards: about one title in twelve comes from a neighbouring genre that shares something you like. Anything you've rated or put on a list stays put.
+
+Each restock also goes looking for discoveries. Starting from your favourites, it follows the links between titles: the same director or lead actors, sequels and source books, the same artist, small-label mates and producers. The best of those go on the rotating shelves, each with a note saying how it was found. There is also a New Releases aisle in both stores, refreshed once a day.
+
+### Start from what you already listen to and watch
+
+The first time you visit, search for a few things you love: artists, songs and albums, or films, series, directors and actors. The shop works out your genres, moods and styles from those, and you correct anything it got wrong. If you'd rather rate titles, go through the basket on the counter instead. To go further, bring your history:
+
+- Spotify: request your data from your Spotify account's privacy settings, then pick the zip when it arrives.
+
+- Last.fm scrobbles as a CSV, or your ListenBrainz username.
+
+- Letterboxd and Netflix viewing history as CSV files.
+
+The files are read inside your browser and never uploaded. Your own ratings always win over anything imported.
+
+### Movie night and listening together
+
+Everyone in the house can have their own taste profile on the same device. Choose who's watching or listening and the shop picks titles the whole group will like, leaving out what anyone has already seen.
+
+### Classic catalogue
+
+On a phone, or a laptop that struggles with 3D, switch to the Classic catalogue: the same aisles as a fast 2D list, with search, sorting by match, critics, obscurity or newest, and your wantlist, liked and owned titles. Walk the store again whenever you like and you are back in the same aisle, holding the same title.
+
+### Your data stays in your browser
+
+There is no account. Ratings, lists, profiles and settings are kept in your browser's storage on this device and are not uploaded. Because of that, clearing this site's data in your browser deletes them, and Safari can delete them after seven days without a visit. Settings › Your data has Download a backup, which saves everything to a file on your device, and Restore from a backup, which loads it again, plus Delete all my data. Read the Deep Cuts privacy policy for everything the game contacts.
+
+### System requirements
+
+- A computer running Chrome, Edge or Firefox. Safari has not been tested yet.
+
+- A graphics chip that supports WebGL 2. Most laptops from the last eight years are fine. Settings > Graphics has a Low setting for integrated graphics.
+
+- A keyboard is optional. Everything works with a mouse or a touchscreen.
+
+- Phones and tablets: use the Classic catalogue.
+
+### FAQ
+
+What is Deep Cuts?
+Deep Cuts is a 3D record store and video rental store you walk around in your browser. You rate what you know, and the shelves show albums, films and shows picked for your taste, with a match score on every case.
+
+Is Deep Cuts free?
+It will be. Deep Cuts is still in development, and it will be free to play when it is released. The page it runs on will show ads, outside the game.
+
+Do I need an account?
+No. There is no sign-in. Your ratings, lists and settings are saved in your browser on this device.
+
+Where are my ratings saved?
+In your browser's own storage on this device. They are not uploaded. Clearing this site's data in your browser deletes them, and Safari can delete them after seven days without a visit, so use Download a backup in Settings › Your data now and then.
+
+Does importing my Spotify data upload it?
+No. The file you pick is read inside your browser. Only the artists and albums it finds are kept, in your browser's storage.
+
+Does it work on a phone?
+Yes. Phones start in the Classic catalogue, a fast 2D view of the same shelves. The walkable store is best on a computer, and you can try it any time from Walk the store.
+
+Can I listen to the albums or watch the films?
+You can watch trailers and play an album's tracks through YouTube's own embedded player, and hear 30-second album previews courtesy of Apple Music. Deep Cuts does not host music or films.
+
+### Where the catalogue comes from
+
+Albums, films, series, cast, tracklists, labels, awards and new releases come from Wikidata, which is free for anyone to use. Album styles come from the Discogs data dump, listener counts and similar artists from ListenBrainz, and descriptions and categories from Wikipedia, credited on each case. Cover art and posters are shown from the Cover Art Archive and Wikimedia, and belong to their owners. Full credits are in the game under Settings, and on the Deep Cuts credits page.
+
+---
+
+# CymaVolt — Guitar pedal circuit designer, coming soon | Cymaware
+
+Source: https://cymaware.app/apps/cymavolt/
+
+## CymaVolt
+
+by Cameron Stewart Humphries
+
+Coming soon. Not for sale yet.
+
+CymaVolt is a guitar-pedal circuit designer in development by Cameron Stewart Humphries. Place the parts, wire them to the input and the output, and hear the circuit while you change the values. It is not for sale yet.
+
+### What it can do
+
+The sound is the circuit. Change a resistance, a capacitance, or a diode, and what you hear changes with it. It is for hearing a clipper, a fuzz, or a filter before anything is soldered.
+
+- Start a new project, open a saved one, or open a demo such as Low-pass, Diode clipper, Overdrive, Fuzz, Delay, or Tremolo.
+
+- Place resistors, capacitors, diodes, and potentiometers. Drag to move them. Rotate turns a part in quarter turns.
+
+- Tap a pin, then another pin, to wire them. Open pins are hollow rings. Wire the circuit to an input, an output, and ground.
+
+- Select a part to edit its value. Drag the knob on a potentiometer, or use its slider.
+
+- Play listens to the output. Bypass switches between that and the dry input.
+
+- Waveforms and a frequency view follow what you hear.
+
+- The source can be a note, an instrument, this device, or a file. Line and Instrument change how hard the input drives the circuit.
+
+- Block select gathers parts. Save that wired section as a block in this browser, then drop it back onto the canvas.
+
+- Save and load keep the design in this browser. The file is a .pmk.
+
+- The designer places knobs, switches, jacks, and an LED on a Hammond enclosure.
+
+- Export packages that pedal as a VST3.
+
+### On this device
+
+There is no account and no sign-in. Projects stay in this browser until you save a file or export a plugin. CymaVolt does not show ads.
+
+### How it works
+
+A design in CymaVolt is a set of parts joined by wires between an input, an output and ground. Press Play and the source you chose, whether a note, an instrument, this device or a file, runs through the circuit, so you hear the result as you build. Change a resistor, a capacitor, a diode or a potentiometer and the sound changes while you listen. The waveform and frequency views show what that change did: peaks flattening as a clipper bites, or treble falling away as a filter closes.
+
+Line and Instrument change how hard the input drives the circuit, which matters a lot for anything that clips. Bypass flips between the circuit and the dry input, so you can always compare against the original.
+
+### Who it’s for
+
+- Guitarists who wonder what’s inside a pedal. Open the Diode clipper, Overdrive or Fuzz demo and hear what each part does.
+
+- DIY pedal builders. Try a design and its values before ordering parts or heating up a soldering iron.
+
+- People learning electronics. Filters, clipping and time constants are easier to understand when you can hear them.
+
+- Producers who want a custom effect. Export the finished pedal as a VST3 and use it in a DAW.
+
+### Design notes
+
+- Sound first. The circuit is something you listen to, not a table of numbers. Every edit is heard straight away.
+
+- Start from a demo. Low-pass, Diode clipper, Overdrive, Fuzz, Delay and Tremolo are ready to open, so a blank canvas is never the only starting point.
+
+- Reuse what works. Block select gathers a wired section, which you can save as a block and drop into the next design.
+
+- From bench to box. The enclosure designer places knobs, switches, jacks and an LED on a Hammond enclosure, so the layout is planned alongside the circuit.
+
+- Your designs stay yours. No account, no upload. Projects stay in the browser, or in a .pmk file you save.
+
+### Status
+
+CymaVolt is in development and runs in the browser. It isn’t for sale yet and has no release date. Features and even the name may change before release. Bug reports and ideas are welcome through the form below.
+
+### FAQ
+
+What is CymaVolt?
+CymaVolt is a guitar pedal circuit designer by Cameron Stewart Humphries. You place parts, wire them, and hear the circuit while you change it.
+
+What can CymaVolt do?
+You place resistors, capacitors, diodes, and potentiometers, and wire them to an input, an output, and ground. Play listens to the circuit. Bypass switches back to the dry input. Waveforms and a frequency view follow what you hear. The source can be a note, an instrument, a device, or a file. A design can be saved in this browser, and a wired section can be saved as a block. The designer places knobs, switches, jacks, and an LED on a Hammond enclosure. Export packages the pedal as a VST3.
+
+Does CymaVolt need an account?
+No. There is no sign-in. Designs stay in this browser.
+
+Where do the pedals go?
+They stay in this browser. You can also save a .pmk file, or export a VST3. The circuit is not uploaded.
+
+Where can I download CymaVolt?
+CymaVolt is not available yet. It is being built to run in the browser, and it is not on the Microsoft Store.
+
+How much does CymaVolt cost?
+CymaVolt is not for sale yet. It is not on the Microsoft Store.
+
+---
+
+# Cloud Shatter — Side-view arcade dogfight, coming soon | Cymaware
+
+Source: https://cymaware.app/apps/cloud-shatter/
+
+## Cloud Shatter
+
+by Cameron Stewart Humphries
+
+Coming soon. Not for sale yet.
+
+Cloud Shatter is a side-view arcade dogfight for Windows by Cameron Stewart Humphries, still in development. Fly the sortie, then come back to the hangar and fit the aircraft with the gold and gems you brought home. It is not for sale yet.
+
+### What it can do
+
+Cloud Shatter is a side-view fight in the clouds. The aircraft is one body. You pitch with it, fire along the nose, and bring home what the sortie paid. It is for short matches, from a duel up to sixteen aircraft.
+
+- A match is 1v1, 2v2, 4v4, or a free-for-all of 16. Empty seats are flown for you.
+
+- The gun, missiles, a heat missile, bombs, and flares. The gun overheats if you hold it. Flares pull a tracking missile off the aircraft.
+
+- Hits chew pixels out of the sprite. A wing stays on until the pixels holding it to the body are gone.
+
+- A stall stops the engine. Point the nose down and it comes back when the wings are flying again.
+
+- The hangar fits the engine, wing, plate, paint, a flag, an attack, support, and a booster that lasts one fight.
+
+- Mass, thrust, gun armor, blast armor, and roll change with the parts you fit.
+
+- The shop sells wooden, silver, and gold chests, and exchanges gold and gems. A win can drop a chest.
+
+- Challenges pay gold, gems, and chests for the day and the week.
+
+- Gold, gems, and the fitted aircraft stay on this PC.
+
+### On this PC
+
+There is no account and no sign-in. The hangar is saved with the game, on the computer where you play. Cloud Shatter does not show ads.
+
+### How a sortie works
+
+Each round is a loop. Pick a match, from a 1v1 duel up to a 16-aircraft free-for-all, and fly it. Whatever the sortie paid in gold, gems and chests comes home with you. In the hangar you fit new parts, which change how the aircraft flies and how much punishment it takes. Then you go again. Empty seats are flown by the game, so every mode can be played at any time.
+
+In the air, the aircraft is one body and the gun fires along the nose, so flying and aiming are the same skill. Climb too slowly and you stall, which also stops the engine. Point the nose down to get the wings flying again and the engine comes back.
+
+### Who it’s for
+
+- Players who like short sessions. A match is quick, and the hangar between fights gives each one a purpose.
+
+- Arcade flight fans. Simple controls with real ideas underneath: energy, stalls, gun heat and flare timing.
+
+- Anyone who wants to play offline. No account, no sign-in, and every seat can be filled by the game.
+
+### Design notes
+
+- Damage you can read. Hits chew pixels out of the sprite. A wing stays on until the pixels holding it are gone, so you can see how close any aircraft is to losing a part.
+
+- Choices with trade-offs. Engine, wing, plate and paint change mass, thrust, gun armour, blast armour and roll. Heavier and tougher means harder to keep fast.
+
+- Discipline over spam. The gun overheats if held, and flares only beat a missile when timed.
+
+- No real-money shop. Gold, gems and chests are earned by playing. There are no payments and no ads.
+
+### Status
+
+Cloud Shatter is a Windows game in development. It isn’t for sale, isn’t on the Microsoft Store and has no release date. Modes, parts and balance may change before release.
+
+### FAQ
+
+What is Cloud Shatter?
+Cloud Shatter is an arcade dogfight for Windows by Cameron Stewart Humphries. You fly a sortie, then fit the aircraft, open chests, and take on challenges.
+
+What can Cloud Shatter do?
+A match is 1v1, 2v2, 4v4, or a free-for-all of 16. You have a gun, missiles, a heat missile, bombs, and flares. Hits chew the aircraft, and a wing stays on until the piece holding it is gone. The hangar changes the engine, wing, plate, paint, attack, and support. The shop sells chests and exchanges gold and gems. Challenges pay gold, gems, and chests.
+
+Does Cloud Shatter need an account?
+No. There is no sign-in. The aircraft, gold, and gems stay on this PC.
+
+Where does the hangar go?
+On this PC. Gold, gems, owned parts, and the fitted aircraft are saved with the game. They are not uploaded.
+
+Where can I download Cloud Shatter?
+Cloud Shatter is not on the Microsoft Store. It is a Windows game still in development.
+
+How much does Cloud Shatter cost?
+Cloud Shatter is not for sale. Gold and gems are spent inside the game. There is no payment.
+
+---
+
+# Catchify — Spotify playlist catch-up, coming soon | Cymaware
+
+Source: https://cymaware.app/apps/catchify/
+
+## Catchify
+
+by Cameron Stewart Humphries
+
+Coming soon. Not for sale yet.
+
+Catchify is a Spotify playlist catch-up in development by Cameron Stewart Humphries. It finds newer songs from artists already in your playlists. You pick the ones you missed, and only then add them to a playlist. It is not for sale yet.
+
+### What it can do
+
+Catchify is an inbox, not an auto-updater. A scan never writes a playlist. Adding is the step that does. It is for catching new songs from artists you already keep, one track at a time.
+
+- Log in with Spotify and pick the playlists to watch, including liked songs.
+
+- Filter the sources to all, yours, the library, or liked, and search the playlist names.
+
+- Find missed music since the last added release for each artist, or inside a time window from a day to a year, or from a date you set.
+
+- The inbox lists tracks that are not already in the playlists you scanned.
+
+- Group that inbox by artist, playlist, or album. Keep albums, singles, or both, and hide remixes. Search the names.
+
+- Click, Ctrl-click, or Shift-click a range to select.
+
+- Add the selection to a new playlist or one you already have. The new playlist starts as Catchify inbox, and you can rename it.
+
+- You can play a preview of a track before you add it.
+
+### On this device
+
+Catchify has no server and no account of its own. After you log in, the Spotify tokens stay in this browser so you stay signed in. Log out to remove them. Catchify does not show ads.
+
+### How it works
+
+Catchify reads the playlists you choose, works out which artists are in them, and looks for tracks those artists released that aren’t already in those playlists. You choose how far back to look: since the last release you added for each artist, a window from a day up to a year, or from a date you set. The results land in an inbox. Nothing is added anywhere until you select tracks and choose a playlist.
+
+### Who it’s for
+
+- People who keep a few beloved playlists and keep finding out about albums months late.
+
+- Curators of themed playlists that need fresh songs from the same artists.
+
+- Anyone coming back after a break who wants to catch up on six months of releases in one sitting.
+
+### Design notes
+
+- An inbox, not an auto-updater. A scan never writes a playlist. You decide what’s added, one track at a time or a whole selection.
+
+- Only what you’re missing. Tracks already in the scanned playlists are left out, so the inbox is just the new stuff.
+
+- Sort the pile your way. Group by artist, playlist or album. Keep albums, singles or both, and hide remixes.
+
+- No middleman. Catchify has no server and no account of its own. Spotify tokens stay in your browser until you log out.
+
+### Status
+
+Catchify is in development. It’s being built to run in the browser, including as an installed site on Windows, Android or iPhone. It isn’t for sale and has no release date. Catchify is an independent app and isn’t made by or affiliated with Spotify.
+
+### FAQ
+
+What is Catchify?
+Catchify is a Spotify catch-up by Cameron Stewart Humphries. It lists newer songs from artists already in the playlists you pick, and you choose which ones to add.
+
+What can Catchify do?
+You pick playlists, including liked songs. Catchify finds tracks that are not already in those playlists, since the last added release for each artist or inside a time window you set. The inbox can be grouped by artist, playlist, or album, and filtered to albums, singles, or tracks that are not remixes. Click, Ctrl-click, or Shift-click to select, then add the selection to a new playlist or one you already have.
+
+Does Catchify need an account?
+Catchify has no account of its own. You log in with Spotify. The tokens stay in this browser.
+
+Where do the playlists go?
+Catchify has no server. A scan only reads Spotify. A playlist changes when you add the tracks you selected. Tokens stay in this browser until you log out, and you can also revoke access in your Spotify account.
+
+Where can I download Catchify?
+Catchify is not available yet. It is being built to run in the browser, including as an installed site on Windows, Android, or iPhone. It is not on the Microsoft Store.
+
+How much does Catchify cost?
+Catchify is not for sale. There is no subscription and no in-app purchase.
+
+---
+
+# Ambry — Meal list from the food you have, coming soon | Cymaware
+
+Source: https://cymaware.app/apps/ambry/
+
+## Ambry
+
+by Cameron Stewart Humphries
+
+Coming soon. Not for sale yet.
+
+Ambry is a meals, pantry, and shopping list in development by Cameron Stewart Humphries. Tick the meals you want. It checks them against what the house already has, then lists what you still need to buy. It is not for sale yet.
+
+### What it can do
+
+Ambry is the cupboard for the house. One side is the meals. The other is the food you have and the food you still need to get. It is for cooking from what is already there, and shopping only for the rest.
+
+- Add a meal, give it ingredients and a note, and tick it when you want to cook it.
+
+- Each ingredient is checked against the pantry. A match is marked have. Anything else is need.
+
+- Cook next puts the ticked meals in an order, and names what you would still have to buy.
+
+- To buy gathers the missing ingredients, the amount, and the meals they are for.
+
+- Add one line to Get, or send the whole to-buy list across.
+
+- Food is split into Have and Get. Search the names and notes. Filter to do, done, or all.
+
+- A food can carry a quantity, a note, and an expiry. Anything due in the next few days is called out.
+
+- The list stays in this browser. Sign in when you want to share one household with a code.
+
+### On this device
+
+With no account, meals and foods are saved in this browser and are still there the next time you open Ambry. They are not uploaded.
+
+Sign in with email or Google to keep one household. You get a code. Someone else can join with that code and see the same meals and the same cupboard. Ambry does not show ads.
+
+### How it works
+
+Ambry has two sides. Meals hold ingredients and a note. Food holds what the house has (Have) and what it still needs (Get). Tick the meals you want and every ingredient is checked against the pantry and marked have or need. Cook next puts the ticked meals in an order, and To buy collects whatever is missing, with amounts and which meals it’s for. Send one line or the whole list to Get, and that’s your shopping list.
+
+### Who it’s for
+
+- Households that plan the week’s meals and want a shopping list that skips what’s already in the cupboard.
+
+- Anyone trying to waste less food. Expiry dates call out what needs using in the next few days.
+
+- Flatmates and families. Share one household with a code so everyone sees the same meals and cupboard.
+
+### Design notes
+
+- Plan from what you have. Meals are checked against the pantry before anything goes on the list.
+
+- Local until you share. Without signing in, everything stays in your browser. Signing in is only for sharing a household.
+
+- Small details that save trips. Quantities, notes and expiry dates live on each food, and search covers names and notes.
+
+- Calm lists. Filter to open, done or all, so the list shows just what you need right now.
+
+### Status
+
+Ambry is in development and runs in the browser. It isn’t for sale and has no release date. Features may change before release.
+
+### FAQ
+
+What is Ambry?
+Ambry is a meals, pantry, and shopping list by Cameron Stewart Humphries. You tick the meals you want, and it shows what is already in the house and what you still need to buy.
+
+What can Ambry do?
+You keep meals and their ingredients, and a list of food you have or still need to get. Ticked meals are ordered by what you can cook next. Missing ingredients become a to-buy list, and you can send them to Get. Each food can have a note, a quantity, and an expiry. Search covers the names and notes. Open, done, and all filter the lists.
+
+Does Ambry need an account?
+No. With no sign-in, the meals and the food lists stay in this browser. Sign in with email or Google when you want a household that other people can join with a code.
+
+Where does the list go?
+Until you sign in, it stays in this browser. After you sign in, the household list, your email, and the names of members are stored so anyone with the invite code can open the same cupboard.
+
+Where can I download Ambry?
+Ambry is not available yet. It is being built to run in the browser, and it is not on the Microsoft Store.
+
+How much does Ambry cost?
+Ambry is not for sale. There is no subscription and no in-app purchase.
+
+---
+
+# Evercake: birthday reminder app, coming soon | Cymaware
+
+Source: https://cymaware.app/apps/evercake/
+
+## Evercake
+
+by Cameron Stewart Humphries
+
+Coming soon. Not for sale yet.
+
+Evercake is a birthday calendar in development by Cameron Stewart Humphries for Windows and Android. Home shows who is next. The calendar marks the day. Each person can hold a photo, a gift, and a reminder. It is not for sale yet.
+
+### What it can do
+
+Evercake is one place for other people’s days. You add someone once. The app keeps the date, and tells you when it is close. It is for birthdays you would otherwise forget, with a gift note and a reminder, and no account.
+
+- Home shows who is next.
+
+- Birthday days fill the calendar.
+
+- Add, edit, and delete a person. You can paste one in.
+
+- A person can hold a photo, a gift idea, a party note, likes, and facts.
+
+- Turn a reminder on for a birthday.
+
+- A 29 February birthday is kept on 28 February in other years.
+
+- Looks include Soft Sky, Midnight Party, Garden, and Clean Light.
+
+- Painted scenes include Garden table, Midnight toast, Meadow picnic, Jewel ballroom, Candlelit supper, Starry porch, Rose parlor, and Citrus brunch.
+
+### On your device
+
+Evercake runs on Windows and Android. People, photos, notes, and reminders stay on the device. There is no account and no sign-in. Evercake does not show ads.
+
+### How it works
+
+Add a person once, with their birthday and anything worth remembering: a photo, a gift idea, a party note, likes and facts. Home always shows who’s next, and the calendar marks every birthday so busy months are easy to spot. Turn on a reminder for anyone you don’t want to miss. Everything stays on your device.
+
+### Who it’s for
+
+- Anyone who has missed a birthday because the date was in the wrong app.
+
+- Parents keeping track of family and kids’ friends, with party notes and gift ideas in one place.
+
+- People who like giving thoughtful gifts. Note ideas the moment you hear them, then find them when the day comes.
+
+### Design notes
+
+- Private by default. A birthday list is personal information about other people. In Evercake it stays on the device, with no account.
+
+- Leap days handled. A 29 February birthday is kept on 28 February in other years, so it’s never skipped.
+
+- Worth opening. Looks such as Soft Sky, Midnight Party, Garden and Clean Light, and painted scenes like Garden table and Starry porch, make it feel like a card rather than a spreadsheet.
+
+### Status
+
+Evercake is in development for Windows and Android. It isn’t on the Microsoft Store or Google Play yet, isn’t for sale and has no release date.
+
+### FAQ
+
+What is Evercake?
+Evercake is a birthday calendar by Cameron Stewart Humphries for Windows and Android. Home shows who is next. The calendar marks the days. Each person can hold a photo, a gift idea, a party note, likes, and facts.
+
+What can Evercake do?
+You add, edit, and delete people, and you can paste a person in. A reminder can be turned on for a birthday. A 29 February birthday is kept on 28 February in other years. Looks include Soft Sky, Midnight Party, Garden, and Clean Light, plus painted scenes such as Garden table, Midnight toast, Meadow picnic, Jewel ballroom, Candlelit supper, Starry porch, Rose parlor, and Citrus brunch.
+
+Does Evercake need an account?
+No. People, photos, notes, and reminders stay on the device. There is no sign-in.
+
+Which devices run Evercake?
+Evercake is built for Windows and Android.
+
+Where can I download Evercake?
+Evercake is not on the Microsoft Store or Google Play yet.
+
+How much does Evercake cost?
+Evercake is not for sale yet. There is no subscription in the app.
+
+---
+
+# What is cymatics? Why sound makes patterns in water | Cymaware
+
+Source: https://cymaware.app/articles/what-is-cymatics/
+
+## What is cymatics? Why sound makes patterns in water
+
+By Cameron Stewart Humphries · 19 December 2026 · 4 min read
+
+Put a speaker under a shallow dish of water and play a steady tone. The surface stops looking random and settles into rings, petals or a grid of peaks. Change the pitch and the pattern breaks up, then locks into a new one. That's cymatics: sound you can see.
+
+The short version: a vibrating container sends waves across the water. They bounce off the walls and overlap. At certain pitches the outgoing and returning waves line up into a standing wave, a pattern that stays still while the water moves. Higher pitches give smaller, more detailed patterns.
+
+### Where the word comes from
+
+The Swiss doctor and researcher Hans Jenny coined the word in his 1967 book Kymatik, from the Greek kyma, meaning wave. He spent years filming sand, pastes and liquids on vibrating plates and membranes, and he gave the field its name. The experiments themselves are much older.
+
+- Robert Hooke drew a bow along the edge of a glass plate covered in flour in 1680 and watched the flour form shapes.
+
+- Ernst Chladni made the method famous in 1787. He bowed metal plates sprinkled with sand and published drawings of the figures. They are still called Chladni figures.
+
+- Michael Faraday studied vibrated liquids in 1831. He noticed that the surface ripples move at half the frequency of the shaking. Those ripples are now called Faraday waves.
+
+### Why a dish of water forms patterns
+
+When the dish vibrates, every part of the surface is pushed up and down. Waves travel outward and reflect off the rim. Most of the time the reflections arrive out of step and the surface just shimmers. At certain frequencies, called resonant modes, the returning waves arrive exactly in step with the new ones. The waves reinforce each other and the pattern holds still.
+
+Every standing wave has two kinds of place:
+
+- Nodes, which barely move at all.
+
+- Antinodes, which rise and fall the most.
+
+In water the antinodes catch the light. That's why you see bright crests arranged in rings or petals. On a sand-covered plate it works the other way round: sand is thrown off the moving parts and gathers on the still nodes.
+
+#### Rings, petals and grids
+
+A round dish allows two basic kinds of movement. Waves can move outward from the centre, which gives rings. They can also move around the dish, which divides it into wedges and gives petals. Real patterns mix the two, so you see rings cut into petals, or flowers with several layers.
+
+Push harder or go higher in pitch and something else happens. The smooth surface breaks into a lattice of peaks, often squares or hexagons. These are Faraday waves. They are the reason cymatics photos so often look like tiles, honeycomb or woven fabric.
+
+#### Why pitch changes the size of the pattern
+
+A wave's length depends on how fast it travels and how often it repeats. Raise the pitch and each wave gets shorter, so more of them fit across the dish. Low notes give a few broad rings. High notes give dense, fine detail. Move halfway between two resonant pitches and the pattern turns blurry, because no single mode wins.
+
+### Why water is the most rewarding medium
+
+Sand shows you where nothing moves. Water shows you the movement itself. It reacts the instant the sound changes, and curved, moving water reflects light in a way that makes even simple modes look alive. The downside is that real water is fussy. Small changes in depth, volume or the shape of the dish change the result, and spilled water near a speaker is never a good idea.
+
+### How Cymatic shows it
+
+Cymatic is a Windows app that simulates a dish of water driven by sound. It doesn't film real water. It models the surface and drives it with the pitch and loudness of the audio playing on your PC, or of its own built-in tone. It follows the same rules as the real thing:
+
+- A steady pitch locks the dish. Hold a note and the surface settles into a stable mode.
+
+- Changing pitch reshapes it. A new note breaks the old pattern and builds a new one.
+
+- Silence lets the water settle. Damping slowly brings the surface back to flat.
+
+The tone mode has presets named 48 rings, 96 petals, 190 hex and 420 grid. They walk through the families described above, from plain rings to a Faraday-style lattice. The settings guide explains every control.
+
+### Try it yourself
+
+- Start with a pure tone. One steady pitch gives the cleanest pattern. Music with lots of instruments gives a busier surface that keeps changing.
+
+- Sweep slowly. Raise the pitch a little at a time and watch the pattern lock, blur and lock again.
+
+- Compare low and high. Notice how the number of rings grows as the pitch rises.
+
+- Stop the sound. Watch how long the water takes to settle, then change how fast that happens.
+
+If you want to try it with real water, use a shallow dark plate on a cheap speaker, keep the volume moderate and keep the liquid away from anything plugged in. The patterns are subtle, so a strong light from one side makes them much easier to see.
+
+### Sources
+
+- Michael Faraday, “On a peculiar class of acoustical figures”, Philosophical Transactions of the Royal Society, 1831
+
+- Cymatics, Wikipedia: Hooke, Chladni and Hans Jenny
+
+- Faraday wave, Wikipedia: why the ripples move at half the driving frequency
+
+CymaticReal-time water cymatics visualiser for Windows. On the Microsoft Store.
+
+---
+
+# Chladni plates vs water cymatics: the difference | Cymaware
+
+Source: https://cymaware.app/articles/chladni-plates-vs-water-cymatics/
+
+## Chladni plates vs water cymatics: what’s the difference?
+
+By Cameron Stewart Humphries · 19 December 2026 · 3 min read
+
+Cymatics photos usually come from one of two setups. One is a metal plate covered in sand, the other is a dish of liquid. Both turn sound into shapes, but they show you opposite things. Knowing the difference makes the patterns much easier to read.
+
+### Chladni plates: a map of stillness
+
+A Chladni plate is a thin, stiff plate, usually metal, held at its centre. It is set vibrating with a violin bow along the edge, or more often today with a small driver underneath fed by a tone generator. Fine sand or salt is sprinkled on top.
+
+At a resonant frequency the plate bends in a fixed pattern. Some areas swing up and down hard, while others, along the nodal lines, stay almost still. The sand bounces off the moving areas and collects along the still lines. The figure you see is a drawing of where the plate isn't moving.
+
+Ernst Chladni catalogued these figures in the 1780s and found a rough rule. On a round plate, the frequency rises approximately with the square of how complex the pattern is, roughly the number of nodal circles plus the number of nodal diameters. In practice, each step up in detail needs a noticeably higher note than the last.
+
+### Water: a picture of movement
+
+In a dish of water the vibration passes into the liquid and becomes surface waves. You see the moving parts: crests and troughs catching the light. A Chladni plate is rigid and bends as one piece. Water is free to move, so at higher strengths it forms the square and hexagonal Faraday waves that a plate never makes. Those waves also move at half the driving frequency, which gives water patterns their slow, breathing look.
+
+### Side by side
+
+| | Chladni plate | Water dish | 
+
+| What you see | Still lines, where sand gathers | Moving crests that catch the light | 
+
+| Speed | Sand takes seconds to drift into place | Responds immediately and changes constantly | 
+
+| Typical shapes | Sharp lines, stars, grids of curves | Rings, petals, square and hex lattices | 
+
+| Good for music? | Not really. It needs a steady tone | Yes. It follows changing sound | 
+
+| Mess and setup | Sand everywhere, needs a driver and plate | Spill risk near speakers, sensitive to depth | 
+
+| Best photo | High contrast, from straight above | Low side light, from an angle | 
+
+### Reading one with the other in mind
+
+The two are more closely related than they look. In both, a resonant mode divides the surface into areas that move and areas that don't. A water pattern with eight bright petals and a Chladni figure with eight dark lines can be the same mode, seen in reverse. Once you know that, you can look at a water photo and picture where the sand would end up.
+
+### Which one should you use?
+
+- Teaching resonance step by step: a Chladni plate. Each frequency gives one clear figure that stays put for discussion.
+
+- Showing music, or how patterns change: water. It responds instantly and stays interesting with real songs.
+
+- No equipment or mess: a simulation. Cymatic is based on water, but its wireframe and dots surface styles show the shape of the wave without the shine. That makes the structure easier to read, much like a Chladni figure.
+
+### A quick demo plan
+
+- Show the 48 rings tone preset in Cymatic with the normal surface. Point out the bright rings.
+
+- Switch to the wireframe surface. The rings are now ridges and dips in a mesh, which shows where the surface rises and where it stays flat.
+
+- Move up to 96 petals, then 190 hex. Ask the audience to predict whether the next pattern will have more or less detail.
+
+- Finish with real music to show what neither a plate nor a single tone can: a pattern that never stops changing.
+
+### Sources
+
+- Ernst Chladni, Wikipedia: the bowed plate method and nodal lines
+
+- Faraday wave, Wikipedia: liquid waves at half the driving frequency
+
+- Michael Faraday, “On a peculiar class of acoustical figures”, Philosophical Transactions of the Royal Society, 1831
+
+CymaticReal-time water cymatics visualiser for Windows. On the Microsoft Store.
+
+---
+
+# Cymatic settings guide: every control explained | Cymaware
+
+Source: https://cymaware.app/articles/cymatic-settings-guide/
+
+## Cymatic settings guide: every control explained
+
+By Cameron Stewart Humphries · 19 December 2026 · 5 min read
+
+Cymatic has a dozen sliders and several looks. Each control changes one thing about how the water moves or how it's drawn, and once you know which is which, it's quick to get the look you want. This guide goes through them in the order they appear, then gives a few recipes to start from.
+
+### Choose a source first
+
+- PC sound reads whatever is already playing through your speakers and follows its pitch and loudness. You don't need a microphone. The audio is used while the window is open and is not recorded, saved or sent anywhere.
+
+- Tone generates a steady pitch on your PC. You set the pitch and volume yourself, or pick a preset: 48 rings, 96 petals, 190 hex or 420 grid. Tone is the best way to see clean, stable patterns.
+
+### How the water moves
+
+#### Drive
+
+How hard the sound pushes the water. Low drive gives gentle ripples that barely break the surface. High drive gives tall, energetic peaks and makes patterns form faster. If the dish looks chaotic with music, turn drive down before anything else.
+
+#### Settle
+
+How quickly the water calms down. Raise it and the surface goes still soon after the sound stops, which keeps patterns crisp and separate. Lower it and waves linger and overlap, giving a looser, more liquid look. The rim damps the water a little more than the centre, the way a real dish does.
+
+#### Wave speed
+
+How fast ripples travel across the dish. For the same pitch, faster waves are longer, so you get fewer, broader rings. Slower waves are shorter, which packs more detail into the dish. Try changing this when a pattern looks too busy or too plain at a pitch you like.
+
+#### Stroke
+
+The rhythm of the push. It sets how quickly the drive pulses, which changes how fast the pattern seems to breathe or slosh. Low values feel slow and heavy. High values feel like a shimmer.
+
+#### Pitch follow and Loudness follow
+
+How quickly Cymatic reacts to changes in the sound. High pitch follow jumps to every new note, which suits melodies and makes patterns change often. Low pitch follow glides between notes, which gives slow, dreamy changes. Loudness follow does the same for volume. Keep it high to see drums and accents, or low to smooth out a dynamic track.
+
+#### Overtone
+
+Adds a second, higher pattern on top of the main one while sound is playing. A little overtone makes patterns richer and less symmetrical, a bit like real instruments, which are never a pure tone. Set it to zero for the cleanest geometry.
+
+### How the water is drawn
+
+#### Amplitude and Crests
+
+Amplitude sets how far the simulated surface moves. Crests sets how tall that movement is drawn in 3D. Together they decide whether the dish looks like a calm pond or a field of spikes. For a flat, graphic look that works from directly above, keep crests low. For dramatic side-on shots, raise both.
+
+#### Light and Ambient
+
+Light is the main light that makes crests shine. Ambient is the fill light that lifts the shadows. A strong light with low ambient gives high-contrast, glossy water. Raising ambient gives a softer, flatter look that suits pale colour themes.
+
+### Looks
+
+- Colours: Water, Ink, Gold, Iridescent, Galaxy, Aurora, Ember and Blood. Water and Ink are the most realistic. Iridescent and Aurora show the shape of the pattern best, because colour changes with the angle of the surface.
+
+- Surface: normal, low poly, wireframe or dots. Wireframe and dots show the wave's structure, which is useful for teaching (see Chladni plates vs water). Low poly gives a stylised, game-like look.
+
+- Perimeter: glass, ring, fade or none, with an adjustable radius. Glass looks like a real dish. Fade and none make the pattern float, which works well for full-screen background visuals.
+
+### Camera
+
+Drag to orbit, scroll to zoom and right-drag to slide the view. Full screen hides everything except the dish. If you get lost, Reset camera brings the view back, and Reset water flattens the surface so you can start a pattern fresh. Your settings are saved on your PC and are still there next time.
+
+### Recipes to start from
+
+| Goal | Try this | 
+
+| Crisp geometry for screenshots | Tone, 96 petals or 190 hex. High settle, overtone 0, Iridescent, glass perimeter. View from straight above. | 
+
+| Calm background while you work | PC sound with ambient music. Low drive, low pitch follow, low loudness follow. Water or Ink, fade perimeter, full screen. | 
+
+| Party visuals on a TV | PC sound. Medium-high drive, high loudness follow so beats show, a little overtone. Galaxy or Ember, no perimeter. | 
+
+| Teaching waves | Tone, step through all four presets. Wireframe surface, high settle, overtone 0, so each pattern is clear. | 
+
+| Liquid, dreamy motion | Low settle, slow wave speed, low stroke, low pitch follow. Aurora colours. | 
+
+### When something looks wrong
+
+- Nothing moves with PC sound: check that audio is actually playing through the default output device, and that the volume isn't muted.
+
+- Patterns never lock with music: that's normal for busy mixes. Lower pitch follow, or use a track with long held notes.
+
+- Everything is spiky noise: lower drive and amplitude, and raise settle.
+
+- Patterns look flat and dull: raise light, lower ambient, and orbit to a lower angle so the crests catch the light.
+
+CymaticReal-time water cymatics visualiser for Windows. On the Microsoft Store.
+
+---
+
+# 8 ways to use a cymatics music visualiser | Cymaware
+
+Source: https://cymaware.app/articles/ways-to-use-cymatic/
+
+## 8 ways to use a cymatics music visualiser
+
+By Cameron Stewart Humphries · 19 December 2026 · 3 min read
+
+Most music visualisers draw bars or a waveform. Cymatic draws a dish of water that moves with the sound, which turns out to be useful in more places than you'd expect. Here are eight, with the settings that suit each one.
+
+### 1. A visualiser while you listen
+
+The obvious one, and still the best. Set the source to PC sound and play anything: a streaming service, a local file or a video. Cymatic follows the pitch and loudness of whatever comes out of your speakers. You don't need a microphone or any extra setup, and the audio is not recorded or saved.
+
+### 2. Background visuals on a second screen or TV
+
+Full screen with the fade or none perimeter turns the dish into an ambient display. Lower drive and pitch follow so it drifts rather than flickers. It suits a spare monitor, a TV behind a desk, or a room where music is playing for hours.
+
+### 3. Parties and small events
+
+For dancing, you want the beat to show. Raise loudness follow so the surface jumps on drums, give drive a boost, and pick a strong colour such as Galaxy or Ember. Plug the PC into a TV or projector and go full screen. Rotating the camera every so often keeps it fresh.
+
+### 4. Teaching sound and waves
+
+Cymatics is one of the clearest ways to show that sound is vibration and that pitch is frequency. With the built-in tone you control the variables directly:
+
+- Step through the 48 rings, 96 petals, 190 hex and 420 grid presets to show that higher frequencies give finer patterns.
+
+- Stop the tone and let the class watch damping happen, then change settle and repeat.
+
+- Switch to the wireframe surface to talk about nodes and antinodes. What is cymatics? covers the background.
+
+It runs offline, needs no account, and nothing a class does leaves the PC.
+
+### 5. A calm focus or wind-down screen
+
+A slow dish of water is easy to look at. Pair ambient music or a single steady tone with high settle, low drive and the Water or Ink colours for something calm on screen while you read, stretch or wind down. It's a visual, not a treatment, but plenty of people find a slowly changing pattern more restful than a busy screen.
+
+### 6. Wallpapers, artwork and thumbnails
+
+Lock a pattern with a tone preset, raise settle so it holds still, orbit to a good angle and take a screenshot. Iridescent and Gold give the most striking stills. Low poly and dots make good abstract backgrounds. Try different perimeters: glass looks like a product shot, while none gives a clean pattern for cropping.
+
+### 7. Livestream and recording backdrops
+
+Because Cymatic is an ordinary window, it can be captured like any other window in recording or streaming software. It works as a backdrop for music streams, a "starting soon" screen, or the visual for an audio-only track. Hide the controls with full screen and choose a perimeter that suits your layout.
+
+### 8. Hearing your own music differently
+
+Musicians often find it interesting to watch their own playing. Held notes lock the dish. Fast runs keep it churning. A clean sine-like synth draws neat geometry, while distorted guitars and dense mixes break it up. It's a quick, visual way to notice how much a track sustains and how much it moves.
+
+### What music makes the best patterns?
+
+Cymatic responds to pitch and loudness, so anything works. Some music is more rewarding than others:
+
+- Best: long held notes, drones, ambient, solo voice, solo piano or strings, slow synth pads. The dish has time to lock.
+
+- Great for energy: electronic music with a clear kick drum. Raise loudness follow.
+
+- Busiest: dense rock and metal mixes. The water stays restless. Lower pitch follow to calm it down.
+
+- For pure geometry: skip music and use the built-in tone.
+
+Every control is explained in the Cymatic settings guide.
+
+CymaticReal-time water cymatics visualiser for Windows. On the Microsoft Store.
+
+---
+
+# Last-done tracking vs keeping streaks | Cymaware
+
+Source: https://cymaware.app/articles/last-done-vs-streaks/
+
+## Tracking when you last did something vs keeping streaks
+
+By Cameron Stewart Humphries · 19 December 2026 · 3 min read
+
+Most habit apps are built around the streak: do the thing every day, watch the number climb, and try not to break the chain. Streaks work for some goals. But a lot of what people want to keep track of isn't daily, and for those things a streak is the wrong tool.
+
+### What streaks are good at
+
+A streak turns a daily habit into a game. The longer it runs, the more it costs to break, and that cost keeps you going. For anything that really should happen every day, like practising an instrument, a daily walk or a language lesson, a streak gives a clear goal and a clear reward.
+
+### Where streaks fall apart
+
+- Most routines aren't daily. You water plants every few days, change the sheets weekly, descale the kettle monthly and get a haircut every couple of months. A daily streak can't express any of that.
+
+- Breaking a streak feels like failure. Miss one day and the counter drops to zero. Many people quit the whole habit at that point, even though one missed day barely matters.
+
+- Streaks don't answer the real question. For many tasks what you actually want to know is "When did I last do this?" Memory is bad at it. Was the filter changed in March or in June?
+
+- Some habits are ones you want to do less. A streak can't celebrate a long gap since your last takeaway or impulse buy.
+
+### The alternative: time since last done
+
+A last-done tracker records when each thing happened and shows how long it has been. There's no chain to break and no score to lose. The number simply grows until you do the thing again, then starts over. That small change makes it work for everything streaks can't handle:
+
+- Irregular routines fit naturally. Each item can have its own rhythm.
+
+- Missing a day isn't punished. "9 days" is just information, not a reset.
+
+- It answers "when did I last…?" directly, with a log you can scroll back through.
+
+- "Do less" goals work too. For something you're cutting back on, a long time since is the win.
+
+### How While Ago does it
+
+While Ago is a Windows last-done tracker built around this idea. Each activity is a card on a canvas, and the card grows as time passes. Things you haven't done in a while take up more space, so they catch your eye without a notification or a guilt-trip.
+
+- Rhythms say how often you expect to do something: daily, every few days, weekly, monthly, custom, or learned from the gaps you've already logged.
+
+- Each card has a direction: something to do more, something to do less, or something you only want to track.
+
+- Workspaces keep separate canvases, such as personal and work.
+
+- List and chart views show the same log another way, for when you want the history rather than the picture.
+
+- Archive sets a card aside without losing its history, which is handy for seasonal tasks.
+
+Everything stays on your PC. There's no account, no server and no analytics.
+
+### Which should you use?
+
+| If the goal is… | Use | 
+
+| Something every single day, where consistency is the point | A streak | 
+
+| Something on a loose or irregular schedule | Time since last done | 
+
+| Remembering when a chore or check was last done | Time since last done | 
+
+| Doing something less often | Time since last done | 
+
+| Motivation through a game | A streak | 
+
+Plenty of people use both: a streak for the one daily habit they're building, and a last-done tracker for the long tail of everything else. For a list of ideas, see things worth tracking with a last-done app.
+
+While AgoLast-done and activity tracker for Windows. On the Microsoft Store.
+
+---
+
+# 35 things worth tracking with a last-done app | Cymaware
+
+Source: https://cymaware.app/articles/things-to-track-with-while-ago/
+
+## 35 things worth tracking with a last-done app
+
+By Cameron Stewart Humphries · 19 December 2026 · 3 min read
+
+A last-done tracker earns its place with the things you forget, not the things you do daily. Here are 35 ideas grouped by area, each with a sensible starting rhythm. In While Ago you can set the rhythm yourself, or leave it to be learned from the gaps you log.
+
+### Around the house
+
+- Water the plants: every few days, or learned per plant.
+
+- Change the bed sheets: weekly.
+
+- Clean out the fridge: weekly to fortnightly.
+
+- Descale the kettle or coffee machine: monthly.
+
+- Clean the shower drain: monthly.
+
+- Replace the water filter: custom, as the maker recommends.
+
+- Test the smoke alarms: monthly.
+
+- Wash the bins: monthly.
+
+- Clean the air-conditioner or heater filter: custom, seasonal.
+
+- Flip or rotate the mattress: custom, every few months.
+
+### Car, bike and gear
+
+- Check tyre pressure: monthly.
+
+- Wash the car: learned.
+
+- Check oil and coolant: monthly.
+
+- Lube the bike chain: learned, after rides.
+
+- Charge rarely used batteries (power tools, camping lights): custom.
+
+### People
+
+- Call your parents or grandparents: weekly.
+
+- Message a friend you've drifted from: monthly.
+
+- Plan a date night: fortnightly.
+
+- Catch up with a mentor or old colleague: every few months.
+
+- Visit a relative who lives further away: learned.
+
+These are where a growing card helps most. It's easy to lose track of how long it's been since you spoke to someone.
+
+### Looking after yourself
+
+- Go for a walk: every few days.
+
+- Exercise or stretch: learned.
+
+- Read a book: every few days.
+
+- Get a haircut: custom, every 4–8 weeks.
+
+- Replace your toothbrush: custom, every three months.
+
+- Book a dental check-up: custom.
+
+- Cook something new: monthly.
+
+### Work and admin
+
+- Back up your files: weekly.
+
+- Send invoices or do your bookkeeping: custom.
+
+- Update software and drivers: monthly.
+
+- Clean up your inbox or downloads folder: weekly.
+
+- Review subscriptions and budget: monthly.
+
+- Check your password manager's security report: every few months.
+
+### Things to do less
+
+Set these cards to do less. For these, a long time since is good news.
+
+- Order takeaway
+
+- Make an impulse purchase
+
+- Stay up past midnight
+
+### Tips for setting it up
+
+- Start small. Add five to ten cards, not fifty. You can always add more once the habit of logging sticks.
+
+- Use workspaces. Keep Personal and Work apart, or make one for the house, one for the car and one for people. Each workspace has its own canvas and remembers where you left the view.
+
+- Let rhythms learn. If you're not sure how often you water a plant, log it a few times and let While Ago learn the gap.
+
+- Log late entries honestly. Open a card to log an earlier time if you forgot to tap it on the day.
+
+- Archive seasonal cards. Garden tasks in winter or heater filters in summer can be archived and brought back with their history.
+
+- Glance, don't nag. The biggest cards are the ones that have waited longest. A quick look at the canvas is often enough.
+
+Why this beats a streak for most of the list is covered in last done vs streaks.
+
+While AgoLast-done and activity tracker for Windows. On the Microsoft Store.
+
+---
+
+# Offline-first apps: why your data stays on your device | Cymaware
+
+Source: https://cymaware.app/articles/offline-first-apps/
+
+## Offline-first apps: why your data stays on your device
+
+By Cameron Stewart Humphries · 19 December 2026 · 3 min read
+
+Many apps today need an account, store your data on a company's servers and stop working without the internet. The Cymaware apps mostly go the other way: your data stays on your device unless you choose otherwise. This article explains what that means, why it's worth doing, and what it costs.
+
+### What offline-first means
+
+An offline-first app, also called local-first, keeps its main copy of your data on your own computer or phone. It works with no internet connection, and any syncing or sharing is extra rather than required. Compare that with a typical cloud app, where the real data lives on a server and your device shows a view of it.
+
+### The advantages
+
+- Privacy. Data that never leaves your device can't leak from someone else's server, be analysed for advertising, or be handed over.
+
+- No account. There's no password to manage and no email to hand over. You install and start using it.
+
+- Speed. Everything happens locally, with no loading spinners waiting on a server.
+
+- Works anywhere. On a plane, in the bush, or when the Wi-Fi drops.
+
+- It lasts. If a company shuts its servers, a cloud app can stop working. A local app keeps running.
+
+### The trade-offs
+
+- Backups are your job. If the device dies and you have no backup, the data goes with it.
+
+- No automatic sync. Data on your desktop isn't on your laptop unless the app offers a way to move it.
+
+- Sharing needs a server. Shared lists between people need somewhere to meet, which is why Ambry offers an optional household.
+
+### How each Cymaware app handles data
+
+| App | Where your data lives | 
+
+| Cymatic | Settings are saved on the PC. PC audio is read while the window is open and is not recorded, saved or sent. | 
+
+| While Ago | Times, notes, workspaces and settings are stored locally on the PC, under the local app data folder for com.whileago.app. No server. | 
+
+| Deep Cuts | Ratings, lists and settings stay in the browser's storage on the device. Imported listening and watching history is read in the browser and not uploaded. Still in development. | 
+
+| CymaVolt | Projects stay in the browser until you save a .pmk file or export a VST3. | 
+
+| Cloud Shatter | Gold, gems, parts and the fitted aircraft are saved with the game on the PC. | 
+
+| Catchify | No server of its own. Spotify tokens stay in the browser until you log out. | 
+
+| Ambry | Stays in the browser, unless you sign in to share a household with a code. | 
+
+| Evercake | People, photos, notes and reminders stay on the device. | 
+
+None of the apps show ads inside them. Deep Cuts, still in development, will run on a web page that shows ads around the game. Cymatic and While Ago include no analytics. Each app's privacy policy has the details.
+
+### The website is different
+
+To be clear: this website does use Google Tag Manager, Google Analytics and Google AdSense, which help pay for development. The apps don't show ads inside them, though the Deep Cuts play page will show ads around the game. The website privacy page explains what the site uses and how consent works.
+
+### Habits for keeping local data safe
+
+- Back up your user folder. Windows File History, or any backup tool that includes your user profile, covers app data stored on the PC.
+
+- Save files where the app offers them. For example, CymaVolt's .pmk files can live in a backed-up or synced folder.
+
+- Be careful clearing browser data. Browser-based apps such as Catchify, Ambry and CymaVolt keep data in site storage. Clearing "site data" for them removes it.
+
+- Before replacing a device, check how each app's data moves, and keep the old device until you've confirmed everything is across.

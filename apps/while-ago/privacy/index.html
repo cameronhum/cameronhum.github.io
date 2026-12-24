@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
@@ -42,7 +48,7 @@
         "inLanguage": "en",
         "about": { "@id": "https://cymaware.app/apps/while-ago/#app" },
         "isPartOf": { "@id": "https://cymaware.app/apps/while-ago/#page" },
-        "dateModified": "2026-11-16",
+        "dateModified": "2026-12-19",
         "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#summary"] }
       },
       {
@@ -53,6 +59,36 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cymaware.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "While Ago",
+          "item": "https://cymaware.app/apps/while-ago/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Privacy policy",
+          "item": "https://cymaware.app/apps/while-ago/privacy/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="site">
@@ -60,6 +96,7 @@
       <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
       <div class="apps">
         <a href="/">Home</a>
+        <a href="/articles/">Articles</a>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -70,6 +107,7 @@
         <div class="menu">
           <button type="button" aria-expanded="false">Coming soon</button>
           <div class="menu-list">
+            <a href="/apps/deep-cuts/">Deep Cuts</a>
             <a href="/apps/cymavolt/">CymaVolt</a>
             <a href="/apps/cloud-shatter/">Cloud Shatter</a>
             <a href="/apps/catchify/">Catchify</a>
@@ -118,7 +156,7 @@
       <h2>What leaves the PC only if you choose</h2>
       <p>A few actions are separate from the tracker, and only happen when you take them.</p>
       <p>The bug report on the <a href="/apps/while-ago/#support">While Ago page</a> opens a GitHub issue form. It sends the text you type, and it does not attach your activities, times, or notes. A GitHub account is GitHub’s. While Ago does not receive your GitHub password. Leave the activity log out of the message.</p>
-      <p>The Ko-fi link opens another site. A gift there is optional. While Ago does not send the activity log to Ko-fi, and a gift does not create a While Ago account. The <a href="/apps/while-ago/donate.html">donate page</a> does not take a payment itself.</p>
+      <p>The Ko-fi link opens another site. A gift there is optional. While Ago does not send the activity log to Ko-fi, and a gift does not create a While Ago account. The <a href="/apps/while-ago/donate">donate page</a> does not take a payment itself.</p>
       <p>This website is a set of static pages. It does not ask you to sign in, and it does not run the tracker.</p>
 
       <h2>Microsoft Store</h2>
@@ -142,7 +180,8 @@
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
-    <p><a href="/privacy/">Website privacy</a></p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
 </body>

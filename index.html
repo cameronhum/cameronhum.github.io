@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
@@ -24,12 +30,12 @@
   <meta property="og:title" content="Cymaware — Independent Apps, Software &amp; Games">
   <meta property="og:description" content="Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Other apps are in development.">
   <meta property="og:url" content="https://cymaware.app/">
-  <meta property="og:image" content="https://cymaware.app/apps/cymatic/media/icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://cymaware.app/apps/cymatic/media/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cymaware — Independent Apps, Software &amp; Games">
   <meta name="twitter:description" content="Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Other apps are in development.">
-  <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=8">
+  <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/share.jpg">
+  <link rel="stylesheet" href="/site.css?v=9">
   <style>
     a.app { display: flex; gap: 0.9rem; align-items: center; margin-top: 0.7rem; padding: 0.95rem; background: #f5f5f7; border-radius: 18px; text-decoration: none; color: inherit; }
     a.app:hover { background: #ececf1; text-decoration: none; }
@@ -64,7 +70,7 @@
         "@id": "https://cymaware.app/#website",
         "url": "https://cymaware.app/",
         "name": "Cymaware",
-        "description": "Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Other apps are in development.",
+        "description": "Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store, Deep Cuts and other apps are in development.",
         "inLanguage": "en",
         "publisher": { "@id": "https://cymaware.app/#cameron" }
       },
@@ -73,11 +79,11 @@
         "@id": "https://cymaware.app/#page",
         "url": "https://cymaware.app/",
         "name": "Cymaware — Independent Apps, Software & Games",
-        "description": "Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Other apps are in development.",
+        "description": "Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store, Deep Cuts and other apps are in development.",
         "inLanguage": "en",
         "isPartOf": { "@id": "https://cymaware.app/#website" },
         "about": { "@id": "https://cymaware.app/#cameron" },
-        "dateModified": "2026-11-16"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "Person",
@@ -111,34 +117,41 @@
           {
             "@type": "ListItem",
             "position": 3,
+            "name": "Deep Cuts",
+            "description": "Coming soon. 3D record store and video rental store played in the browser, restocked for your taste.",
+            "url": "https://cymaware.app/apps/deep-cuts/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "CymaVolt",
             "description": "Guitar pedal circuit designer, coming soon. Wire components and hear the circuit.",
             "url": "https://cymaware.app/apps/cymavolt/"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Cloud Shatter",
             "description": "Arcade sky combat for Windows, coming soon.",
             "url": "https://cymaware.app/apps/cloud-shatter/"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Catchify",
             "description": "Spotify catch-up, coming soon. Find newer songs from artists already in your playlists.",
             "url": "https://cymaware.app/apps/catchify/"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Ambry",
             "description": "Meals, pantry, and a shared shopping list, coming soon.",
             "url": "https://cymaware.app/apps/ambry/"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "Evercake",
             "description": "Birthday calendar for Windows and Android, coming soon.",
             "url": "https://cymaware.app/apps/evercake/"
@@ -155,6 +168,7 @@
       <a class="brand" href="/"><img src="/favicon.svg" width="28" height="28" alt="">Cymaware</a>
       <div class="apps">
         <a href="/" aria-current="page">Home</a>
+        <a href="/articles/">Articles</a>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -165,6 +179,7 @@
         <div class="menu">
           <button type="button" aria-expanded="false">Coming soon</button>
           <div class="menu-list">
+            <a href="/apps/deep-cuts/">Deep Cuts</a>
             <a href="/apps/cymavolt/">CymaVolt</a>
             <a href="/apps/cloud-shatter/">Cloud Shatter</a>
             <a href="/apps/catchify/">Catchify</a>
@@ -177,7 +192,8 @@
   </header>
   <main>
     <h1>Cymaware</h1>
-    <p class="lead">Creative tools, practical utilities and games developed by Cameron Stewart Humphries. <a href="/apps/cymatic/">Cymatic</a> and <a href="/apps/while-ago/">While Ago</a> are on the Microsoft Store. <a href="/apps/cymavolt/">CymaVolt</a>, <a href="/apps/cloud-shatter/">Cloud Shatter</a>, <a href="/apps/catchify/">Catchify</a>, <a href="/apps/ambry/">Ambry</a>, and <a href="/apps/evercake/">Evercake</a> are in development and are not for sale yet.</p>
+    <p class="lead">Creative tools, practical utilities and games developed by Cameron Stewart Humphries. <a href="/apps/cymatic/">Cymatic</a> and <a href="/apps/while-ago/">While Ago</a> are on the Microsoft Store. <a href="/apps/deep-cuts/">Deep Cuts</a>, <a href="/apps/cymavolt/">CymaVolt</a>, <a href="/apps/cloud-shatter/">Cloud Shatter</a>, <a href="/apps/catchify/">Catchify</a>, <a href="/apps/ambry/">Ambry</a>, and <a href="/apps/evercake/">Evercake</a> are in development and are not for sale yet.</p>
+    <p class="noads">None of the apps show ads inside them or need an account, and your data stays on your device. This website shows Google ads, which help pay for development. <a href="/about/">About Cymaware</a></p>
     <h2>Apps</h2>
     <div class="app-row">
       <a class="main" href="/apps/cymatic/">
@@ -203,6 +219,18 @@
     <h2 id="upcoming">Upcoming</h2>
     <p class="section-note">In development, and not for sale yet. Names may still change.</p>
 
+    <div class="app-row">
+      <a class="main" href="/apps/deep-cuts/">
+        <img src="/apps/deep-cuts/media/icon.webp" width="144" height="144" alt="Deep Cuts icon">
+        <span>
+          <span class="title-line">
+            <strong>Deep Cuts</strong>
+            <span class="soon">Coming soon</span>
+          </span>
+          <span class="what">A walkable 3D record store and video rental store in your browser, restocked with albums, films and shows picked for your taste.</span>
+        </span>
+      </a>
+    </div>
     <div class="app-row">
       <a class="main" href="/apps/cymavolt/">
         <img src="/apps/cymavolt/media/icon.webp" width="144" height="144" alt="">
@@ -263,11 +291,23 @@
         </span>
       </a>
     </div>
+    <section>
+    <h2 id="articles">Articles</h2>
+    <p class="section-note">Guides to the apps and the ideas behind them.</p>
+      <a class="post-card" href="/articles/what-is-cymatics/"><small>Cymatic · 4 min read</small><strong>What is cymatics? Why sound makes patterns in water</strong><span>Cymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.</span></a>
+      <a class="post-card" href="/articles/cymatic-settings-guide/"><small>Cymatic · 5 min read</small><strong>Cymatic settings guide: every control explained</strong><span>A practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.</span></a>
+      <a class="post-card" href="/articles/ways-to-use-cymatic/"><small>Cymatic · 3 min read</small><strong>8 ways to use a cymatics music visualiser</strong><span>From background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.</span></a>
+      <a class="post-card" href="/articles/last-done-vs-streaks/"><small>While Ago · 3 min read</small><strong>Tracking when you last did something vs keeping streaks</strong><span>Streak trackers reward doing something every day. Many routines aren&#x27;t daily. Here&#x27;s why tracking the time since you last did something works better for chores, care and irregular habits.</span></a>
+      <a class="post-card" href="/articles/things-to-track-with-while-ago/"><small>While Ago · 3 min read</small><strong>35 things worth tracking with a last-done app</strong><span>Chores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.</span></a>
+      <a class="post-card" href="/articles/offline-first-apps/"><small>All apps · 3 min read</small><strong>Offline-first apps: why your data stays on your device</strong><span>What offline-first and local-first apps are, their advantages and trade-offs, how each Cymaware app handles your data, and simple habits for keeping local data safe.</span></a>
+    <p class="all"><a href="/articles/">All articles</a></p>
+    </section>
   </main>
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
-    <p><a href="/privacy/">Website privacy</a></p>
+    <p class="ads-note">The apps don’t show ads inside them. This website does: Google ads here help pay for development.</p>
+    <p class="links"><a href="/articles/">Articles</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
 </body>
