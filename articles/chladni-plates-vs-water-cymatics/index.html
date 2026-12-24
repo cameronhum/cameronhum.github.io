@@ -35,7 +35,7 @@
   <meta name="twitter:title" content="Chladni plates vs water cymatics: the difference | Cymaware">
   <meta name="twitter:description" content="Chladni plates and water dishes both turn sound into patterns, but they show opposite things. Compare how each works, what you actually see, and which suits a demo.">
   <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/dish-wire.webp">
-  <link rel="stylesheet" href="/site.css?v=12">
+  <link rel="stylesheet" href="/site.css?v=13">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -102,7 +102,14 @@
       <div class="apps">
         <a href="/">Home</a>
         <a href="/articles/" aria-current="page">Articles</a>
-        <a href="https://labs.cymaware.app/">Labs</a>
+        <div class="menu">
+          <button type="button" aria-expanded="false">Labs</button>
+          <div class="menu-list">
+            <a href="https://labs.cymaware.app/gobblesmith/play/">Gobblesmith</a>
+            <a href="https://labs.cymaware.app/fusewall/play/">Fusewall</a>
+            <a href="https://labs.cymaware.app/">Labs homepage</a>
+          </div>
+        </div>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -135,10 +142,10 @@
 <h2>Chladni plates: a map of stillness</h2>
 <p>A Chladni plate is a thin, stiff plate, usually metal, held at its centre. It is set vibrating with a violin bow along the edge, or more often today with a small driver underneath fed by a tone generator. Fine sand or salt is sprinkled on top.</p>
 <p>At a resonant frequency the plate bends in a fixed pattern. Some areas swing up and down hard, while others, along the <em>nodal lines</em>, stay almost still. The sand bounces off the moving areas and collects along the still lines. The figure you see is a drawing of where the plate <strong>isn't</strong> moving.</p>
-<p>Ernst Chladni catalogued these figures in the 1780s and found a rough rule. On a round plate, the frequency rises approximately with the square of how complex the pattern is, roughly the number of nodal circles plus the number of nodal diameters. In practice, each step up in detail needs a noticeably higher note than the last.</p>
+<p>Ernst Chladni catalogued these figures in the 1780s and found a rough rule. On a round plate, the frequency rises approximately with the square of a simple count: the number of nodal diameters plus twice the number of nodal circles. In practice, each step up in detail needs a noticeably higher note than the last.</p>
 
 <h2>Water: a picture of movement</h2>
-<p>In a dish of water the vibration passes into the liquid and becomes surface waves. You see the <strong>moving</strong> parts: crests and troughs catching the light. A Chladni plate is rigid and bends as one piece. Water is free to move, so at higher strengths it forms the square and hexagonal Faraday waves that a plate never makes. Those waves also move at half the driving frequency, which gives water patterns their slow, breathing look.</p>
+<p>In a dish of water the vibration passes into the liquid and becomes surface waves. You see the <strong>moving</strong> parts: crests and troughs catching the light. A Chladni plate is rigid and bends as one piece. Water is free to move, so at higher strengths it forms the square and hexagonal Faraday waves that a plate never makes. Those waves rise and fall at half the driving frequency.</p>
 
 <h2>Side by side</h2>
 <div class="table-wrap">
@@ -175,6 +182,7 @@
 <h2>Sources</h2>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Ernst_Chladni">Ernst Chladni</a>, Wikipedia: the bowed plate method and nodal lines</li>
+<li><a href="https://en.wikipedia.org/wiki/Chladni%27s_law">Chladni’s law</a>, Wikipedia: how pitch relates to nodal circles and diameters</li>
 <li><a href="https://en.wikipedia.org/wiki/Faraday_wave">Faraday wave</a>, Wikipedia: liquid waves at half the driving frequency</li>
 <li><a href="https://doi.org/10.1098/rstl.1831.0018">Michael Faraday, “On a peculiar class of acoustical figures”</a>, Philosophical Transactions of the Royal Society, 1831</li>
 </ul>

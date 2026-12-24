@@ -70,7 +70,7 @@ Cymatic · 4 min readWhat is cymatics? Why sound makes patterns in waterCymatics
 Cymatic · 5 min readCymatic settings guide: every control explainedA practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.
 Cymatic · 3 min read8 ways to use a cymatics music visualiserFrom background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.
 While Ago · 3 min readTracking when you last did something vs keeping streaksStreak trackers reward doing something every day. Many routines aren't daily. Here's why tracking the time since you last did something works better for chores, care and irregular habits.
-While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
+While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 36 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
 All apps · 3 min readOffline-first apps: why your data stays on your deviceWhat offline-first and local-first apps are, their advantages and trade-offs, how each Cymaware app handles your data, and simple habits for keeping local data safe.
 All articles
 
@@ -292,7 +292,7 @@ There is no account and no sign-in. While Ago does not show ads, does not includ
 ### Guides and articles
 
 While Ago · 3 min readTracking when you last did something vs keeping streaksStreak trackers reward doing something every day. Many routines aren't daily. Here's why tracking the time since you last did something works better for chores, care and irregular habits.
-While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
+While Ago · 3 min read35 things worth tracking with a last-done appChores, maintenance, people, self-care and work: 36 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.
 
 ### FAQ
 
@@ -976,11 +976,11 @@ A Chladni plate is a thin, stiff plate, usually metal, held at its centre. It is
 
 At a resonant frequency the plate bends in a fixed pattern. Some areas swing up and down hard, while others, along the nodal lines, stay almost still. The sand bounces off the moving areas and collects along the still lines. The figure you see is a drawing of where the plate isn't moving.
 
-Ernst Chladni catalogued these figures in the 1780s and found a rough rule. On a round plate, the frequency rises approximately with the square of how complex the pattern is, roughly the number of nodal circles plus the number of nodal diameters. In practice, each step up in detail needs a noticeably higher note than the last.
+Ernst Chladni catalogued these figures in the 1780s and found a rough rule. On a round plate, the frequency rises approximately with the square of a simple count: the number of nodal diameters plus twice the number of nodal circles. In practice, each step up in detail needs a noticeably higher note than the last.
 
 ### Water: a picture of movement
 
-In a dish of water the vibration passes into the liquid and becomes surface waves. You see the moving parts: crests and troughs catching the light. A Chladni plate is rigid and bends as one piece. Water is free to move, so at higher strengths it forms the square and hexagonal Faraday waves that a plate never makes. Those waves also move at half the driving frequency, which gives water patterns their slow, breathing look.
+In a dish of water the vibration passes into the liquid and becomes surface waves. You see the moving parts: crests and troughs catching the light. A Chladni plate is rigid and bends as one piece. Water is free to move, so at higher strengths it forms the square and hexagonal Faraday waves that a plate never makes. Those waves rise and fall at half the driving frequency.
 
 ### Side by side
 
@@ -1210,7 +1210,7 @@ A streak turns a daily habit into a game. The longer it runs, the more it costs 
 
 - Most routines aren't daily. You water plants every few days, change the sheets weekly, descale the kettle monthly and get a haircut every couple of months. A daily streak can't express any of that.
 
-- Breaking a streak feels like failure. Miss one day and the counter drops to zero. Many people quit the whole habit at that point, even though one missed day barely matters.
+- Breaking a streak feels like failure. Miss one day and the counter drops to zero. That can make it tempting to give up, even though research on forming habits found that missing one day made little difference.
 
 - Streaks don't answer the real question. For many tasks what you actually want to know is "When did I last do this?" Memory is bad at it. Was the filter changed in March or in June?
 
@@ -1264,15 +1264,15 @@ While AgoLast-done and activity tracker for Windows. On the Microsoft Store.
 
 ---
 
-# 35 things worth tracking with a last-done app | Cymaware
+# 36 things worth tracking with a last-done app | Cymaware
 
 Source: https://cymaware.app/articles/things-to-track-with-while-ago/
 
-## 35 things worth tracking with a last-done app
+## 36 things worth tracking with a last-done app
 
 By Cameron Stewart Humphries · 19 December 2026 · 3 min read
 
-A last-done tracker earns its place with the things you forget, not the things you do daily. Here are 35 ideas grouped by area, each with a sensible starting rhythm. In While Ago you can set the rhythm yourself, or leave it to be learned from the gaps you log.
+A last-done tracker earns its place with the things you forget, not the things you do daily. Here are 36 ideas grouped by area, each with a sensible starting rhythm. In While Ago you can set the rhythm yourself, or leave it to be learned from the gaps you log.
 
 ### Around the house
 
@@ -1394,11 +1394,11 @@ Many apps today need an account, store your data on a company's servers and stop
 
 ### What offline-first means
 
-An offline-first app, also called local-first, keeps its main copy of your data on your own computer or phone. It works with no internet connection, and any syncing or sharing is extra rather than required. Compare that with a typical cloud app, where the real data lives on a server and your device shows a view of it.
+An offline-first app keeps its main copy of your data on your own computer or phone. It works with no internet connection, and any syncing or sharing is extra rather than required. Compare that with a typical cloud app, where the real data lives on a server and your device shows a view of it. A closely related idea, local-first software, goes further: it also aims for syncing between devices and working with other people, while you keep ownership of the data.
 
 ### The advantages
 
-- Privacy. Data that never leaves your device can't leak from someone else's server, be analysed for advertising, or be handed over.
+- Privacy. Data that never leaves your device can't leak from an app maker's server, or be analysed there for advertising.
 
 - No account. There's no password to manage and no email to hand over. You install and start using it.
 
@@ -1444,7 +1444,7 @@ To be clear: this website does use Google Tag Manager, Google Analytics and Goog
 
 ### Habits for keeping local data safe
 
-- Back up your user folder. Windows File History, or any backup tool that includes your user profile, covers app data stored on the PC.
+- Back up your app data, not just your documents. While Ago and most browsers keep their data in a hidden Windows folder called AppData. Windows File History doesn't include that folder by default, so use a backup tool that covers your whole user profile, including AppData, or one that backs up the entire PC.
 
 - Save files where the app offers them. For example, CymaVolt's .pmk files can live in a backed-up or synced folder.
 

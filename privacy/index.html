@@ -15,7 +15,6 @@
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVH6F3Z"></script>
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-3545023669300116">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3545023669300116" crossorigin="anonymous"></script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Website privacy | Cymaware</title>
@@ -33,7 +32,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Website privacy | Cymaware">
   <meta name="twitter:description" content="Privacy information for visitors to cymaware.app. Cameron Stewart Humphries operates the site. Each app has its own privacy policy.">
-  <link rel="stylesheet" href="/site.css?v=12">
+  <link rel="stylesheet" href="/site.css?v=13">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -89,7 +88,14 @@
       <div class="apps">
         <a href="/">Home</a>
         <a href="/articles/">Articles</a>
-        <a href="https://labs.cymaware.app/">Labs</a>
+        <div class="menu">
+          <button type="button" aria-expanded="false">Labs</button>
+          <div class="menu-list">
+            <a href="https://labs.cymaware.app/gobblesmith/play/">Gobblesmith</a>
+            <a href="https://labs.cymaware.app/fusewall/play/">Fusewall</a>
+            <a href="https://labs.cymaware.app/">Labs homepage</a>
+          </div>
+        </div>
         <div class="menu">
           <button type="button" aria-expanded="false">Apps</button>
           <div class="menu-list">
@@ -136,13 +142,34 @@
       <h2>This website</h2>
       <p>The site is a set of pages. It does not ask you to create an account, and it does not take a card payment. It does not sell personal information.</p>
       <p>Pages load Google Tag Manager once, container GTM-WSVH6F3Z. That container is the existing tracking setup for this website, including Google Analytics 4. The page address distinguishes one app page from another. These pages do not include a second analytics tag, and they do not include a measurement ID of their own.</p>
-      <p>Google Tag Manager may store cookies as configured in that container. This website does not name those cookies here.</p>
-      <p>Pages also load Google AdSense, account ca-pub-3545023669300116, so Google can show ads. Google and other advertising vendors may store cookies to serve and measure those ads, including ads chosen from a visit to this site or to other sites. Personalized ads can be turned off at <a href="https://adssettings.google.com/">Google’s ad settings</a>. Google’s description of how it uses data from sites that use its services is at <a href="https://policies.google.com/technologies/ads">How Google uses data when you use our partners’ sites or apps</a>. The seller record for this account is <a href="/ads.txt">ads.txt</a>.</p>
+      <p>The cookies these services can set are listed under <a href="#cookies">Cookies</a> below.</p>
+      <p>Most pages also load Google AdSense, account ca-pub-3545023669300116, so Google can show ads. Google and other advertising vendors may store cookies to serve and measure those ads, including ads chosen from a visit to this site or to other sites. Personalized ads can be turned off at <a href="https://adssettings.google.com/">Google’s ad settings</a>. Google’s description of how it uses data from sites that use its services is at <a href="https://policies.google.com/technologies/ads">How Google uses data when you use our partners’ sites or apps</a>. The seller record for this account is <a href="/ads.txt">ads.txt</a>. The privacy, contact, support, donate, credits and “Page not found” pages don’t load AdSense.</p>
 
+
+      <h2 id="cookies">Cookies</h2>
+      <div>
+      <p>This website sets no cookies of its own. The Google services it uses can set these. Which ones you get depends on where you are, what you agreed to, and whether an ad is shown.</p>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>Cookie</th><th>Set by</th><th>Used for</th><th>Lasts up to</th></tr></thead>
+        <tbody>
+        <tr><td><code>_ga</code></td><td>Google Analytics</td><td>Tells one visitor from another</td><td>2 years</td></tr>
+        <tr><td><code>_ga_XEHPSD2F1Q</code></td><td>Google Analytics</td><td>Keeps track of a visit</td><td>2 years</td></tr>
+        <tr><td><code>__gads</code>, <code>__gpi</code></td><td>Google AdSense</td><td>Advertising and security</td><td>13 months</td></tr>
+        <tr><td><code>__eoi</code></td><td>Google AdSense</td><td>Security</td><td>6 months</td></tr>
+        <tr><td><code>IDE</code></td><td>Google (doubleclick.net)</td><td>Advertising and security</td><td>13 months in the EEA and UK, 24 months elsewhere</td></tr>
+        <tr><td><code>test_cookie</code></td><td>Google (doubleclick.net)</td><td>Functionality</td><td>15 minutes</td></tr>
+        <tr><td><code>FCCDCF</code></td><td>Google’s consent message</td><td>Functionality</td><td>13 months</td></tr>
+        <tr><td><code>FCNEC</code></td><td>Google’s consent message</td><td>Analytics</td><td>365 days</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Your browser may delete them sooner. Google and its advertising partners can use others, and Google keeps a full list of <a href="https://business.safety.google/adscookies">its advertising and measurement cookies</a>.</p>
+      </div>
 
       <h2>Cookie consent</h2>
       <div>
-      <p>Visitors from the European Economic Area, the United Kingdom and Switzerland see a consent message from Google before advertising or analytics cookies are used. Until you choose, Google’s consent mode keeps ad and analytics storage turned off for those visitors. Ads may still appear, but they are non-personalised and limited. You can change your choice at any time from the privacy link Google shows on the page.</p>
+      <p>Visitors from the European Economic Area, the United Kingdom and Switzerland see a consent message from Google, on pages that load AdSense, before advertising or analytics cookies are used. Until you choose, Google’s consent mode keeps ad and analytics storage turned off for those visitors. Ads may still appear, but they are non-personalised and limited. You can change your choice at any time from the privacy link Google shows on those pages.</p>
       <p>Visitors elsewhere are not shown the message. You can still turn off personalised ads at <a href="https://adssettings.google.com/">Google’s ad settings</a>, or block cookies in your browser.</p>
       </div>
 

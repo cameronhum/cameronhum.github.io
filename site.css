@@ -187,9 +187,9 @@ form.card .hint { color: var(--soft); font-size: 0.93rem; margin: 0.9rem 0 0; }
 .post .formula { font-weight: 650; background: var(--panel); border-radius: 12px; padding: 0.8rem 1rem; text-align: center; }
 .post .small-note { color: var(--soft); font-size: 0.93rem; }
 .table-wrap { overflow-x: auto; margin: 1.4rem 0; }
-.post table { width: 100%; border-collapse: collapse; font-size: 0.97rem; line-height: 1.5; }
-.post th, .post td { text-align: left; padding: 0.65rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-.post thead th { font-weight: 650; border-bottom: 2px solid #c9c9d0; }
+.post table, .policy table { width: 100%; border-collapse: collapse; font-size: 0.97rem; line-height: 1.5; }
+.post th, .policy th, .post td, .policy td { text-align: left; padding: 0.65rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post thead th, .policy thead th { font-weight: 650; border-bottom: 2px solid #c9c9d0; }
 a.app-cta { display: flex; gap: 1rem; align-items: center; margin: 2.5rem 0 0; padding: 1.1rem; background: var(--panel); border-radius: 18px; text-decoration: none; color: inherit; line-height: 1.45; }
 a.app-cta:hover, a.post-card:hover { background: var(--panel-on); }
 a.app-cta img { width: 60px; height: 60px; border-radius: 14px; flex: none; }
@@ -216,6 +216,7 @@ a.post-card span { display: block; color: var(--soft); margin-top: 0.25rem; font
   header.site .apps { flex: 1 1 100%; gap: 1.1rem; }
   header.site .apps > a[href="/"] { display: none; }
   header.site .menu-list { left: auto; right: 0; }
+  header.site .apps > .menu:not(.menu ~ .menu) .menu-list { left: 0; right: auto; }
   .slide { height: auto; display: flex; flex-direction: column; }
   .slide .art { position: static; order: -1; width: 100%; height: 15.5rem; flex: none; }
   .slide .art.fade { -webkit-mask-image: linear-gradient(to top, transparent, #000 25%); mask-image: linear-gradient(to top, transparent, #000 25%); }
