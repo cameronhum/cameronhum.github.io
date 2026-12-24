@@ -34,30 +34,7 @@
   <meta name="twitter:title" content="Evercake: birthday reminder app, coming soon | Cymaware">
   <meta name="twitter:description" content="Evercake is a birthday calendar in development for Windows and Android. See who is next, keep a note on each person, and set a reminder. Not for sale yet.">
   <meta name="twitter:image" content="https://cymaware.app/apps/evercake/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    .title { display: flex; gap: 0.9rem; align-items: center; }
-    .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-    p.by { color: #6e6e73; margin: 0.15rem 0 0; }
-    p.lead { color: #1d1d1f; }
-    .faq { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.7rem; }
-    .faq details { background: #f5f5f7; border-radius: 14px; }
-    .faq summary { cursor: pointer; list-style: none; padding: 0.85rem 2.2rem 0.85rem 1rem; font-weight: 600; position: relative; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; position: absolute; right: 1rem; top: 1.15rem; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid #6e6e73; border-bottom: 1.5px solid #6e6e73; transform: rotate(45deg); }
-    .faq details[open] summary::after { transform: rotate(-135deg); top: 1.3rem; }
-    .faq details p { margin: 0; padding: 0 1rem 0.95rem; color: #424245; }
-    ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
-    li { margin: 0.28rem 0; }
-    .card { background: #f5f5f7; border-radius: 18px; padding: 1rem; margin-top: 0.7rem; }
-    .card h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.3rem; }
-    .card p { margin: 0 0 0.75rem; color: #6e6e73; font-size: 0.95rem; }
-    .card textarea { display: block; width: 100%; box-sizing: border-box; min-height: 5.5rem; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.6rem 0.7rem; font: inherit; resize: vertical; }
-    .card textarea::placeholder { color: #6e6e73; }
-    .card button { display: inline-block; margin-top: 0.75rem; background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
-    .kofi { margin: 0.85rem 0 0; }
-    .kofi img { height: 40px; width: auto; display: block; }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -214,7 +191,7 @@
       </div>
     </nav>
   </header>
-  <main>
+  <main class="wide">
     <div class="title">
       <img src="media/icon.webp" width="144" height="144" alt="Evercake logo, a wide slice of cake with a bright flame">
       <div>
@@ -226,7 +203,9 @@
 
     <p class="lead" id="summary">Evercake is a birthday calendar in development by Cameron Stewart Humphries for Windows and Android. Home shows who is next. The calendar marks the day. Each person can hold a photo, a gift, and a reminder. It is not for sale yet.</p>
 
+    <section class="sec">
     <h2>What it can do</h2>
+    <div>
     <p>Evercake is one place for other people’s days. You add someone once. The app keeps the date, and tells you when it is close. It is for birthdays you would otherwise forget, with a gift note and a reminder, and no account.</p>
     <ul>
       <li>Home shows who is next.</li>
@@ -238,33 +217,55 @@
       <li>Looks include Soft Sky, Midnight Party, Garden, and Clean Light.</li>
       <li>Painted scenes include Garden table, Midnight toast, Meadow picnic, Jewel ballroom, Candlelit supper, Starry porch, Rose parlor, and Citrus brunch.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>On your device</h2>
+    <div>
     <p>Evercake runs on Windows and Android. People, photos, notes, and reminders stay on the device. There is no account and no sign-in. Evercake does not show ads.</p>
+    </div>
+    </section>
 
-    <section class="deep">
+    <section class="sec">
     <h2>How it works</h2>
+    <div>
     <p>Add a person once, with their birthday and anything worth remembering: a photo, a gift idea, a party note, likes and facts. Home always shows who’s next, and the calendar marks every birthday so busy months are easy to spot. Turn on a reminder for anyone you don’t want to miss. Everything stays on your device.</p>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Who it’s for</h2>
+    <div>
     <ul>
       <li><strong>Anyone who has missed a birthday</strong> because the date was in the wrong app.</li>
       <li><strong>Parents keeping track of family and kids’ friends</strong>, with party notes and gift ideas in one place.</li>
       <li><strong>People who like giving thoughtful gifts.</strong> Note ideas the moment you hear them, then find them when the day comes.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Design notes</h2>
+    <div>
     <ul>
       <li><strong>Private by default.</strong> A birthday list is personal information about other people. In Evercake it stays on the device, with no account.</li>
       <li><strong>Leap days handled.</strong> A 29 February birthday is kept on 28 February in other years, so it’s never skipped.</li>
       <li><strong>Worth opening.</strong> Looks such as Soft Sky, Midnight Party, Garden and Clean Light, and painted scenes like Garden table and Starry porch, make it feel like a card rather than a spreadsheet.</li>
     </ul>
-
-    <h2>Status</h2>
-    <p>Evercake is in development for Windows and Android. It isn’t on the Microsoft Store or Google Play yet, isn’t for sale and has no release date.</p>
+    </div>
     </section>
 
+    <section class="sec">
+    <h2>Status</h2>
+    <div>
+    <p>Evercake is in development for Windows and Android. It isn’t on the Microsoft Store or Google Play yet, isn’t for sale and has no release date.</p>
+    </div>
+    </section>
+
+    <section class="sec">
     <h2>FAQ</h2>
+    <div>
     <div class="faq">
       <details>
         <summary>What is Evercake?</summary>
@@ -291,8 +292,12 @@
         <p>Evercake is not for sale yet. There is no subscription in the app.</p>
       </details>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Support</h2>
+    <div>
     <div class="support">
       <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
         <h3>Report a bug</h3>
@@ -304,9 +309,15 @@
       </form>
       <p class="kofi"><a href="https://ko-fi.com/cameronhumphries"><img src="/apps/cymatic/media/kofi.webp" width="318" height="80" alt="Buy me a coffee on Ko-fi"></a></p>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Privacy</h2>
+    <div>
     <p><a href="/apps/evercake/privacy/">Evercake privacy policy</a></p>
+    </div>
+    </section>
   </main>
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>

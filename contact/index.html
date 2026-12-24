@@ -35,20 +35,7 @@
   <meta name="twitter:title" content="Contact | Cymaware">
   <meta name="twitter:description" content="Send Cameron Stewart Humphries a private message about the Cymaware apps, report a bug on GitHub, or find help with a Microsoft Store purchase.">
   <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/icon.png">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    .contact label, form.card label { display: block; font-weight: 600; font-size: 0.95rem; margin: 0.9rem 0 0.35rem; }
-    form.card { background: #f5f5f7; border-radius: 18px; padding: 1.1rem; margin-top: 0.7rem; }
-    form.card p { margin: 0 0 0.4rem; color: #3a3a3c; }
-    form.card select, form.card input, form.card textarea { display: block; width: 100%; box-sizing: border-box; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.65rem 0.75rem; font: inherit; font-size: 16px; }
-    form.card textarea { min-height: 7rem; resize: vertical; }
-    form.card select:focus-visible, form.card input:focus-visible, form.card textarea:focus-visible, form.card button:focus-visible { outline: 2px solid #0066cc; outline-offset: 2px; }
-    form.card .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.9rem; }
-    form.card button { background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.7rem 1.15rem; min-height: 44px; font: inherit; font-weight: 600; cursor: pointer; }
-    form.card button.ghost { background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; }
-    form.card .hint { color: #6e6e73; font-size: 0.9rem; margin: 0.8rem 0 0; }
-    .addr { white-space: nowrap; }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,11 +105,12 @@
       </div>
     </nav>
   </header>
-  <main>
-    <div>
+  <main class="wide">
     <h1>Contact</h1>
     <p class="lead">Questions, feedback, bug reports or business enquiries. Messages go straight to Cameron, who makes the apps. There’s no support team or ticket queue.</p>
 
+    <div class="forms">
+    <section>
     <h2>Send a private message</h2>
     <form class="card contact" id="contact-form">
       <p>Email <strong class="addr" id="addr">hello [at] cymaware.app</strong>. This is a forwarding address for the site, so messages arrive privately. Only you and Cameron see what you write.</p>
@@ -152,7 +140,8 @@
       </div>
       <p class="hint" id="c-status" role="status">Nothing is sent from this page. The button opens your own email app with the message filled in, ready to send.</p>
     </form>
-
+    </section>
+    <section>
     <h2>Report a bug or request a feature</h2>
     <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
       <p>Bug reports go to the public issue tracker on GitHub, where others can see and follow them. You need a GitHub account. Please leave out personal details.</p>
@@ -172,15 +161,22 @@
       <textarea id="g-body" name="body" placeholder="What you did, what you expected, and what happened instead. Your Windows version helps too."></textarea>
       <div class="row"><button type="submit">Continue on GitHub</button></div>
     </form>
+    </section>
+    </div>
 
+    <div class="trio">
+    <section>
     <h2>Purchases and refunds</h2>
     <p>Cymatic and While Ago are sold through the Microsoft Store. Microsoft processes the payment and handles refunds, so purchase and refund questions are quickest through your <a href="https://account.microsoft.com/billing/orders">Microsoft order history</a>. For anything about how an app works, send a message above.</p>
-
+    </section>
+    <section>
     <h2>Support the apps</h2>
     <p>Tips are optional and change nothing in the apps. If you’d like to help, there’s <a href="https://ko-fi.com/cameronhumphries">Ko-fi</a>. Telling a friend about an app you like helps just as much.</p>
-
+    </section>
+    <section>
     <h2>Privacy</h2>
     <p>Your email address and message are used only to reply to you. They’re not added to a mailing list or shared. See the <a href="/privacy/">website privacy page</a>.</p>
+    </section>
     </div>
   </main>
   <footer class="site">

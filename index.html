@@ -35,32 +35,7 @@
   <meta name="twitter:title" content="Cymaware — Independent Apps, Software &amp; Games">
   <meta name="twitter:description" content="Cymaware — independent apps, software and games by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Other apps are in development.">
   <meta name="twitter:image" content="https://cymaware.app/apps/cymatic/media/share.jpg">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    a.app { display: flex; gap: 0.9rem; align-items: center; margin-top: 0.7rem; padding: 0.95rem; background: #f5f5f7; border-radius: 18px; text-decoration: none; color: inherit; }
-    a.app:hover { background: #ececf1; text-decoration: none; }
-    a.app img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
-    a.app strong { display: block; font-size: 1.05rem; letter-spacing: -0.01em; }
-    a.app .what { display: block; color: #6e6e73; margin-top: 0.15rem; }
-    .app-row { display: flex; gap: 0.9rem; align-items: center; margin-top: 0.7rem; padding: 0.95rem; background: #f5f5f7; border-radius: 18px; }
-    .app-row a.main { display: flex; gap: 0.9rem; align-items: center; flex: 1; min-width: 0; text-decoration: none; color: inherit; }
-    .app-row a.main img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
-    .app-row a.main strong { display: block; font-size: 1.05rem; letter-spacing: -0.01em; }
-    .app-row a.main .what { display: block; color: #6e6e73; margin-top: 0.15rem; }
-    .app-row a.privacy { color: #6e6e73; font-size: 0.92rem; white-space: nowrap; }
-    .app-row:hover { background: #ececf1; }
-    .app-row.upcoming { cursor: default; }
-    .app-row.upcoming .main { display: flex; gap: 0.9rem; align-items: center; flex: 1; min-width: 0; }
-    .app-row.upcoming .main img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
-    .app-row .title-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.45rem 0.65rem; }
-    .soon { font-size: 0.78rem; font-weight: 600; color: #6e6e73; letter-spacing: 0.02em; text-transform: uppercase; }
-    .working { font-size: 0.82rem; font-weight: 500; color: #6e6e73; }
-    p.section-note { color: #6e6e73; font-size: 0.92rem; margin: 0.15rem 0 0; }
-    @media (prefers-reduced-motion: no-preference) {
-      .app-row { transition: background 0.25s ease, transform 0.25s ease; }
-      .app-row:not(.upcoming):hover { transform: translateY(-2px); }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -191,130 +166,112 @@
       </div>
     </nav>
   </header>
-  <main>
-    <h1>Cymaware</h1>
-    <p class="lead">Creative tools, practical utilities and games developed by Cameron Stewart Humphries. <a href="/apps/cymatic/">Cymatic</a> and <a href="/apps/while-ago/">While Ago</a> are on the Microsoft Store. <a href="/apps/deep-cuts/">Deep Cuts</a>, <a href="/apps/cymavolt/">CymaVolt</a>, <a href="/apps/cloud-shatter/">Cloud Shatter</a>, <a href="/apps/catchify/">Catchify</a>, <a href="/apps/ambry/">Ambry</a>, and <a href="/apps/evercake/">Evercake</a> are in development and are not for sale yet.</p>
-    <h2 id="labs">Labs</h2>
-    <p class="section-note">A separate site from the apps, with its own <a href="https://labs.cymaware.app/privacy/">privacy policy</a>. Its guide pages can show Google ads, but the games don’t. Online play goes through a game server.</p>
-    <div class="app-row">
-      <a class="main" href="https://labs.cymaware.app/">
-        <img src="/labs.svg" width="144" height="144" alt="">
-        <span>
-          <strong>Cymaware Labs</strong>
-          <span class="what">Free games to play in your browser, on your own or online. Try Gobblesmith, where what you eat becomes part of you, or race across the board in Fusewall. No account or download.</span>
-        </span>
-      </a>
-    </div>
-    <h2>Apps</h2>
-    <p class="section-note">Cymatic and While Ago have no ads, no account and no analytics, and what you do in them stays on your PC. <a href="/about/">About Cymaware</a></p>
-    <div class="app-row">
-      <a class="main" href="/apps/cymatic/">
-        <img src="/apps/cymatic/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <strong>Cymatic</strong>
-          <span class="what">Real-time Windows cymatics visualizer. Turn music and PC audio into interactive water patterns, without a microphone.</span>
-        </span>
-      </a>
-      <a class="privacy" href="/apps/cymatic/privacy/">Privacy</a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/while-ago/">
-        <img src="/apps/while-ago/media/icon.webp" width="144" height="144" alt="While Ago icon">
-        <span>
-          <strong>While Ago</strong>
-          <span class="what">Windows activity tracker. See when you last did things, organise routines and habits, and keep your data offline.</span>
-        </span>
-      </a>
-      <a class="privacy" href="/apps/while-ago/privacy/">Privacy</a>
-    </div>
-
-    <h2 id="upcoming">Upcoming</h2>
-    <p class="section-note">In development, and not for sale yet. Names may still change.</p>
-
-    <div class="app-row">
-      <a class="main" href="/apps/deep-cuts/">
-        <img src="/apps/deep-cuts/media/icon.webp" width="144" height="144" alt="Deep Cuts icon">
-        <span>
-          <span class="title-line">
-            <strong>Deep Cuts</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">A walkable 3D record store and video rental store in your browser, restocked with albums, films and shows picked for your taste.</span>
-        </span>
-      </a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/cymavolt/">
-        <img src="/apps/cymavolt/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <span class="title-line">
-            <strong>CymaVolt</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">Guitar pedal circuit designer. Wire components, hear the circuit in real time, and export pedals for the bench or plugin.</span>
-        </span>
-      </a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/cloud-shatter/">
-        <img src="/apps/cloud-shatter/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <span class="title-line">
-            <strong>Cloud Shatter</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">Arcade sky combat. Sortie through cloud decks, flares, and missiles in a fast Windows dogfight game.</span>
-        </span>
-      </a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/catchify/">
-        <img src="/apps/catchify/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <span class="title-line">
-            <strong>Catchify</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">Spotify catch-up. Find newer songs from artists already in your playlists, choose the ones you missed, and add them to a playlist.</span>
-        </span>
-      </a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/ambry/">
-        <img src="/apps/ambry/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <span class="title-line">
-            <strong>Ambry</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">Meals, pantry, and a shared shopping list. A cupboard for what the house has and what it still needs.</span>
-        </span>
-      </a>
-    </div>
-    <div class="app-row">
-      <a class="main" href="/apps/evercake/">
-        <img src="/apps/evercake/media/icon.webp" width="144" height="144" alt="">
-        <span>
-          <span class="title-line">
-            <strong>Evercake</strong>
-            <span class="soon">Coming soon</span>
-          </span>
-          <span class="what">Birthday calendar for Windows and Android. See who is next, set reminders, and keep photos on each person’s day.</span>
-        </span>
-      </a>
-    </div>
-    <section>
-    <h2 id="articles">Articles</h2>
-    <p class="section-note">Guides to the apps and the ideas behind them.</p>
-      <a class="post-card" href="/articles/what-is-cymatics/"><small>Cymatic · 4 min read</small><strong>What is cymatics? Why sound makes patterns in water</strong><span>Cymatics is the study of patterns made by sound and vibration. Learn why a vibrating dish of water forms rings, petals and grids, who discovered it, and how to see it yourself.</span></a>
-      <a class="post-card" href="/articles/cymatic-settings-guide/"><small>Cymatic · 5 min read</small><strong>Cymatic settings guide: every control explained</strong><span>A practical guide to every setting in Cymatic, the Windows water cymatics visualiser: drive, settle, wave speed, pitch follow, overtone, colours, surfaces, and ready-made recipes.</span></a>
-      <a class="post-card" href="/articles/ways-to-use-cymatic/"><small>Cymatic · 3 min read</small><strong>8 ways to use a cymatics music visualiser</strong><span>From background visuals and parties to teaching sound waves and making wallpapers: practical ways to use Cymatic, plus which music makes the best water patterns.</span></a>
-      <a class="post-card" href="/articles/last-done-vs-streaks/"><small>While Ago · 3 min read</small><strong>Tracking when you last did something vs keeping streaks</strong><span>Streak trackers reward doing something every day. Many routines aren&#x27;t daily. Here&#x27;s why tracking the time since you last did something works better for chores, care and irregular habits.</span></a>
-      <a class="post-card" href="/articles/things-to-track-with-while-ago/"><small>While Ago · 3 min read</small><strong>35 things worth tracking with a last-done app</strong><span>Chores, maintenance, people, self-care and work: 35 everyday things worth tracking by when you last did them, with suggested rhythms and tips for setting up While Ago.</span></a>
-      <a class="post-card" href="/articles/offline-first-apps/"><small>All apps · 3 min read</small><strong>Offline-first apps: why your data stays on your device</strong><span>What offline-first and local-first apps are, their advantages and trade-offs, how each Cymaware app handles your data, and simple habits for keeping local data safe.</span></a>
-    <p class="all"><a href="/articles/">All articles</a></p>
+  <main class="home">
+    <section class="banner" aria-label="Games and apps you can get now">
+      <div class="slides" tabindex="-1">
+        <div class="slide" style="--bg:#ff9fae;--fg:#3a0a28">
+          <video class="art fade" data-src="/media/gobblesmith.mp4" poster="/media/gobblesmith.webp" width="1080" height="700" muted loop playsinline preload="none" aria-label="Round creatures wearing cannons, spikes and shields on a pink field in Gobblesmith."></video>
+          <div class="wrap">
+            <h2><img class="wordmark" src="/media/gobblesmith-logo.webp" width="1000" height="215" alt="Gobblesmith"></h2>
+            <p>Whatever you eat bolts onto your body, right where you touched it.</p>
+            <p class="fine">Free browser game, solo or online</p>
+            <div class="go"><a class="btn" href="https://labs.cymaware.app/gobblesmith/play/">Play now</a><a class="more" href="https://labs.cymaware.app/gobblesmith/">How it works</a></div>
+          </div>
+        </div>
+        <div class="slide" style="--bg:#020202;--fg:#fff">
+          <video class="art whole" data-src="/media/cymatic.mp4" poster="/media/cymatic.webp" width="960" height="820" muted loop playsinline preload="none" aria-label="A dish of water locked into a glowing rainbow flower pattern in Cymatic."></video>
+          <div class="wrap">
+            <h2>Cymatic</h2>
+            <p>Turn the music on your PC into patterns in a dish of water.</p>
+            <p class="fine">Windows app, AUD $1.50 once</p>
+            <div class="go"><a class="btn" href="https://apps.microsoft.com/detail/9n09bgpd2857">Get it from Microsoft</a><a class="more" href="/apps/cymatic/">See Cymatic</a></div>
+          </div>
+        </div>
+        <div class="slide" style="--bg:#f6f8fa;--fg:#18202b">
+          <video class="art whole board" data-src="/media/fusewall.mp4" poster="/media/fusewall.webp" width="680" height="684" muted loop playsinline preload="none" aria-label="The Fusewall board, with coloured walls between two players."></video>
+          <div class="wrap">
+            <h2>Fusewall</h2>
+            <p>Race across the board while some of the walls run on a timer.</p>
+            <p class="fine">Free browser game, solo or online for two</p>
+            <div class="go"><a class="btn" href="https://labs.cymaware.app/fusewall/play/">Play now</a><a class="more" href="https://labs.cymaware.app/fusewall/">How it works</a></div>
+          </div>
+        </div>
+        <div class="slide" style="--bg:#15100f;--fg:#fff3e6">
+          <video class="art fade" data-src="/media/while-ago.mp4" poster="/media/while-ago.webp" width="1000" height="648" muted loop playsinline preload="none" aria-label="Activity cards of different sizes floating in a glowing cloud in While Ago."></video>
+          <div class="wrap">
+            <h2>While Ago</h2>
+            <p>See how long it’s been since you last did something. The longer it’s been, the bigger the card.</p>
+            <p class="fine">Windows app, AUD $1.50 once</p>
+            <div class="go"><a class="btn" href="https://apps.microsoft.com/detail/9P3HGRVDRNG0">Get it from Microsoft</a><a class="more" href="/apps/while-ago/">See While Ago</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="picks" hidden>
+        <div class="wrap">
+          <button type="button" data-go="0" aria-current="true">Gobblesmith</button>
+          <button type="button" data-go="1">Cymatic</button>
+          <button type="button" data-go="2">Fusewall</button>
+          <button type="button" data-go="3">While Ago</button>
+          <button type="button" class="pause">Pause</button>
+        </div>
+      </div>
     </section>
-  </main>
+
+    <div class="wrap intro">
+      <h1>Cymaware</h1>
+      <p class="lead">Creative tools, practical utilities and games by Cameron Stewart Humphries, an independent developer in Australia. Cymatic and While Ago are on the Microsoft Store, and the Labs games are free to play in your browser. <a href="/about/">About Cymaware</a></p>
+    </div>
+
+    <div class="wrap cols">
+      <div>
+        <section class="group">
+          <h2 id="labs">Labs</h2>
+          <p class="section-note">A separate site from the apps, with its own <a href="https://labs.cymaware.app/privacy/">privacy policy</a>. Its guide pages can show Google ads, but the games don’t. Online play goes through a game server.</p>
+          <a class="tile" href="https://labs.cymaware.app/"><img src="/labs.svg" width="144" height="144" alt=""><span><strong>Cymaware Labs</strong><span>Free games to play in your browser, on your own or online. No account or download.</span></span></a>
+          <div class="pair">
+            <a class="shot-tile" href="https://labs.cymaware.app/gobblesmith/"><img src="/media/gobblesmith-tile.webp" width="800" height="450" alt="" loading="lazy"><div><strong>Gobblesmith</strong><span>What you eat becomes part of you.</span></div></a>
+            <a class="shot-tile" href="https://labs.cymaware.app/fusewall/"><img src="/media/fusewall-tile.webp" width="690" height="388" alt="" loading="lazy"><div><strong>Fusewall</strong><span>Cross the board before your rival.</span></div></a>
+          </div>
+        </section>
+
+        <section class="group">
+          <h2 id="apps">Apps</h2>
+          <p class="section-note">Cymatic and While Ago have no ads, no account and no analytics, and what you do in them stays on your PC.</p>
+          <div class="pair">
+            <a class="tile" href="/apps/cymatic/"><img src="/apps/cymatic/media/icon.webp" width="144" height="144" alt=""><span><strong>Cymatic</strong><span>Turns music and PC audio into water patterns, without a microphone.</span></span></a>
+            <a class="tile" href="/apps/while-ago/"><img src="/apps/while-ago/media/icon.webp" width="144" height="144" alt=""><span><strong>While Ago</strong><span>Shows when you last did things, for routines and habits.</span></span></a>
+          </div>
+        </section>
+
+        <section class="group">
+          <h2 id="upcoming">Upcoming</h2>
+          <p class="section-note">In development, and not for sale yet. Names may still change.</p>
+          <div class="pair">
+            <a class="tile" href="/apps/deep-cuts/"><img src="/apps/deep-cuts/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>Deep Cuts</strong><span>A 3D record and video store to walk around, stocked for your taste.</span></span></a>
+            <a class="tile" href="/apps/cymavolt/"><img src="/apps/cymavolt/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>CymaVolt</strong><span>Design guitar pedal circuits and hear them as you build.</span></span></a>
+            <a class="tile" href="/apps/cloud-shatter/"><img src="/apps/cloud-shatter/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>Cloud Shatter</strong><span>An arcade dogfight through clouds, flares and missiles.</span></span></a>
+            <a class="tile" href="/apps/catchify/"><img src="/apps/catchify/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>Catchify</strong><span>Finds new songs by artists already in your Spotify playlists.</span></span></a>
+            <a class="tile" href="/apps/ambry/"><img src="/apps/ambry/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>Ambry</strong><span>Meals, pantry and a shared shopping list.</span></span></a>
+            <a class="tile" href="/apps/evercake/"><img src="/apps/evercake/media/icon.webp" width="144" height="144" alt="" loading="lazy"><span><strong>Evercake</strong><span>A birthday calendar for Windows and Android.</span></span></a>
+          </div>
+        </section>
+      </div>
+
+      <section class="reads">
+        <h2 id="articles">Articles</h2>
+        <p class="section-note">Guides to the apps and the ideas behind them.</p>
+        <a class="read" href="/articles/what-is-cymatics/"><small>Cymatic · 4 min read</small><strong>What is cymatics? Why sound makes patterns in water</strong><span>Why a vibrating dish of water forms rings, petals and grids, and how to see it yourself.</span></a>
+        <a class="read" href="/articles/cymatic-settings-guide/"><small>Cymatic · 5 min read</small><strong>Cymatic settings guide: every control explained</strong><span>What each setting does, with ready-made recipes to try.</span></a>
+        <a class="read" href="/articles/ways-to-use-cymatic/"><small>Cymatic · 3 min read</small><strong>8 ways to use a cymatics music visualiser</strong><span>Parties, teaching sound waves, wallpapers, and which music works best.</span></a>
+        <a class="read" href="/articles/chladni-plates-vs-water-cymatics/"><small>Cymatic · 3 min read</small><strong>Chladni plates vs water cymatics: what’s the difference?</strong><span>Sand and water both turn sound into patterns, but they show different things.</span></a>
+        <a class="read" href="/articles/last-done-vs-streaks/"><small>While Ago · 3 min read</small><strong>Tracking when you last did something vs keeping streaks</strong><span>Why time since you last did it suits chores, care and irregular habits.</span></a>
+        <a class="read" href="/articles/things-to-track-with-while-ago/"><small>While Ago · 3 min read</small><strong>35 things worth tracking with a last-done app</strong><span>Everyday chores, maintenance, people and self-care, with suggested rhythms.</span></a>
+        <a class="read" href="/articles/offline-first-apps/"><small>All apps · 3 min read</small><strong>Offline-first apps: why your data stays on your device</strong><span>The advantages, the trade-offs, and how each app handles your data.</span></a>
+        <p class="all"><a href="/articles/">All articles</a></p>
+      </section>
+    </div>
+  
+</main>
   <footer class="site">
     <p><a class="home" href="/">Cymaware</a> · Independent software, utilities and games</p>
     <p>Apps by Cameron Stewart Humphries, an Australian sole trader. Cymaware is the name of this site, not a separate company.</p>
@@ -322,5 +279,6 @@
     <p class="links"><a href="/articles/">Articles</a> · <a href="https://labs.cymaware.app/">Labs</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Website privacy</a></p>
   </footer>
   <script src="/nav.js"></script>
+  <script src="/home.js"></script>
 </body>
 </html>

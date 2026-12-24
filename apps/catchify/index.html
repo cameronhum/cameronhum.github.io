@@ -34,52 +34,7 @@
   <meta name="twitter:title" content="Catchify — Spotify playlist catch-up, coming soon | Cymaware">
   <meta name="twitter:description" content="Catchify is a Spotify playlist catch-up in development. It lists newer songs from artists you already keep, and you choose what to add. Not for sale yet.">
   <meta name="twitter:image" content="https://cymaware.app/apps/catchify/media/inbox.webp">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    .title { display: flex; gap: 0.9rem; align-items: center; }
-    .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-    .reel { position: relative; margin: 1.6rem 0 0; container-type: inline-size; }
-    .reel-track { display: flex; gap: 0.55rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
-    .reel-track::-webkit-scrollbar { display: none; }
-    .reel-track figure { flex: none; width: calc((100% - 0.55rem) / 2); margin: 0; scroll-snap-align: start; }
-    .reel-track img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; border-radius: 14px; background: #0b1410; }
-    .reel-track figcaption { color: #6e6e73; font-size: 0.78rem; margin: 0.35rem 0 0; text-align: center; }
-    .reel-btn { position: absolute; top: calc((100cqi - 0.55rem) * 9 / 32); transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: rgba(255,255,255,0.94); box-shadow: 0 1px 4px rgba(0,0,0,0.16); cursor: pointer; }
-    .reel-btn.prev { left: 0.55rem; }
-    .reel-btn.next { right: 0.55rem; }
-    .reel-btn::before { content: ""; display: block; width: 0.42rem; height: 0.42rem; border-right: 1.5px solid #1d1d1f; border-bottom: 1.5px solid #1d1d1f; }
-    .reel-btn.prev::before { transform: rotate(135deg); margin: 0.15rem 0 0 0.55rem; }
-    .reel-btn.next::before { transform: rotate(-45deg); margin: 0.15rem 0 0 0.35rem; }
-    .reel-dots { display: flex; justify-content: center; gap: 0.45rem; margin-top: 0.65rem; }
-    .reel-dots button { width: 0.45rem; height: 0.45rem; padding: 0; border: 0; border-radius: 50%; background: #d2d2d7; cursor: pointer; }
-    .reel-dots button[aria-current="true"] { background: #1d1d1f; }
-    p.by { color: #6e6e73; margin: 0.15rem 0 0; }
-    p.lead { color: #1d1d1f; }
-    .faq { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.7rem; }
-    .faq details { background: #f5f5f7; border-radius: 14px; }
-    .faq summary { cursor: pointer; list-style: none; padding: 0.85rem 2.2rem 0.85rem 1rem; font-weight: 600; position: relative; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; position: absolute; right: 1rem; top: 1.15rem; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid #6e6e73; border-bottom: 1.5px solid #6e6e73; transform: rotate(45deg); }
-    .faq details[open] summary::after { transform: rotate(-135deg); top: 1.3rem; }
-    .faq details p { margin: 0; padding: 0 1rem 0.95rem; color: #424245; }
-    ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
-    li { margin: 0.28rem 0; }
-    .card { background: #f5f5f7; border-radius: 18px; padding: 1rem; margin-top: 0.7rem; }
-    .card h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.3rem; }
-    .card p { margin: 0 0 0.75rem; color: #6e6e73; font-size: 0.95rem; }
-    .card textarea { display: block; width: 100%; box-sizing: border-box; min-height: 5.5rem; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.6rem 0.7rem; font: inherit; resize: vertical; }
-    .card textarea::placeholder { color: #6e6e73; }
-    .card button { display: inline-block; margin-top: 0.75rem; background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
-    .kofi { margin: 0.85rem 0 0; }
-    .kofi img { height: 40px; width: auto; display: block; }
-    @media (max-width: 640px) {
-      .reel-track figure { width: 100%; }
-      .reel-btn { top: calc(100cqi * 9 / 32); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reel-track { scroll-behavior: auto; }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -240,7 +195,7 @@
       </div>
     </nav>
   </header>
-  <main>
+  <main class="wide">
     <div class="title">
       <img src="media/icon.webp" width="144" height="144" alt="Catchify logo">
       <div>
@@ -276,7 +231,9 @@
       </div>
     </div>
 
+    <section class="sec">
     <h2>What it can do</h2>
+    <div>
     <p>Catchify is an inbox, not an auto-updater. A scan never writes a playlist. Adding is the step that does. It is for catching new songs from artists you already keep, one track at a time.</p>
     <ul>
       <li>Log in with Spotify and pick the playlists to watch, including liked songs.</li>
@@ -288,34 +245,56 @@
       <li>Add the selection to a new playlist or one you already have. The new playlist starts as Catchify inbox, and you can rename it.</li>
       <li>You can play a preview of a track before you add it.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>On this device</h2>
+    <div>
     <p>Catchify has no server and no account of its own. After you log in, the Spotify tokens stay in this browser so you stay signed in. Log out to remove them. Catchify does not show ads.</p>
+    </div>
+    </section>
 
-    <section class="deep">
+    <section class="sec">
     <h2>How it works</h2>
+    <div>
     <p>Catchify reads the playlists you choose, works out which artists are in them, and looks for tracks those artists released that aren’t already in those playlists. You choose how far back to look: since the last release you added for each artist, a window from a day up to a year, or from a date you set. The results land in an inbox. Nothing is added anywhere until you select tracks and choose a playlist.</p>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Who it’s for</h2>
+    <div>
     <ul>
       <li><strong>People who keep a few beloved playlists</strong> and keep finding out about albums months late.</li>
       <li><strong>Curators of themed playlists</strong> that need fresh songs from the same artists.</li>
       <li><strong>Anyone coming back after a break</strong> who wants to catch up on six months of releases in one sitting.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Design notes</h2>
+    <div>
     <ul>
       <li><strong>An inbox, not an auto-updater.</strong> A scan never writes a playlist. You decide what’s added, one track at a time or a whole selection.</li>
       <li><strong>Only what you’re missing.</strong> Tracks already in the scanned playlists are left out, so the inbox is just the new stuff.</li>
       <li><strong>Sort the pile your way.</strong> Group by artist, playlist or album. Keep albums, singles or both, and hide remixes.</li>
       <li><strong>No middleman.</strong> Catchify has no server and no account of its own. Spotify tokens stay in your browser until you log out.</li>
     </ul>
-
-    <h2>Status</h2>
-    <p>Catchify is in development. It’s being built to run in the browser, including as an installed site on Windows, Android or iPhone. It isn’t for sale and has no release date. Catchify is an independent app and isn’t made by or affiliated with Spotify.</p>
+    </div>
     </section>
 
+    <section class="sec">
+    <h2>Status</h2>
+    <div>
+    <p>Catchify is in development. It’s being built to run in the browser, including as an installed site on Windows, Android or iPhone. It isn’t for sale and has no release date. Catchify is an independent app and isn’t made by or affiliated with Spotify.</p>
+    </div>
+    </section>
+
+    <section class="sec">
     <h2>FAQ</h2>
+    <div>
     <div class="faq">
       <details>
         <summary>What is Catchify?</summary>
@@ -342,8 +321,12 @@
         <p>Catchify is not for sale. There is no subscription and no in-app purchase.</p>
       </details>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Support</h2>
+    <div>
     <div class="support">
       <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
         <h3>Report a bug</h3>
@@ -355,9 +338,15 @@
       </form>
       <p class="kofi"><a href="https://ko-fi.com/cameronhumphries"><img src="/apps/cymatic/media/kofi.webp" width="318" height="80" alt="Buy me a coffee on Ko-fi"></a></p>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Privacy</h2>
+    <div>
     <p><a href="/apps/catchify/privacy/">Catchify privacy policy</a></p>
+    </div>
+    </section>
   </main>
   <script>
     var reel = document.querySelector(".reel");

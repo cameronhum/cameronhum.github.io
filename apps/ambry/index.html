@@ -34,52 +34,7 @@
   <meta name="twitter:title" content="Ambry — Meal list from the food you have, coming soon | Cymaware">
   <meta name="twitter:description" content="Ambry is a meal, pantry, and shopping list in development. Tick what you want to cook, and it lists what the house still needs to buy. Not for sale yet.">
   <meta name="twitter:image" content="https://cymaware.app/apps/ambry/media/meals.webp">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    .title { display: flex; gap: 0.9rem; align-items: center; }
-    .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-    p.by { color: #6e6e73; margin: 0.15rem 0 0; }
-    p.lead { color: #1d1d1f; }
-    .reel { position: relative; margin: 1.6rem 0 0; container-type: inline-size; }
-    .reel-track { display: flex; gap: 0.55rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
-    .reel-track::-webkit-scrollbar { display: none; }
-    .reel-track figure { flex: none; width: calc((100% - 0.55rem) / 2); margin: 0; scroll-snap-align: start; }
-    .reel-track img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; border-radius: 14px; background: #f5f5f7; }
-    .reel-track figcaption { color: #6e6e73; font-size: 0.78rem; margin: 0.35rem 0 0; text-align: center; }
-    .reel-btn { position: absolute; top: calc((100cqi - 0.55rem) * 9 / 32); transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: rgba(255,255,255,0.94); box-shadow: 0 1px 4px rgba(0,0,0,0.16); cursor: pointer; }
-    .reel-btn.prev { left: 0.55rem; }
-    .reel-btn.next { right: 0.55rem; }
-    .reel-btn::before { content: ""; display: block; width: 0.42rem; height: 0.42rem; border-right: 1.5px solid #1d1d1f; border-bottom: 1.5px solid #1d1d1f; }
-    .reel-btn.prev::before { transform: rotate(135deg); margin: 0.15rem 0 0 0.55rem; }
-    .reel-btn.next::before { transform: rotate(-45deg); margin: 0.15rem 0 0 0.35rem; }
-    .reel-dots { display: flex; justify-content: center; gap: 0.45rem; margin-top: 0.65rem; }
-    .reel-dots button { width: 0.45rem; height: 0.45rem; padding: 0; border: 0; border-radius: 50%; background: #d2d2d7; cursor: pointer; }
-    .reel-dots button[aria-current="true"] { background: #1d1d1f; }
-    .faq { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.7rem; }
-    .faq details { background: #f5f5f7; border-radius: 14px; }
-    .faq summary { cursor: pointer; list-style: none; padding: 0.85rem 2.2rem 0.85rem 1rem; font-weight: 600; position: relative; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; position: absolute; right: 1rem; top: 1.15rem; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid #6e6e73; border-bottom: 1.5px solid #6e6e73; transform: rotate(45deg); }
-    .faq details[open] summary::after { transform: rotate(-135deg); top: 1.3rem; }
-    .faq details p { margin: 0; padding: 0 1rem 0.95rem; color: #424245; }
-    ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
-    li { margin: 0.28rem 0; }
-    .card { background: #f5f5f7; border-radius: 18px; padding: 1rem; margin-top: 0.7rem; }
-    .card h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.3rem; }
-    .card p { margin: 0 0 0.75rem; color: #6e6e73; font-size: 0.95rem; }
-    .card textarea { display: block; width: 100%; box-sizing: border-box; min-height: 5.5rem; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.6rem 0.7rem; font: inherit; resize: vertical; }
-    .card textarea::placeholder { color: #6e6e73; }
-    .card button { display: inline-block; margin-top: 0.75rem; background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
-    .kofi { margin: 0.85rem 0 0; }
-    .kofi img { height: 40px; width: auto; display: block; }
-    @media (max-width: 640px) {
-      .reel-track figure { width: 100%; }
-      .reel-btn { top: calc(100cqi * 9 / 32); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reel-track { scroll-behavior: auto; }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -240,7 +195,7 @@
       </div>
     </nav>
   </header>
-  <main>
+  <main class="wide">
     <div class="title">
       <img src="media/icon.webp" width="144" height="144" alt="Ambry logo, a cream larder with bread and a green bottle">
       <div>
@@ -276,7 +231,9 @@
       </div>
     </div>
 
+    <section class="sec">
     <h2>What it can do</h2>
+    <div>
     <p>Ambry is the cupboard for the house. One side is the meals. The other is the food you have and the food you still need to get. It is for cooking from what is already there, and shopping only for the rest.</p>
     <ul>
       <li>Add a meal, give it ingredients and a note, and tick it when you want to cook it.</li>
@@ -288,35 +245,57 @@
       <li>A food can carry a quantity, a note, and an expiry. Anything due in the next few days is called out.</li>
       <li>The list stays in this browser. Sign in when you want to share one household with a code.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>On this device</h2>
+    <div>
     <p>With no account, meals and foods are saved in this browser and are still there the next time you open Ambry. They are not uploaded.</p>
     <p>Sign in with email or Google to keep one household. You get a code. Someone else can join with that code and see the same meals and the same cupboard. Ambry does not show ads.</p>
+    </div>
+    </section>
 
-    <section class="deep">
+    <section class="sec">
     <h2>How it works</h2>
+    <div>
     <p>Ambry has two sides. <strong>Meals</strong> hold ingredients and a note. <strong>Food</strong> holds what the house has (Have) and what it still needs (Get). Tick the meals you want and every ingredient is checked against the pantry and marked have or need. Cook next puts the ticked meals in an order, and To buy collects whatever is missing, with amounts and which meals it’s for. Send one line or the whole list to Get, and that’s your shopping list.</p>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Who it’s for</h2>
+    <div>
     <ul>
       <li><strong>Households that plan the week’s meals</strong> and want a shopping list that skips what’s already in the cupboard.</li>
       <li><strong>Anyone trying to waste less food.</strong> Expiry dates call out what needs using in the next few days.</li>
       <li><strong>Flatmates and families.</strong> Share one household with a code so everyone sees the same meals and cupboard.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Design notes</h2>
+    <div>
     <ul>
       <li><strong>Plan from what you have.</strong> Meals are checked against the pantry before anything goes on the list.</li>
       <li><strong>Local until you share.</strong> Without signing in, everything stays in your browser. Signing in is only for sharing a household.</li>
       <li><strong>Small details that save trips.</strong> Quantities, notes and expiry dates live on each food, and search covers names and notes.</li>
       <li><strong>Calm lists.</strong> Filter to open, done or all, so the list shows just what you need right now.</li>
     </ul>
-
-    <h2>Status</h2>
-    <p>Ambry is in development and runs in the browser. It isn’t for sale and has no release date. Features may change before release.</p>
+    </div>
     </section>
 
+    <section class="sec">
+    <h2>Status</h2>
+    <div>
+    <p>Ambry is in development and runs in the browser. It isn’t for sale and has no release date. Features may change before release.</p>
+    </div>
+    </section>
+
+    <section class="sec">
     <h2>FAQ</h2>
+    <div>
     <div class="faq">
       <details>
         <summary>What is Ambry?</summary>
@@ -343,8 +322,12 @@
         <p>Ambry is not for sale. There is no subscription and no in-app purchase.</p>
       </details>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Support</h2>
+    <div>
     <div class="support">
       <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
         <h3>Report a bug</h3>
@@ -356,9 +339,15 @@
       </form>
       <p class="kofi"><a href="https://ko-fi.com/cameronhumphries"><img src="/apps/cymatic/media/kofi.webp" width="318" height="80" alt="Buy me a coffee on Ko-fi"></a></p>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Privacy</h2>
+    <div>
     <p><a href="/apps/ambry/privacy/">Ambry privacy policy</a></p>
+    </div>
+    </section>
   </main>
   <script>
     var reel = document.querySelector(".reel");

@@ -34,52 +34,7 @@
   <meta name="twitter:title" content="CymaVolt — Guitar pedal circuit designer, coming soon | Cymaware">
   <meta name="twitter:description" content="CymaVolt is a guitar-pedal circuit designer in development. Wire the parts and hear the circuit. Not for sale, and not on the Microsoft Store yet.">
   <meta name="twitter:image" content="https://cymaware.app/apps/cymavolt/media/designer.webp">
-  <link rel="stylesheet" href="/site.css?v=10">
-  <style>
-    .title { display: flex; gap: 0.9rem; align-items: center; }
-    .title img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-    .reel { position: relative; margin: 1.6rem 0 0; container-type: inline-size; }
-    .reel-track { display: flex; gap: 0.55rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
-    .reel-track::-webkit-scrollbar { display: none; }
-    .reel-track figure { flex: none; width: calc((100% - 0.55rem) / 2); margin: 0; scroll-snap-align: start; }
-    .reel-track img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; border-radius: 14px; background: #121416; }
-    .reel-track figcaption { color: #6e6e73; font-size: 0.78rem; margin: 0.35rem 0 0; text-align: center; }
-    .reel-btn { position: absolute; top: calc((100cqi - 0.55rem) * 9 / 32); transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: rgba(255,255,255,0.94); box-shadow: 0 1px 4px rgba(0,0,0,0.16); cursor: pointer; }
-    .reel-btn.prev { left: 0.55rem; }
-    .reel-btn.next { right: 0.55rem; }
-    .reel-btn::before { content: ""; display: block; width: 0.42rem; height: 0.42rem; border-right: 1.5px solid #1d1d1f; border-bottom: 1.5px solid #1d1d1f; }
-    .reel-btn.prev::before { transform: rotate(135deg); margin: 0.15rem 0 0 0.55rem; }
-    .reel-btn.next::before { transform: rotate(-45deg); margin: 0.15rem 0 0 0.35rem; }
-    .reel-dots { display: flex; justify-content: center; gap: 0.45rem; margin-top: 0.65rem; }
-    .reel-dots button { width: 0.45rem; height: 0.45rem; padding: 0; border: 0; border-radius: 50%; background: #d2d2d7; cursor: pointer; }
-    .reel-dots button[aria-current="true"] { background: #1d1d1f; }
-    p.by { color: #6e6e73; margin: 0.15rem 0 0; }
-    p.lead { color: #1d1d1f; }
-    .faq { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.7rem; }
-    .faq details { background: #f5f5f7; border-radius: 14px; }
-    .faq summary { cursor: pointer; list-style: none; padding: 0.85rem 2.2rem 0.85rem 1rem; font-weight: 600; position: relative; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; position: absolute; right: 1rem; top: 1.15rem; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid #6e6e73; border-bottom: 1.5px solid #6e6e73; transform: rotate(45deg); }
-    .faq details[open] summary::after { transform: rotate(-135deg); top: 1.3rem; }
-    .faq details p { margin: 0; padding: 0 1rem 0.95rem; color: #424245; }
-    ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
-    li { margin: 0.28rem 0; }
-    .card { background: #f5f5f7; border-radius: 18px; padding: 1rem; margin-top: 0.7rem; }
-    .card h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.3rem; }
-    .card p { margin: 0 0 0.75rem; color: #6e6e73; font-size: 0.95rem; }
-    .card textarea { display: block; width: 100%; box-sizing: border-box; min-height: 5.5rem; background: #fff; color: #1d1d1f; border: 1px solid #d2d2d7; border-radius: 12px; padding: 0.6rem 0.7rem; font: inherit; resize: vertical; }
-    .card textarea::placeholder { color: #6e6e73; }
-    .card button { display: inline-block; margin-top: 0.75rem; background: #1d1d1f; color: #fff; border: 0; border-radius: 980px; padding: 0.5rem 1rem; font: inherit; font-weight: 600; cursor: pointer; }
-    .kofi { margin: 0.85rem 0 0; }
-    .kofi img { height: 40px; width: auto; display: block; }
-    @media (max-width: 640px) {
-      .reel-track figure { width: 100%; }
-      .reel-btn { top: calc(100cqi * 9 / 32); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reel-track { scroll-behavior: auto; }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -240,7 +195,7 @@
       </div>
     </nav>
   </header>
-  <main>
+  <main class="wide">
     <div class="title">
       <img src="media/icon.webp" width="144" height="144" alt="CymaVolt logo">
       <div>
@@ -271,7 +226,9 @@
       </div>
     </div>
 
+    <section class="sec">
     <h2>What it can do</h2>
+    <div>
     <p>The sound is the circuit. Change a resistance, a capacitance, or a diode, and what you hear changes with it. It is for hearing a clipper, a fuzz, or a filter before anything is soldered.</p>
     <ul>
       <li>Start a new project, open a saved one, or open a demo such as Low-pass, Diode clipper, Overdrive, Fuzz, Delay, or Tremolo.</li>
@@ -286,24 +243,39 @@
       <li>The designer places knobs, switches, jacks, and an LED on a Hammond enclosure.</li>
       <li>Export packages that pedal as a VST3.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>On this device</h2>
+    <div>
     <p>There is no account and no sign-in. Projects stay in this browser until you save a file or export a plugin. CymaVolt does not show ads.</p>
+    </div>
+    </section>
 
-    <section class="deep">
+    <section class="sec">
     <h2>How it works</h2>
+    <div>
     <p>A design in CymaVolt is a set of parts joined by wires between an input, an output and ground. Press Play and the source you chose, whether a note, an instrument, this device or a file, runs through the circuit, so you hear the result as you build. Change a resistor, a capacitor, a diode or a potentiometer and the sound changes while you listen. The waveform and frequency views show what that change did: peaks flattening as a clipper bites, or treble falling away as a filter closes.</p>
     <p>Line and Instrument change how hard the input drives the circuit, which matters a lot for anything that clips. Bypass flips between the circuit and the dry input, so you can always compare against the original.</p>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Who it’s for</h2>
+    <div>
     <ul>
       <li><strong>Guitarists who wonder what’s inside a pedal.</strong> Open the Diode clipper, Overdrive or Fuzz demo and hear what each part does.</li>
       <li><strong>DIY pedal builders.</strong> Try a design and its values before ordering parts or heating up a soldering iron.</li>
       <li><strong>People learning electronics.</strong> Filters, clipping and time constants are easier to understand when you can hear them.</li>
       <li><strong>Producers who want a custom effect.</strong> Export the finished pedal as a VST3 and use it in a DAW.</li>
     </ul>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Design notes</h2>
+    <div>
     <ul>
       <li><strong>Sound first.</strong> The circuit is something you listen to, not a table of numbers. Every edit is heard straight away.</li>
       <li><strong>Start from a demo.</strong> Low-pass, Diode clipper, Overdrive, Fuzz, Delay and Tremolo are ready to open, so a blank canvas is never the only starting point.</li>
@@ -311,12 +283,19 @@
       <li><strong>From bench to box.</strong> The enclosure designer places knobs, switches, jacks and an LED on a Hammond enclosure, so the layout is planned alongside the circuit.</li>
       <li><strong>Your designs stay yours.</strong> No account, no upload. Projects stay in the browser, or in a .pmk file you save.</li>
     </ul>
-
-    <h2>Status</h2>
-    <p>CymaVolt is in development and runs in the browser. It isn’t for sale yet and has no release date. Features and even the name may change before release. Bug reports and ideas are welcome through the form below.</p>
+    </div>
     </section>
 
+    <section class="sec">
+    <h2>Status</h2>
+    <div>
+    <p>CymaVolt is in development and runs in the browser. It isn’t for sale yet and has no release date. Features and even the name may change before release. Bug reports and ideas are welcome through the form below.</p>
+    </div>
+    </section>
+
+    <section class="sec">
     <h2>FAQ</h2>
+    <div>
     <div class="faq">
       <details>
         <summary>What is CymaVolt?</summary>
@@ -343,8 +322,12 @@
         <p>CymaVolt is not for sale yet. It is not on the Microsoft Store.</p>
       </details>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Support</h2>
+    <div>
     <div class="support">
       <form class="card" action="https://github.com/cameronhum/apps/issues/new" method="get" target="_blank">
         <h3>Report a bug</h3>
@@ -356,9 +339,15 @@
       </form>
       <p class="kofi"><a href="https://ko-fi.com/cameronhumphries"><img src="/apps/cymatic/media/kofi.webp" width="318" height="80" alt="Buy me a coffee on Ko-fi"></a></p>
     </div>
+    </div>
+    </section>
 
+    <section class="sec">
     <h2>Privacy</h2>
+    <div>
     <p><a href="/apps/cymavolt/privacy/">CymaVolt privacy policy</a></p>
+    </div>
+    </section>
   </main>
   <script>
     var reel = document.querySelector(".reel");
