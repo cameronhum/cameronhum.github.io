@@ -18,14 +18,24 @@
   function show(i) {
     track.scrollTo({ left: slides[i].offsetLeft, behavior: still ? "auto" : "smooth" });
   }
+  // Safari only streams video from servers that send files in parts, and this host doesn't,
+  // so fetch the whole clip and play it from memory.
   function load(v) {
-    if (!v.src) v.src = v.dataset.src;
+    if (v.asked) return;
+    v.asked = true;
+    fetch(v.dataset.src).then(function (r) {
+      if (!r.ok) throw r.status;
+      return r.blob();
+    }).then(function (b) {
+      v.src = URL.createObjectURL(new Blob([b], { type: "video/mp4" }));
+      if (v === clips[now]) clip();
+    }).catch(function () { v.asked = false; });
   }
   function clip() {
     for (var j = 0; j < clips.length; j++) {
       if (j === now && moving && !document.hidden) {
         load(clips[j]);
-        clips[j].play().catch(function () {});
+        if (clips[j].src) clips[j].play().catch(function () {});
       } else clips[j].pause();
     }
   }
@@ -66,7 +76,7 @@
   // Fetch the next clip only once the current one is running.
   for (var k = 0; k < clips.length; k++) clips[k].addEventListener("playing", function () {
     var next = clips[(now + 1) % clips.length];
-    if (rolling && !next.src) { load(next); next.preload = "auto"; }
+    if (rolling) { next.preload = "auto"; load(next); }
   });
   var banner = document.querySelector(".banner");
   banner.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { held = true; wait(); } });
