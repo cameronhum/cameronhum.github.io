@@ -12,7 +12,9 @@ Source: https://cymaware.app/
 
 Creative tools, practical utilities and games developed by Cameron Stewart Humphries. Cymatic and While Ago are on the Microsoft Store. Deep Cuts, CymaVolt, Cloud Shatter, Catchify, Ambry, and Evercake are in development and are not for sale yet.
 
-None of the apps show ads inside them or need an account, and your data stays on your device. This website shows Google ads, which help pay for development. About Cymaware
+Cymaware Labs (https://labs.cymaware.app/) is a separate site for browser games, with its own privacy policy (https://labs.cymaware.app/privacy/). Its guide pages can show Google ads; the play pages and games don't. There are no accounts. Settings and scores stay in the browser, and online play goes through a game server.
+
+Cymatic and While Ago have no ads, no account and no analytics, and what you do in them stays on your PC. This website shows Google ads, which help pay for development.
 
 ### Apps
 
@@ -108,9 +110,13 @@ Six more are in development and not released yet:
 
 - Evercake: a birthday calendar for Windows and Android.
 
+### Cymaware Labs is separate
+
+What this page says about the apps doesn’t cover it. Cymaware Labs (https://labs.cymaware.app/) is a separate site for browser games, with its own privacy policy (https://labs.cymaware.app/privacy/). Its guide pages can show Google ads; the play pages and games don't. There are no accounts. Settings and scores stay in the browser, and online play goes through a game server.
+
 ### How the apps are built
 
-No account neededInstall it and use it. The only sign-in anywhere is optional, for sharing an Ambry household.
+No account neededInstall it and use it. The exceptions are both in development: Catchify needs your Spotify login, and Ambry has an optional sign-in for sharing a household.
 
 Your data stays on your deviceLogs, settings, designs and lists are stored locally unless you choose to share. More on why.
 
@@ -122,7 +128,7 @@ Honest labels“Coming soon” means it isn’t for sale yet. Pages say what’s
 
 ### How this site is paid for
 
-Development is funded by Microsoft Store sales, optional tips on Ko-fi, and Google ads shown on this website. The apps themselves don’t show ads. The website privacy page explains the tags this site uses and how consent works.
+Development is funded by Microsoft Store sales, optional tips on Ko-fi, and Google ads on this website and Cymaware Labs. The apps themselves don’t show ads. The website privacy page explains the tags this site uses and how consent works.
 
 ### What you’ll find here
 

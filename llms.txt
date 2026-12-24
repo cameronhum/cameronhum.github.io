@@ -95,6 +95,8 @@ There is no account. People, photos, notes, and reminders stay on the device. Ev
 
 ## Ads
 
+Cymaware Labs (https://labs.cymaware.app/) is a separate site for browser games, with its own privacy policy (https://labs.cymaware.app/privacy/). Its guide pages can show Google ads; the play pages and games don't. There are no accounts. Settings and scores stay in the browser, and online play goes through a game server.
+
 None of the apps show ads inside them. Cymatic and While Ago include no analytics. Deep Cuts is in development; it will be free, and the web page it runs on will show Google ads outside the game. The website cymaware.app shows Google AdSense ads and uses Google Tag Manager with Google Analytics 4. Visitors from the EEA, UK and Switzerland see a Google consent message first.
 
 ## Articles
