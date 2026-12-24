@@ -8,6 +8,7 @@ Each app has its own page on this site. Cymatic and While Ago have no account, n
 - [Sitemap](https://cymaware.app/sitemap.xml): Every public page on this site
 - [About Cymaware](https://cymaware.app/about/): Who makes the apps, how they are built, and how the site is funded
 - [Contact](https://cymaware.app/contact/): Private message by email, bug reports on GitHub, Microsoft Store refunds
+- [Cymaware Labs](https://labs.cymaware.app/): Free browser games, Gobblesmith and Fusewall, with guides. No account or download
 - [Articles](https://cymaware.app/articles/): Guides to the apps and explainers on the ideas behind them
 - [Full text for language models](https://cymaware.app/llms-full.txt): The main pages and articles as plain text
 - [Website privacy](https://cymaware.app/privacy/): Privacy information for visitors to this website. Each app keeps its own privacy policy.
