@@ -1,90 +1,134 @@
-// Homepage banner: moves on by itself, and stays put once someone uses it.
+// Homepage banner: moves on every few seconds, always in the same direction, until someone presses Pause.
 (function () {
   var track = document.querySelector(".slides");
   var bar = document.querySelector(".picks");
   if (!track || !bar) return;
-  var slides = track.children, picks = bar.querySelectorAll("[data-go]"), pause = bar.querySelector(".pause");
+  var HOLD = 6000;
+  var banner = document.querySelector(".banner");
+  var slides = Array.prototype.slice.call(track.children), count = slides.length, last = count - 1;
+  var clips = slides.map(function (s) { return s.querySelector("video"); });
+  var picks = bar.querySelectorAll("[data-go]"), pause = bar.querySelector(".pause");
   var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var clips = track.querySelectorAll("video"), count = slides.length;
-  // A copy of the first slide sits after the last one, so the banner can keep going the same way.
-  // Once the copy is fully in view we swap to the real first slide, which starts on the same frame.
-  var copy = slides[0].cloneNode(true);
-  copy.inert = true;
-  copy.setAttribute("aria-hidden", "true");
-  track.appendChild(copy);
-  // rolling: the banner moves on by itself. moving: the clips play.
-  var rolling = !still, moving = !still, held = false, now = 0, timer;
+  var moving = !still, reading = false, back = false, now = 0, late = 0, timer;
 
+  // An empty space after the last slide. The first slide moves into it whenever the last one is showing,
+  // so the banner can run straight on, and its clip never has to stop or start again at the join.
+  var space = document.createElement("div");
+  space.className = "slide";
+  space.style.cssText = slides[0].style.cssText;
+  space.setAttribute("aria-hidden", "true");
+  track.appendChild(space);
+  function wrapFirst(on) { slides[0].style.transform = on ? "translateX(" + count * 100 + "%)" : ""; }
+
+  function at() { return track.scrollLeft / track.clientWidth; }
+  function jump(i) { track.scrollTo({ left: i * track.clientWidth, behavior: "instant" }); }
   function show(i) {
-    track.scrollTo({ left: slides[i].offsetLeft, behavior: still ? "auto" : "smooth" });
+    play(i % count);
+    track.scrollTo({ left: i * track.clientWidth, behavior: still ? "instant" : "smooth" });
   }
+  function next() {
+    if (now === last) wrapFirst(true);
+    show(now + 1);
+  }
+  function prev() {
+    if (now > 0) return show(now - 1);
+    back = true;
+    wrapFirst(true);
+    jump(count);
+    requestAnimationFrame(function () { show(last); });
+  }
+
   // Safari only streams video from servers that send files in parts, and this host doesn't,
   // so fetch the whole clip and play it from memory.
-  function load(v) {
+  function load(i) {
+    var v = clips[i];
     if (v.asked) return;
     v.asked = true;
     fetch(v.dataset.src).then(function (r) {
       if (!r.ok) throw r.status;
       return r.blob();
     }).then(function (b) {
+      v.preload = "auto";
       v.src = URL.createObjectURL(new Blob([b], { type: "video/mp4" }));
-      if (v === clips[now]) clip();
+      update();
     }).catch(function () { v.asked = false; });
   }
-  function clip() {
-    for (var j = 0; j < clips.length; j++) {
-      if (j === now && moving && !document.hidden) {
-        load(clips[j]);
-        if (clips[j].src) clips[j].play().catch(function () {});
-      } else clips[j].pause();
+  function play(i) {
+    if (!moving || document.hidden) return;
+    load(i);
+    if (clips[i].src && clips[i].paused) clips[i].play().catch(function () {});
+  }
+  // Every clip that is at least partly in view plays, so nothing stands still while sliding.
+  function update() {
+    var x = at(), a = Math.floor(x + 0.005) % count, b = Math.ceil(x - 0.005) % count;
+    for (var j = 0; j < count; j++) {
+      if ((j === a || j === b) && moving && !document.hidden) play(j);
+      else clips[j].pause();
     }
   }
-  function wait() {
+  function wait(ms) {
     clearTimeout(timer);
-    if (rolling && !held && !document.hidden) timer = setTimeout(function () { show(now + 1); }, 9000);
+    if (moving && !reading && !document.hidden) timer = setTimeout(turn, ms || HOLD);
   }
-  function mark(i, later) {
+  function turn() {
+    // On a slow connection, give the next clip up to six more seconds to arrive.
+    var v = clips[(now + 1) % count];
+    if (v.readyState < 3 && late < 12) { late++; load((now + 1) % count); return wait(500); }
+    late = 0;
+    next();
+    wait();
+  }
+  function mark(i) {
     now = i;
     for (var j = 0; j < picks.length; j++) picks[j].setAttribute("aria-current", j === i ? "true" : "false");
-    if (!later) clip();
   }
   function label() {
     pause.textContent = moving ? "Pause" : "Play";
     pause.setAttribute("aria-label", moving ? "Pause the banner" : "Play the banner");
   }
-  function settle() { rolling = false; wait(); }
 
   track.addEventListener("scroll", function () {
-    var i = Math.round(track.scrollLeft / track.clientWidth);
-    if (i === count) {
-      if (now !== 0) { if (clips[0].src) clips[0].currentTime = 0; mark(0, true); }
-      if (track.scrollLeft >= copy.offsetLeft - 1) {
-        track.scrollTo({ left: 0, behavior: "instant" });
-        clip();
-      }
-    } else if (i !== now) mark(i);
+    var x = at();
+    if (back && x < last + 0.5) back = false;
+    if (x > count - 0.005 && !back) {
+      wrapFirst(false); // first, or the browser snaps to the second slide
+      jump(0);
+      x = 0;
+    } else wrapFirst(back || x > last - 0.5);
+    var i = Math.round(x) % count;
+    if (i !== now) mark(i);
+    update();
     wait();
   }, { passive: true });
+
+  function arrow(name, text, go) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "reel-btn " + name;
+    b.setAttribute("aria-label", text);
+    b.addEventListener("click", function () { go(); wait(); });
+    banner.insertBefore(b, bar);
+  }
+  arrow("prev", "Previous", prev);
+  arrow("next", "Next", next);
   for (var j = 0; j < picks.length; j++) picks[j].addEventListener("click", function () {
-    settle();
-    show(+this.dataset.go);
+    var i = +this.dataset.go;
+    if (i === 0 && now === last) next(); else show(i);
+    wait();
   });
   pause.addEventListener("click", function () {
-    moving = rolling = !moving;
-    label(); clip(); wait();
+    moving = !moving;
+    label(); update(); wait();
   });
-  // Fetch the next clip only once the current one is running.
-  for (var k = 0; k < clips.length; k++) clips[k].addEventListener("playing", function () {
-    var next = clips[(now + 1) % clips.length];
-    if (rolling) { next.preload = "auto"; load(next); }
+  // Get the next clip ready once the current one is running.
+  clips.forEach(function (v, i) {
+    v.addEventListener("playing", function () { if (moving) load((i + 1) % count); });
   });
-  var banner = document.querySelector(".banner");
-  banner.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { held = true; wait(); } });
-  banner.addEventListener("pointerleave", function () { held = false; wait(); });
-  banner.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) settle(); });
-  track.addEventListener("touchstart", settle, { passive: true });
-  document.addEventListener("visibilitychange", function () { clip(); wait(); });
-  addEventListener("resize", function () { track.scrollTo({ left: slides[now].offsetLeft, behavior: "auto" }); });
+  // Hold still for someone moving through a slide's links with the keyboard.
+  track.addEventListener("focusin", function (e) { if (e.target.matches("a:focus-visible")) { reading = true; wait(); } });
+  track.addEventListener("focusout", function () { reading = false; wait(); });
+  document.addEventListener("visibilitychange", function () { update(); wait(); });
+  addEventListener("resize", function () { jump(now); });
   bar.hidden = false;
-  label(); mark(0); wait();
+  label(); mark(0); update(); wait();
 })();

@@ -244,3 +244,16 @@ a.post-card span { display: block; color: var(--soft); margin-top: 0.25rem; font
 .slide h2 .wordmark { display: block; width: min(29rem, 100%); height: auto; }
 .slide .art.board { padding: 2rem 0; }
 @media (max-width: 700px) { .slide .art.board { padding: 1.25rem 0 0; } .slide h2 .wordmark { width: min(19rem, 100%); } }
+
+/* Banner arrows */
+.banner > .reel-btn { z-index: 2; top: calc((100% - 3.2rem) / 2); }
+.banner > .reel-btn:hover { background: #fff; }
+.banner > .reel-btn:focus-visible { outline: 3px solid #0b57d0; outline-offset: 3px; }
+.banner > .reel-btn.prev { left: 1.1rem; }
+.banner > .reel-btn.next { right: 1.1rem; }
+@media (min-width: 701px) and (max-width: 1290px) { .slide .wrap { padding-left: 5rem; } }
+@media (max-width: 700px) {
+  .banner > .reel-btn { top: 7.75rem; width: 2.5rem; height: 2.5rem; }
+  .banner > .reel-btn.prev { left: 0.6rem; }
+  .banner > .reel-btn.next { right: 0.6rem; }
+}
